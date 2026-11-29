@@ -816,12 +816,12 @@ export const OFFICIAL_OPPORTUNITY_CANDIDATES = Object.freeze([
     examDate: null,
     summary:
       "Banca contratada: Contrato nº 39/2026 com a Fundação Cesgranrio, assinado em 8/6/2026 e vigente até 26/6/2027 (PNCP), para a 1ª fase do concurso de Delegado. Sem data oficial de edital.",
-    officialUrl: "https://pncp.gov.br/app/contratos/42498600000171/2026/2751",
+    officialUrl: "https://pncp.gov.br/api/pncp/v1/orgaos/42498600000171/contratos/2026/2751",
     officialSources: [
       {
         sourceId: "pncp",
         publisher: "Portal Nacional de Contratações Públicas",
-        url: "https://pncp.gov.br/app/contratos/42498600000171/2026/2751",
+        url: "https://pncp.gov.br/api/pncp/v1/orgaos/42498600000171/contratos/2026/2751",
         documentType: "organizer_contract",
         stages: [{ stage: "organizer_selected", occurredOn: "2026-06-08" }],
         ...PENDING_SOURCE_POLICY,
@@ -834,7 +834,7 @@ export const OFFICIAL_OPPORTUNITY_CANDIDATES = Object.freeze([
         role: "primary_responsible",
         quizBankSlug: null,
         status: "pending_review",
-        sourceUrl: "https://pncp.gov.br/app/contratos/42498600000171/2026/2751",
+        sourceUrl: "https://pncp.gov.br/api/pncp/v1/orgaos/42498600000171/contratos/2026/2751",
       },
     ],
     ...INTERNAL_REVIEW_GATE,
@@ -859,12 +859,12 @@ export const OFFICIAL_OPPORTUNITY_CANDIDATES = Object.freeze([
     examDate: null,
     summary:
       "Banca contratada: Contrato nº 92/2026 com a FGV, assinado em 19/10/2026 (PNCP), para a 1ª fase do concurso. Sem data oficial de edital.",
-    officialUrl: "https://pncp.gov.br/app/contratos/42498600000171/2026/5025",
+    officialUrl: "https://pncp.gov.br/api/pncp/v1/orgaos/42498600000171/contratos/2026/5025",
     officialSources: [
       {
         sourceId: "pncp",
         publisher: "Portal Nacional de Contratações Públicas",
-        url: "https://pncp.gov.br/app/contratos/42498600000171/2026/5025",
+        url: "https://pncp.gov.br/api/pncp/v1/orgaos/42498600000171/contratos/2026/5025",
         documentType: "organizer_contract",
         stages: [{ stage: "organizer_selected", occurredOn: "2026-10-19" }],
         ...PENDING_SOURCE_POLICY,
@@ -877,7 +877,7 @@ export const OFFICIAL_OPPORTUNITY_CANDIDATES = Object.freeze([
         role: "primary_responsible",
         quizBankSlug: "fgv",
         status: "pending_review",
-        sourceUrl: "https://pncp.gov.br/app/contratos/42498600000171/2026/5025",
+        sourceUrl: "https://pncp.gov.br/api/pncp/v1/orgaos/42498600000171/contratos/2026/5025",
       },
     ],
     ...INTERNAL_REVIEW_GATE,

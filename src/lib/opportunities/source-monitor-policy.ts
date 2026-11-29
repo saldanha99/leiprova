@@ -151,7 +151,8 @@ export const OFFICIAL_OPPORTUNITY_SOURCE_POLICIES = [
     id: "pncp",
     publisher: "Portal Nacional de Contratações Públicas",
     allowedHosts: ["pncp.gov.br"],
-    allowedPathPrefixes: ["/app/contratos/"],
+    // O front (/app/) derrubava conexões em 29/11/2026; o registro oficial do contrato vem da API pública.
+    allowedPathPrefixes: ["/app/contratos/", "/api/pncp/v1/orgaos/"],
   },
   {
     id: "doe-para",
