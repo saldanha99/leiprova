@@ -6,12 +6,13 @@ import { ContestMegaMenu } from "@/components/contests/contest-mega-menu";
 import catalogStyles from "@/components/contests/contest-catalog.module.css";
 import { LOGIN_HREF, primaryCta } from "@/lib/funnel";
 
+// Menu da home (29/11/2026): preparações por edital, calendário, produtos, assinatura e método.
 const NAV_ITEMS = [
+  { href: "#editais", label: "Preparações" },
+  { href: "/concursos/calendario", label: "Concursos 2027" },
+  { href: "#produtos", label: "Produtos" },
+  { href: "#planos", label: "Assinatura" },
   { href: "/metodologia", label: "Método" },
-  { href: "#laboratorio", label: "Laboratório" },
-  { href: "#recursos", label: "Recursos" },
-  { href: "/fontes-e-atualizacao", label: "Fontes" },
-  { href: "#planos", label: "Planos" },
 ] as const;
 
 export function LandingHeader({ commerceOpen }: { commerceOpen: boolean }) {
