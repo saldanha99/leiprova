@@ -22,3 +22,6 @@ backups
 tmp/pdfs
 
 .local
+
+# Materiais de estudo (PDFs e geradores Python) não entram na imagem
+materiais-estudo
