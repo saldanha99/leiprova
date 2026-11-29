@@ -38,6 +38,11 @@ import {
 import { refreshApprovedOfficialExamLinks } from "../src/lib/exams/official-link-refresh";
 import { advanceOpportunityLifecycles } from "../src/lib/opportunities/lifecycle-advance";
 import {
+  proposeStagesFromDiscoveries,
+  reviewProposedStages,
+  sendStageAlerts,
+} from "../src/lib/opportunities/stage-automation";
+import {
   captureOfficialPdf,
   discoverOfficialDocumentCandidates,
 } from "../src/lib/opportunities/official-document-fetch";
@@ -100,6 +105,31 @@ async function sendLicenseEmail(message: LicenseEmail) {
     throw new Error("license_email_provider_rejected");
   }
   return { messageId: payload.id };
+}
+
+/** Fonte oficial no ar: HEAD e, se o servidor recusar HEAD, GET. Só o status, sem guardar conteúdo. */
+async function officialSourceStatus(url: string) {
+  const head = await fetch(url, { method: "HEAD", redirect: "follow", signal: AbortSignal.timeout(20_000) }).catch(() => null);
+  if (head && head.status < 400) return head.status;
+  const get = await fetch(url, { method: "GET", redirect: "follow", signal: AbortSignal.timeout(30_000) }).catch(() => null);
+  await get?.body?.cancel().catch(() => undefined);
+  return get?.status ?? 0;
+}
+
+/** Aviso de pré-edital/edital ao aluno (Resend), só com o e-mail transacional ligado. */
+async function sendStageAlertEmail(message: { to: string; subject: string; html: string; text: string; idempotencyKey: string }) {
+  const apiKey = process.env.RESEND_API_KEY?.trim();
+  const from = process.env.TRANSACTIONAL_EMAIL_FROM?.trim();
+  if (process.env.TRANSACTIONAL_EMAIL_ENABLED !== "true" || !apiKey || !from) throw new Error("stage_alert_email_not_configured");
+  const response = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json", "Idempotency-Key": message.idempotencyKey },
+    body: JSON.stringify({ from, to: [message.to], subject: message.subject, html: message.html, text: message.text }),
+    signal: AbortSignal.timeout(20_000),
+  });
+  const payload = (await response.json().catch(() => null)) as { id?: string } | null;
+  if (!response.ok) throw new Error(`resend_${response.status}`);
+  return payload?.id ?? null;
 }
 
 async function requireOwner() {
@@ -441,6 +471,15 @@ async function main() {
     );
     // Link de prova anterior com mais de 30 dias sem conferência fecha a venda;
     // reconferir toda semana mantém o produto vendável enquanto a fonte existir.
+    // Calendário 2027: descoberta oficial → etapa proposta → revisão autorizada → aviso ao aluno.
+    const stages = await runIsolatedStep(failedSteps, "stages", async () => {
+      const proposals = await proposeStagesFromDiscoveries(db, officialSourceStatus);
+      const review = await reviewProposedStages(db, owner.id, officialSourceStatus);
+      const alerts = process.env.TRANSACTIONAL_EMAIL_ENABLED === "true" && process.env.APP_URL
+        ? await sendStageAlerts(db, { appUrl: process.env.APP_URL, send: sendStageAlertEmail })
+        : { disabled: true };
+      return { proposals, review, alerts };
+    });
     const examLinks = await runIsolatedStep(failedSteps, "examLinks", () =>
       refreshApprovedOfficialExamLinks(db, owner.id),
     );
@@ -469,6 +508,7 @@ async function main() {
       publicationsAutomated: 0,
       failedSteps,
       lifecycle,
+      stages,
       examLinks,
       documents,
       syllabi,

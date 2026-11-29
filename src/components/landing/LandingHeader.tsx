@@ -9,7 +9,7 @@ import { LOGIN_HREF, primaryCta } from "@/lib/funnel";
 // Menu da home (29/11/2026): preparações por edital, calendário, produtos, assinatura e método.
 const NAV_ITEMS = [
   { href: "#editais", label: "Preparações" },
-  { href: "/concursos/calendario", label: "Concursos 2027" },
+  { href: "/concursos/2027", label: "Concursos 2027" },
   { href: "#produtos", label: "Produtos" },
   { href: "#planos", label: "Assinatura" },
   { href: "/metodologia", label: "Método" },

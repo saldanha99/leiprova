@@ -279,6 +279,8 @@ services:
     environment:
       DATABASE_URL: postgresql://${APP_DB_USER:-leiprova_app}:${APP_DB_PASSWORD}@pooler:5432/${POSTGRES_DB:-leiprova}
       EDITORIAL_OWNER_APPROVER_EMAIL: ${EDITORIAL_OWNER_APPROVER_EMAIL:-}
+      # Link dos avisos de pré-edital/edital (calendário 2027, 29/11/2026).
+      APP_URL: ${APP_URL:-https://editaleiseca.com.br}
       EDITORIAL_AGENT_BRIDGE_ENABLED: ${EDITORIAL_AGENT_BRIDGE_ENABLED:-true}
       # Teto de tarefas de artigo fino (author-thin:) em execução ao mesmo tempo; 0 pausa.
       EDITORIAL_THIN_ARTICLE_MAX_RUNNING: ${EDITORIAL_THIN_ARTICLE_MAX_RUNNING:-1}

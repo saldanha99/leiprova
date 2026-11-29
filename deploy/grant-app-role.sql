@@ -66,6 +66,8 @@ grant select, insert on purchase_delivery_events to :app_user;
 grant select on opportunity_stage_events to :app_user;
 grant insert (opportunity_id, stage, occurred_on, source_document_id, detected_by, proposal_reference)
   on opportunity_stage_events to :app_user;
+-- Revisão automática autorizada (owner_standing_authorization, 12/10/2026) da etapa proposta.
+grant update (status, reviewed_at, review_reference) on opportunity_stage_events to :app_user;
 -- Concursos seguidos e avisos por e-mail (1 por concurso por etapa; descadastro por token).
 grant select, insert, update on opportunity_follows, opportunity_stage_alerts to :app_user;
 

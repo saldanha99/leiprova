@@ -133,7 +133,7 @@ const START_PATHS = [
     icon: CalendarClock,
     title: "O edital ainda não saiu",
     description: "Comece um ano antes: treino pelo último edital do mesmo cargo e aviso quando sair o pré-edital.",
-    href: "/concursos/calendario",
+    href: "/concursos/2027",
     cta: "Ver próximos concursos",
   },
   {
@@ -158,9 +158,9 @@ const PRODUCTS = [
   { icon: ScanSearch, title: "Raio-X da banca", description: "Onde cada banca concentra as cobranças e onde estão os seus erros, lado a lado.", href: "#raio-x", status: "Disponível" },
   { icon: LibraryBig, title: "Lei por artigo", description: "Leitura da lei seca com fonte oficial, versão identificada e o treino logo depois.", href: "/leis", status: "Disponível" },
   { icon: Layers3, title: "Mapas e simulados", description: "Mapas por intervalo de artigos e simulados montados pelo programa da edição.", href: "/demo", status: "Disponível" },
-  { icon: CalendarClock, title: "Próximos concursos 2027", description: "Etapas de cada concurso com data e fonte oficial: autorização, banca, pré-edital, edital e prova.", href: "/concursos/calendario", status: "Novo" },
-  { icon: FileText, title: "Material direcionado por edital", description: "Metas semanais, resumo por tema com os artigos que mais caem na banca, questões comentadas e simulado.", href: null, status: "Em preparação" },
-  { icon: Flag, title: "Retas finais por edital", description: "Revisão concentrada nas semanas antes da prova, com o que mais pesa no seu edital.", href: null, status: "Em preparação" },
+  { icon: CalendarClock, title: "Próximos concursos 2027", description: "Etapas de cada concurso com data e fonte oficial: autorização, banca, pré-edital, edital e prova.", href: "/concursos/2027", status: "Novo" },
+  { icon: FileText, title: "Material direcionado por edital", description: "Metas semanais, resumo por tema com os artigos que mais caem na banca, questões comentadas e simulado. Vai fazer parte da Assinatura Master.", href: null, status: "Em preparação" },
+  { icon: Flag, title: "Retas finais por edital", description: "Revisão concentrada nas semanas antes da prova, com o que mais pesa no seu edital. Vai fazer parte da Assinatura Master.", href: null, status: "Em preparação" },
   { icon: BadgeCheck, title: "Assinatura Master", description: "Todas as preparações liberadas durante a assinatura, para quem mira mais de um concurso.", href: "#planos", status: "Disponível" },
 ] as const;
 
@@ -313,7 +313,7 @@ export default async function Home() {
                   Encontrar minha preparação
                   <ArrowCta />
                 </Link>
-                <Link className="button button--glass button--large" href="/concursos/calendario">
+                <Link className="button button--glass button--large" href="/concursos/2027">
                   Próximos concursos 2027
                 </Link>
               </div>
