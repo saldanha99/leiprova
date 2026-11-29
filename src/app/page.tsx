@@ -159,7 +159,7 @@ const PRODUCTS = [
   { icon: LibraryBig, title: "Lei por artigo", description: "Leitura da lei seca com fonte oficial, versão identificada e o treino logo depois.", href: "/leis", status: "Disponível" },
   { icon: Layers3, title: "Mapas e simulados", description: "Mapas por intervalo de artigos e simulados montados pelo programa da edição.", href: "/demo", status: "Disponível" },
   { icon: CalendarClock, title: "Próximos concursos 2027", description: "Etapas de cada concurso com data e fonte oficial: autorização, banca, pré-edital, edital e prova.", href: "/concursos/2027", status: "Novo" },
-  { icon: FileText, title: "Material direcionado por edital", description: "Metas semanais, resumo por tema com os artigos que mais caem na banca, questões comentadas e simulado. Vai fazer parte da Assinatura Master.", href: null, status: "Em preparação" },
+  { icon: FileText, title: "Material direcionado por edital", description: "Metas semanais, lei seca vigente com alertas do STF, questões comentadas e simulado. Já disponível para PC-RJ Delegado na Assinatura Master; demais concursos em preparação.", href: "/materiais/pcrj-delegado", status: "No Master · PC-RJ Delegado" },
   { icon: Flag, title: "Retas finais por edital", description: "Revisão concentrada nas semanas antes da prova, com o que mais pesa no seu edital. Vai fazer parte da Assinatura Master.", href: null, status: "Em preparação" },
   { icon: BadgeCheck, title: "Assinatura Master", description: "Todas as preparações liberadas durante a assinatura, para quem mira mais de um concurso.", href: "#planos", status: "Disponível" },
 ] as const;

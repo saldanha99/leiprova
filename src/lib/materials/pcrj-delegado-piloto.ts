@@ -27,7 +27,9 @@ export const PCRJ_DELEGADO_PILOT = {
   slug: "pcrj-delegado-piloto",
   /** Cargo e órgão: questões e textos que citem outro cargo ou órgão são barrados (quality.ts). */
   target: { role: /Delegad[oa]/iu, institution: /PC-?RJ|PCERJ|Rio\s+de\s+Janeiro/iu },
-  title: "PC-RJ Delegado de Polícia — material direcionado (piloto, 4 semanas)",
+  title: "PC-RJ Delegado de Polícia — material direcionado por edital (4 semanas)",
+  /** Data da conferência do texto legal e das questões (nota neutra na capa). */
+  updatedAt: "2026-11-29",
   reference: {
     notice: "Edital nº 1/Delegado, de 10/9/2021 (XIII Concurso, Cebraspe)",
     noticeUrl: "https://cdn.cebraspe.org.br/concursos/PC_RJ_21_DELEGADO/arquivos/ED_1_PCRJ_ABT.PDF",
