@@ -1,0 +1,2874 @@
+{
+ "questions": [
+  {
+   "key": "s1-cf-art5-1",
+   "topic": "cf-art5",
+   "purpose": "tema",
+   "stem": "Às 22h, o Delegado de Polícia chega à casa de Carlos, investigado por estelionato, portando mandado judicial de busca e apreensão domiciliar regularmente expedido. Carlos se recusa a permitir a entrada. Não há notícia de crime em andamento no imóvel, nem situação de desastre ou de pessoa precisando de socorro. Diante da CF, Art. 5º, XI, a conduta correta da autoridade policial é",
+   "options": [
+    {
+     "text": "aguardar o período diurno para cumprir o mandado, pois a determinação judicial só autoriza o ingresso não consentido durante o dia.",
+     "correct": true,
+     "rationale": "Certo: sem consentimento do morador, a entrada à noite só é admitida em flagrante delito, desastre ou para prestar socorro; a determinação judicial legitima o ingresso apenas durante o dia (CF, Art. 5º, XI)."
+    },
+    {
+     "text": "cumprir o mandado de imediato, porque a ordem judicial escrita afasta a inviolabilidade do domicílio a qualquer hora.",
+     "correct": false,
+     "rationale": "Errado: a Constituição restringe o cumprimento da determinação judicial ao período diurno; à noite o mandado não supre a falta de consentimento (CF, Art. 5º, XI)."
+    },
+    {
+     "text": "ingressar no imóvel e comunicar o fato ao juiz que expediu o mandado em até 24 horas, para convalidação do ato.",
+     "correct": false,
+     "rationale": "Errado: não existe convalidação posterior de ingresso noturno fora das hipóteses constitucionais; fora de flagrante, desastre ou socorro, a entrada sem consentimento à noite é vedada (CF, Art. 5º, XI)."
+    },
+    {
+     "text": "ingressar no imóvel, pois a recusa do morador em cumprir a ordem judicial configura, por si só, flagrante delito que autoriza a entrada noturna.",
+     "correct": false,
+     "rationale": "Errado: a simples recusa em franquear a entrada no período noturno é exercício da garantia do Art. 5º, XI, já que a ordem judicial não alcança a noite; não cria flagrante que justifique o ingresso."
+    },
+    {
+     "text": "solicitar ao Ministério Público autorização complementar para o ingresso noturno, dispensando-se nova decisão judicial.",
+     "correct": false,
+     "rationale": "Errado: o Ministério Público não pode autorizar ingresso em domicílio, e nem mesmo o juiz pode autorizá-lo à noite; a regra constitucional só admite a determinação judicial durante o dia (CF, Art. 5º, XI)."
+    }
+   ],
+   "basis": "CF, Art. 5º, XI",
+   "precedent": null
+  },
+  {
+   "key": "s1-cf-art5-2",
+   "topic": "cf-art5",
+   "purpose": "tema",
+   "stem": "Marina é presa em flagrante por roubo e conduzida à delegacia. Ao ser apresentada ao Delegado de Polícia, informa que não tem contato com a família e pede que sua prisão seja avisada a uma amiga, cujo telefone fornece. Considerando a CF, Art. 5º, LXII, a prisão e o local onde Marina se encontra devem ser comunicados",
+   "options": [
+    {
+     "text": "imediatamente ao juiz competente e à família da presa ou à pessoa por ela indicada, no caso, a amiga.",
+     "correct": true,
+     "rationale": "Certo: a comunicação é imediata e tem dois destinatários, o juiz competente e a família do preso ou a pessoa por ele indicada (CF, Art. 5º, LXII)."
+    },
+    {
+     "text": "imediatamente ao juiz competente, sendo a comunicação à amiga dispensável por não se tratar de familiar.",
+     "correct": false,
+     "rationale": "Errado: a Constituição admite expressamente a comunicação à pessoa indicada pelo preso em lugar da família (CF, Art. 5º, LXII)."
+    },
+    {
+     "text": "ao Ministério Público, em substituição ao juiz, e à pessoa indicada pela presa, após a conclusão do auto de prisão em flagrante.",
+     "correct": false,
+     "rationale": "Errado: o destinatário constitucional é o juiz competente, não substituível pelo Ministério Público, e a comunicação deve ser imediata, e não apenas ao fim da lavratura (CF, Art. 5º, LXII)."
+    },
+    {
+     "text": "à família ou à pessoa indicada somente se a presa não for reincidente, para não prejudicar as investigações.",
+     "correct": false,
+     "rationale": "Errado: a Constituição não condiciona a comunicação a antecedentes nem a conveniência da investigação; o direito é de qualquer pessoa presa (CF, Art. 5º, LXII)."
+    },
+    {
+     "text": "ao juiz competente no prazo de 72 horas, e à pessoa indicada apenas quando houver audiência de custódia designada.",
+     "correct": false,
+     "rationale": "Errado: a comunicação ao juiz é imediata, sem prazo dilatado, e a comunicação à família ou pessoa indicada não depende de designação de audiência (CF, Art. 5º, LXII)."
+    }
+   ],
+   "basis": "CF, Art. 5º, LXII",
+   "precedent": null
+  },
+  {
+   "key": "s1-cf-art5-3",
+   "topic": "cf-art5",
+   "purpose": "tema",
+   "stem": "Em inquérito que apura tráfico de drogas, o Delegado de Polícia conclui que a escuta das conversas telefônicas do principal suspeito é indispensável. Paralelamente, descobre que outro policial gravou clandestinamente, sem qualquer ordem, ligações de um segundo investigado. À luz da CF, Art. 5º, XII e LVI, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "A interceptação do primeiro suspeito depende de ordem judicial, para fins de investigação criminal, na forma da lei, e o material colhido sem ordem quanto ao segundo investigado é prova ilícita, inadmissível no processo.",
+     "correct": true,
+     "rationale": "Certo: o sigilo das comunicações telefônicas só cede por ordem judicial, nas hipóteses e na forma da lei, para investigação criminal ou instrução processual penal (CF, Art. 5º, XII); a prova obtida por meio ilícito é inadmissível (CF, Art. 5º, LVI). A autoridade policial deve representar ao juiz (Lei 9.296/1996)."
+    },
+    {
+     "text": "Em caso de urgência, o próprio Delegado pode determinar a interceptação, submetendo-a ao juiz em até 24 horas.",
+     "correct": false,
+     "rationale": "Errado: a Constituição reserva ao juiz a ordem de interceptação telefônica; não há autorização policial provisória sujeita a referendo (CF, Art. 5º, XII)."
+    },
+    {
+     "text": "A interceptação pode ser autorizada diretamente pelo Ministério Público, por ser o titular da ação penal.",
+     "correct": false,
+     "rationale": "Errado: a exceção ao sigilo das comunicações telefônicas exige ordem judicial; a titularidade da ação penal não confere ao Ministério Público esse poder (CF, Art. 5º, XII)."
+    },
+    {
+     "text": "As gravações clandestinas do segundo investigado podem ser aproveitadas se o juiz autorizar a interceptação posteriormente, convalidando o material.",
+     "correct": false,
+     "rationale": "Errado: a prova obtida sem a ordem judicial exigida é ilícita desde a origem e não se convalida por autorização posterior (CF, Art. 5º, XII e LVI)."
+    },
+    {
+     "text": "A ordem judicial de interceptação pode ser concedida para instruir tanto a investigação criminal quanto ação de improbidade ou processo civil conexo.",
+     "correct": false,
+     "rationale": "Errado: a Constituição limita a quebra do sigilo telefônico aos fins de investigação criminal ou instrução processual penal (CF, Art. 5º, XII)."
+    }
+   ],
+   "basis": "CF, Art. 5º, XII e LVI",
+   "precedent": null
+  },
+  {
+   "key": "s1-cf-art5-4",
+   "topic": "cf-art5",
+   "purpose": "tema",
+   "stem": "Sobre as garantias constitucionais relacionadas à prisão e à liberdade, previstas na CF, Art. 5º, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "Ninguém será levado à prisão ou nela mantido quando a lei admitir a liberdade provisória, com ou sem fiança.",
+     "correct": true,
+     "rationale": "Certo: reprodução fiel da garantia do Art. 5º, LXVI, da CF."
+    },
+    {
+     "text": "Ninguém será considerado culpado até a confirmação da sentença penal condenatória por órgão colegiado de segundo grau.",
+     "correct": false,
+     "rationale": "Errado: o marco constitucional da presunção de inocência é o trânsito em julgado da sentença penal condenatória, e não o julgamento em segunda instância (CF, Art. 5º, LVII)."
+    },
+    {
+     "text": "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária ou policial competente.",
+     "correct": false,
+     "rationale": "Errado: fora do flagrante, a ordem de prisão deve emanar de autoridade judiciária competente; a autoridade policial não expede ordem de prisão (CF, Art. 5º, LXI)."
+    },
+    {
+     "text": "A prisão ilegal será imediatamente relaxada pela autoridade que a tiver efetuado, independentemente de manifestação judicial.",
+     "correct": false,
+     "rationale": "Errado: a Constituição atribui o relaxamento da prisão ilegal à autoridade judiciária (CF, Art. 5º, LXI e LXV)."
+    },
+    {
+     "text": "A exigência de flagrante ou de ordem judicial é dispensada nos casos de transgressão militar e de qualquer crime militar, próprio ou impróprio.",
+     "correct": false,
+     "rationale": "Errado: a ressalva constitucional alcança a transgressão militar e o crime propriamente militar definidos em lei, não os crimes impropriamente militares (CF, Art. 5º, LXI)."
+    }
+   ],
+   "basis": "CF, Art. 5º, LVII, LXI, LXV e LXVI",
+   "precedent": null
+  },
+  {
+   "key": "s1-cp-1-12-1",
+   "topic": "cp-1-12",
+   "purpose": "tema",
+   "stem": "Pedro, com 17 anos e 11 meses, efetuou disparos contra a vítima, que foi hospitalizada e morreu 40 dias depois, quando Pedro já havia completado 18 anos. O Delegado de Polícia precisa definir o tratamento jurídico do fato. Considerando o Código Penal, Art. 4º, é correto afirmar que",
+   "options": [
+    {
+     "text": "o crime considera-se praticado no momento da ação, quando Pedro ainda era menor de 18 anos, de modo que ele é penalmente inimputável.",
+     "correct": true,
+     "rationale": "Certo: o CP adota a teoria da atividade quanto ao tempo do crime, considerando-o praticado no momento da ação ou omissão, ainda que outro seja o momento do resultado (CP, Art. 4º); à época da conduta Pedro era inimputável (CF, Art. 228; CP, Art. 27)."
+    },
+    {
+     "text": "o crime considera-se praticado no momento do resultado morte, quando Pedro já era maior, devendo responder como imputável.",
+     "correct": false,
+     "rationale": "Errado: quanto ao tempo do crime, o CP não adota a teoria do resultado; prevalece o momento da ação ou omissão (CP, Art. 4º)."
+    },
+    {
+     "text": "aplica-se a teoria da ubiquidade, podendo o tempo do crime ser fixado tanto na ação quanto no resultado, conforme a solução mais gravosa.",
+     "correct": false,
+     "rationale": "Errado: a ubiquidade é a regra do lugar do crime (CP, Art. 6º); para o tempo do crime vale a teoria da atividade (CP, Art. 4º)."
+    },
+    {
+     "text": "Pedro responde como imputável pelo homicídio consumado, mas com a pena reduzida pela menoridade à época dos disparos.",
+     "correct": false,
+     "rationale": "Errado: sendo o crime considerado praticado no momento da ação (CP, Art. 4º), Pedro era menor de 18 anos e, portanto, inimputável, sem que se cogite de pena reduzida."
+    },
+    {
+     "text": "o tempo do crime deve ser fixado na data em que o Delegado tomou conhecimento do óbito, por ser crime de resultado.",
+     "correct": false,
+     "rationale": "Errado: a data do conhecimento do fato pela autoridade não interfere no tempo do crime, que é o da ação ou omissão (CP, Art. 4º)."
+    }
+   ],
+   "basis": "CP, Art. 4º",
+   "precedent": null
+  },
+  {
+   "key": "s1-cp-1-12-2",
+   "topic": "cp-1-12",
+   "purpose": "tema",
+   "stem": "No Rio de Janeiro, Carlos prepara e despacha uma encomenda com explosivo destinada a um desafeto que mora em Buenos Aires. A encomenda explode na Argentina e mata o destinatário. Instaurado inquérito pela Polícia Civil do Rio de Janeiro, discute-se a aplicação da lei penal brasileira. É correto afirmar que a lei brasileira",
+   "options": [
+    {
+     "text": "aplica-se, pois o crime considera-se praticado no Brasil, onde ocorreu a ação, ainda que o resultado tenha se produzido no exterior.",
+     "correct": true,
+     "rationale": "Certo: pela teoria da ubiquidade, considera-se praticado o crime no lugar da ação ou omissão, no todo ou em parte, bem como onde se produziu o resultado (CP, Art. 6º); praticado no território nacional, incide a lei brasileira (CP, Art. 5º)."
+    },
+    {
+     "text": "não se aplica, pois o CP adota a teoria do resultado para definir o lugar do crime.",
+     "correct": false,
+     "rationale": "Errado: o lugar do crime segue a teoria da ubiquidade, que abrange tanto o lugar da ação quanto o do resultado (CP, Art. 6º)."
+    },
+    {
+     "text": "aplica-se apenas se forem preenchidas as condições da extraterritorialidade condicionada, como a dupla tipicidade e a entrada do agente no território nacional.",
+     "correct": false,
+     "rationale": "Errado: não se trata de crime cometido no estrangeiro, mas de crime considerado praticado no Brasil pelo lugar da ação, regido pela territorialidade (CP, Arts. 5º e 6º), sem as condições do Art. 7º, § 2º."
+    },
+    {
+     "text": "aplica-se somente se houver requisição do Ministro da Justiça, por ter a vítima morrido no exterior.",
+     "correct": false,
+     "rationale": "Errado: a requisição do Ministro da Justiça é condição apenas para o crime de estrangeiro contra brasileiro fora do Brasil (CP, Art. 7º, § 3º, b); aqui incide a territorialidade (CP, Arts. 5º e 6º)."
+    },
+    {
+     "text": "aplica-se apenas à tentativa, ficando o homicídio consumado sujeito exclusivamente à lei argentina.",
+     "correct": false,
+     "rationale": "Errado: o CP não fraciona o crime à distância; considera-se praticado o crime no lugar da ação e também no do resultado (CP, Art. 6º), aplicando-se a lei brasileira ao fato."
+    }
+   ],
+   "basis": "CP, Arts. 5º e 6º",
+   "precedent": null
+  },
+  {
+   "key": "s1-cp-1-12-3",
+   "topic": "cp-1-12",
+   "purpose": "tema",
+   "stem": "Durante inquérito que apura determinada conduta, entra em vigor lei que deixa de considerá-la crime. Na mesma delegacia, há registro de que Marina já cumpre pena, por sentença transitada em julgado, pela mesma conduta. Sobre os efeitos da lei nova, à luz do Código Penal, Art. 2º, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "Ninguém poderá ser punido pelo fato, e cessam, quanto a Marina, a execução e os efeitos penais da sentença condenatória.",
+     "correct": true,
+     "rationale": "Certo: ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória (CP, Art. 2º, caput)."
+    },
+    {
+     "text": "A lei nova alcança o investigado, mas não Marina, pois a coisa julgada impede a retroatividade.",
+     "correct": false,
+     "rationale": "Errado: a abolição do crime retroage mesmo após o trânsito em julgado, fazendo cessar a execução e os efeitos penais da condenação (CP, Art. 2º, caput; CF, Art. 5º, XL)."
+    },
+    {
+     "text": "A lei nova só se aplica a fatos praticados após a sua vigência, pois a lei penal não retroage.",
+     "correct": false,
+     "rationale": "Errado: a irretroatividade só vale para a lei mais gravosa; a lei que deixa de considerar o fato crime retroage em benefício do agente (CP, Art. 2º; CF, Art. 5º, XL)."
+    },
+    {
+     "text": "Cessam a execução e todos os efeitos da sentença, penais e civis, inclusive a obrigação de reparar o dano.",
+     "correct": false,
+     "rationale": "Errado: o CP refere-se à cessação da execução e dos efeitos penais da sentença condenatória; os efeitos civis não são alcançados (CP, Art. 2º, caput)."
+    },
+    {
+     "text": "A lei revogada continua a reger os fatos praticados durante a sua vigência, por ultratividade.",
+     "correct": false,
+     "rationale": "Errado: a ultratividade é própria da lei excepcional ou temporária (CP, Art. 3º); na lei comum que deixa de considerar o fato crime, prevalece a retroatividade benéfica (CP, Art. 2º)."
+    }
+   ],
+   "basis": "CP, Art. 2º, caput",
+   "precedent": null
+  },
+  {
+   "key": "s1-cp-1-12-4",
+   "topic": "cp-1-12",
+   "purpose": "tema",
+   "stem": "Lei editada para vigorar de janeiro a junho, durante situação de calamidade pública, tipificou determinada conduta. Em março, Carlos praticou o fato. Em agosto, já encerrado o período de vigência da lei, o Delegado de Polícia recebe a notícia do crime. Considerando o Código Penal, Art. 3º, a autoridade policial deve",
+   "options": [
+    {
+     "text": "instaurar o inquérito, pois a lei temporária aplica-se ao fato praticado durante sua vigência, embora decorrido o período de sua duração.",
+     "correct": true,
+     "rationale": "Certo: a lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência (CP, Art. 3º)."
+    },
+    {
+     "text": "deixar de instaurar o inquérito, pois o término da vigência da lei equivale à abolição do crime, com efeito retroativo.",
+     "correct": false,
+     "rationale": "Errado: o fim do período de vigência da lei temporária não produz abolição retroativa; a lei continua aplicável aos fatos praticados durante sua vigência (CP, Art. 3º)."
+    },
+    {
+     "text": "instaurar o inquérito somente se a investigação tiver sido iniciada ainda durante a vigência da lei temporária.",
+     "correct": false,
+     "rationale": "Errado: o critério do Art. 3º do CP é a data do fato, e não a data de instauração do inquérito ou do processo."
+    },
+    {
+     "text": "instaurar o inquérito apenas se a lei for excepcional, já que a ultratividade não alcança a lei temporária.",
+     "correct": false,
+     "rationale": "Errado: o Art. 3º do CP confere a mesma ultratividade à lei excepcional e à lei temporária."
+    },
+    {
+     "text": "aguardar a edição de lei posterior que confirme expressamente a punibilidade dos fatos praticados no período.",
+     "correct": false,
+     "rationale": "Errado: a aplicação da lei temporária aos fatos praticados durante sua vigência decorre diretamente do Art. 3º do CP, sem necessidade de lei confirmatória."
+    }
+   ],
+   "basis": "CP, Art. 3º",
+   "precedent": null
+  },
+  {
+   "key": "s1-cpp-ip-1",
+   "topic": "cpp-ip",
+   "purpose": "tema",
+   "stem": "Em inquérito instaurado com o investigado solto, o Delegado de Polícia representa pela prisão preventiva. O juiz a decreta em 2 de março, mas o mandado só é cumprido em 9 de março. Quanto ao prazo para conclusão do inquérito, nos termos do CPP, Art. 10, é correto afirmar que",
+   "options": [
+    {
+     "text": "passa a ser de 10 dias, contados a partir do dia em que se executou a ordem de prisão.",
+     "correct": true,
+     "rationale": "Certo: estando o indiciado preso preventivamente, o inquérito deve terminar em 10 dias, contado o prazo, nessa hipótese, a partir do dia em que se executar a ordem de prisão (CPP, Art. 10, caput)."
+    },
+    {
+     "text": "passa a ser de 10 dias, contados da data da decisão que decretou a preventiva.",
+     "correct": false,
+     "rationale": "Errado: o termo inicial, na prisão preventiva, é o dia da execução da ordem de prisão, e não a data da decisão (CPP, Art. 10, caput)."
+    },
+    {
+     "text": "permanece de 30 dias, contados da instauração do inquérito, porque o investigado estava solto quando o procedimento começou.",
+     "correct": false,
+     "rationale": "Errado: o prazo de 30 dias aplica-se ao indiciado solto; preso preventivamente, o prazo é de 10 dias a partir da execução da ordem (CPP, Art. 10, caput)."
+    },
+    {
+     "text": "passa a ser de 15 dias, contados do cumprimento do mandado de prisão.",
+     "correct": false,
+     "rationale": "Errado: o CPP fixa 10 dias para o indiciado preso em flagrante ou preventivamente (CPP, Art. 10, caput)."
+    },
+    {
+     "text": "é de 10 dias, mas, sendo o fato de difícil elucidação, a autoridade pode requerer ao juiz a devolução dos autos para diligências, mantida a prisão.",
+     "correct": false,
+     "rationale": "Errado: a devolução dos autos para ulteriores diligências por fato de difícil elucidação é prevista para quando o indiciado estiver solto (CPP, Art. 10, § 3º)."
+    }
+   ],
+   "basis": "CPP, Art. 10, caput e § 3º",
+   "precedent": null
+  },
+  {
+   "key": "s1-cpp-ip-2",
+   "topic": "cpp-ip",
+   "purpose": "tema",
+   "stem": "Carlos, vítima de crime de ação penal pública incondicionada, apresenta ao Delegado de Polícia requerimento escrito de instauração de inquérito, narrando o fato e indicando testemunhas. Por entender que o relato não traz elementos mínimos, a autoridade policial indefere o requerimento por despacho. Segundo o CPP, Art. 5º, contra esse despacho",
+   "options": [
+    {
+     "text": "cabe recurso para o chefe de Polícia.",
+     "correct": true,
+     "rationale": "Certo: do despacho que indeferir o requerimento de abertura de inquérito caberá recurso para o chefe de Polícia (CPP, Art. 5º, § 2º)."
+    },
+    {
+     "text": "cabe recurso em sentido estrito ao juiz competente.",
+     "correct": false,
+     "rationale": "Errado: o recurso previsto contra o indeferimento do requerimento de instauração é dirigido ao chefe de Polícia, na esfera administrativa (CPP, Art. 5º, § 2º)."
+    },
+    {
+     "text": "cabe recurso ao Ministério Público, que, se o prover, avocará a presidência do inquérito.",
+     "correct": false,
+     "rationale": "Errado: o recurso é para o chefe de Polícia (CPP, Art. 5º, § 2º); o Ministério Público pode requisitar a instauração (CPP, Art. 5º, II), mas não preside o inquérito policial."
+    },
+    {
+     "text": "não cabe qualquer impugnação, pois a decisão de instaurar inquérito é ato discricionário e irrecorrível da autoridade policial.",
+     "correct": false,
+     "rationale": "Errado: o CPP prevê expressamente recurso contra o indeferimento do requerimento de abertura de inquérito (CPP, Art. 5º, § 2º)."
+    },
+    {
+     "text": "cabe recurso ao juiz, mas somente se o requerimento tiver individualizado o autor do fato.",
+     "correct": false,
+     "rationale": "Errado: a individualização do autor deve constar do requerimento sempre que possível (CPP, Art. 5º, § 1º, b), não sendo condição do recurso, que é dirigido ao chefe de Polícia (CPP, Art. 5º, § 2º)."
+    }
+   ],
+   "basis": "CPP, Art. 5º, § 2º",
+   "precedent": null
+  },
+  {
+   "key": "s1-cpp-ip-3",
+   "topic": "cpp-ip",
+   "purpose": "tema",
+   "stem": "Marina comparece à delegacia e relata ter sido ameaçada de morte por um vizinho durante discussão sobre barulho, crime de ação penal pública condicionada à representação. Ao final, porém, declara que não deseja representar contra ele. Outro morador que presenciou o fato insiste para que o inquérito seja aberto. Diante do CPP, Art. 5º, o Delegado de Polícia",
+   "options": [
+    {
+     "text": "não pode iniciar o inquérito sem a representação da ofendida ou de quem tenha qualidade para representá-la.",
+     "correct": true,
+     "rationale": "Certo: o inquérito, nos crimes em que a ação pública depender de representação, não poderá sem ela ser iniciado (CPP, Art. 5º, § 4º)."
+    },
+    {
+     "text": "deve instaurar o inquérito de ofício, pois se trata de crime de ação penal pública.",
+     "correct": false,
+     "rationale": "Errado: a instauração de ofício (CPP, Art. 5º, I) não se aplica quando a ação pública depende de representação, condição para o início do inquérito (CPP, Art. 5º, § 4º)."
+    },
+    {
+     "text": "deve instaurar o inquérito com base na comunicação do morador que presenciou o fato, já que qualquer pessoa do povo pode noticiar infração de ação pública.",
+     "correct": false,
+     "rationale": "Errado: a comunicação por qualquer do povo (CPP, Art. 5º, § 3º) não supre a representação exigida nos crimes de ação pública condicionada (CPP, Art. 5º, § 4º)."
+    },
+    {
+     "text": "só pode instaurar o inquérito mediante requerimento de quem tenha qualidade para intentar a queixa-crime.",
+     "correct": false,
+     "rationale": "Errado: o requerimento de quem pode intentar a ação é exigido nos crimes de ação privada (CPP, Art. 5º, § 5º); na ação pública condicionada, a condição é a representação (CPP, Art. 5º, § 4º)."
+    },
+    {
+     "text": "pode instaurar o inquérito e colher a representação até o relatório final, sob pena de arquivamento.",
+     "correct": false,
+     "rationale": "Errado: a representação é condição para iniciar o inquérito, e não providência a ser obtida no curso dele (CPP, Art. 5º, § 4º)."
+    }
+   ],
+   "basis": "CPP, Art. 5º, §§ 3º, 4º e 5º",
+   "precedent": null
+  },
+  {
+   "key": "s1-cpp-ip-4",
+   "topic": "cpp-ip",
+   "purpose": "tema",
+   "stem": "Ao investigar um grupo armado, o Delegado de Polícia teme que o indiciado, preso, repasse ordens aos comparsas e cogita representar ao juiz pela incomunicabilidade dele por três dias, com base no CPP, Art. 21. Sobre essa medida, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "O Art. 21 do CPP não foi recepcionado pela Constituição de 1988, que veda a incomunicabilidade do preso até durante o estado de defesa, de modo que a medida não pode ser adotada.",
+     "correct": true,
+     "rationale": "Certo: a CF, Art. 136, § 3º, IV, veda a incomunicabilidade do preso mesmo no estado de defesa; com mais razão, ela não se admite na normalidade, e o Art. 21 do CPP é tido como não recepcionado. A CF ainda assegura ao preso a assistência da família e de advogado (CF, Art. 5º, LXIII)."
+    },
+    {
+     "text": "A medida é válida, desde que decretada por despacho fundamentado do juiz, a requerimento da autoridade policial ou do Ministério Público, pelo prazo máximo de três dias.",
+     "correct": false,
+     "rationale": "Errado: embora seja o que diz o texto do Art. 21, parágrafo único, do CPP, o dispositivo não foi recepcionado pela CF (Art. 136, § 3º, IV), e não pode ser aplicado como regra vigente."
+    },
+    {
+     "text": "A própria autoridade policial pode decretar a incomunicabilidade por despacho nos autos, comunicando-a ao juiz.",
+     "correct": false,
+     "rationale": "Errado: nem pelo texto original do CPP a autoridade policial decretaria a medida, que dependia do juiz (CPP, Art. 21, parágrafo único); e o dispositivo não foi recepcionado (CF, Art. 136, § 3º, IV)."
+    },
+    {
+     "text": "A medida é válida apenas para crimes hediondos e equiparados, por até cinco dias, preservado o contato com o advogado.",
+     "correct": false,
+     "rationale": "Errado: não há previsão de incomunicabilidade para hediondos, e o prazo do texto original era de três dias; de todo modo, o Art. 21 do CPP não foi recepcionado (CF, Art. 136, § 3º, IV)."
+    },
+    {
+     "text": "A medida é válida, mas a incomunicabilidade alcança também o advogado do preso enquanto durar.",
+     "correct": false,
+     "rationale": "Errado: mesmo o texto original ressalvava o contato com o advogado (CPP, Art. 21, parágrafo único), e a incomunicabilidade é incompatível com a CF (Art. 136, § 3º, IV; Art. 5º, LXIII)."
+    }
+   ],
+   "basis": "CPP, Art. 21; CF, Art. 136, § 3º, IV",
+   "precedent": null
+  },
+  {
+   "key": "s1-cf-art5-5",
+   "topic": "cf-art5",
+   "purpose": "simulado",
+   "stem": "Preso em flagrante por furto, Carlos apresenta ao Delegado de Polícia sua carteira de identidade original, em bom estado, e nada indica que o documento seja falso ou que ele use outros nomes. O Delegado avalia submetê-lo à identificação criminal. À luz da CF, Art. 5º, é correto afirmar que",
+   "options": [
+    {
+     "text": "o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei.",
+     "correct": true,
+     "rationale": "Certo: é a regra do Art. 5º, LVIII, da CF; as hipóteses excepcionais estão disciplinadas na Lei 12.037/2009."
+    },
+    {
+     "text": "a identificação criminal é obrigatória em toda prisão em flagrante, independentemente da identificação civil.",
+     "correct": false,
+     "rationale": "Errado: a CF veda a identificação criminal do civilmente identificado, ressalvadas as hipóteses legais (CF, Art. 5º, LVIII)."
+    },
+    {
+     "text": "a identificação criminal só pode ser feita com o consentimento do preso, por se tratar de direito à intimidade.",
+     "correct": false,
+     "rationale": "Errado: a CF não condiciona a medida ao consentimento; ela é vedada ao civilmente identificado, salvo nas hipóteses previstas em lei, quando se realiza independentemente de anuência (CF, Art. 5º, LVIII)."
+    },
+    {
+     "text": "a identificação criminal do civilmente identificado depende sempre de ordem judicial prévia, sem exceção.",
+     "correct": false,
+     "rationale": "Errado: a CF remete as exceções à lei, sem exigir em todos os casos ordem judicial (CF, Art. 5º, LVIII)."
+    },
+    {
+     "text": "a identificação criminal é permitida sempre que o crime for punido com reclusão, ainda que o preso esteja civilmente identificado.",
+     "correct": false,
+     "rationale": "Errado: a espécie de pena não é, por si, exceção constitucional; a regra é a vedação, salvo nas hipóteses previstas em lei (CF, Art. 5º, LVIII)."
+    }
+   ],
+   "basis": "CF, Art. 5º, LVIII",
+   "precedent": null
+  },
+  {
+   "key": "s1-cf-art5-6",
+   "topic": "cf-art5",
+   "purpose": "simulado",
+   "stem": "O Delegado de Polícia lavra auto de prisão em flagrante contra Marcos, que, para obter a confissão de um suspeito, submeteu-o a intenso sofrimento físico, enquanto seu colega Paulo, presente e podendo impedir, nada fez. A defesa pede o arbitramento de fiança na delegacia. Considerando a CF, Art. 5º, XLIII, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "A tortura é crime inafiançável e insuscetível de graça ou anistia, por ela respondendo os mandantes, os executores e os que, podendo evitá-la, se omitirem.",
+     "correct": true,
+     "rationale": "Certo: é o que dispõe a CF, Art. 5º, XLIII, o que impede a concessão de fiança e alcança também a omissão de quem podia evitar o crime."
+    },
+    {
+     "text": "A tortura é crime inafiançável e imprescritível, como o racismo.",
+     "correct": false,
+     "rationale": "Errado: a imprescritibilidade é atribuída pela CF ao racismo e à ação de grupos armados contra a ordem constitucional (CF, Art. 5º, XLII e XLIV); a tortura é inafiançável e insuscetível de graça ou anistia, não imprescritível (CF, Art. 5º, XLIII)."
+    },
+    {
+     "text": "A tortura é insuscetível de graça, mas admite anistia, que depende de lei do Congresso Nacional.",
+     "correct": false,
+     "rationale": "Errado: a CF veda tanto a graça quanto a anistia para a tortura (CF, Art. 5º, XLIII)."
+    },
+    {
+     "text": "Somente o executor responde pelo crime, pois a omissão de quem presenciou a conduta não tem relevância constitucional.",
+     "correct": false,
+     "rationale": "Errado: a CF determina que respondam os mandantes, os executores e os que, podendo evitar o crime, se omitirem (CF, Art. 5º, XLIII)."
+    },
+    {
+     "text": "A inafiançabilidade impede apenas a fiança arbitrada em juízo, podendo a autoridade policial concedê-la quando a pena mínima for baixa.",
+     "correct": false,
+     "rationale": "Errado: a CF não distingue entre fiança policial e judicial; o crime é inafiançável em qualquer instância (CF, Art. 5º, XLIII)."
+    }
+   ],
+   "basis": "CF, Art. 5º, XLII, XLIII e XLIV",
+   "precedent": null
+  },
+  {
+   "key": "s1-cp-1-12-5",
+   "topic": "cp-1-12",
+   "purpose": "simulado",
+   "stem": "Ricardo, servidor público do Estado do Rio de Janeiro em missão oficial no exterior, desvia valores públicos que estavam sob sua guarda. Processado no país estrangeiro, é absolvido. Retornando ao Brasil, a notícia do fato chega à autoridade policial. Considerando o Código Penal, Art. 7º, é correto afirmar que",
+   "options": [
+    {
+     "text": "o crime contra a administração pública, praticado por quem está a seu serviço, sujeita-se à lei brasileira, e o agente é punido segundo ela ainda que absolvido no estrangeiro.",
+     "correct": true,
+     "rationale": "Certo: é hipótese de extraterritorialidade incondicionada (CP, Art. 7º, I, c), na qual o agente é punido segundo a lei brasileira, ainda que absolvido ou condenado no estrangeiro (CP, Art. 7º, § 1º)."
+    },
+    {
+     "text": "a absolvição no estrangeiro impede a aplicação da lei brasileira, por ser uma das condições do Art. 7º, § 2º, do CP.",
+     "correct": false,
+     "rationale": "Errado: as condições do Art. 7º, § 2º, valem para os casos do inciso II; nos casos do inciso I, incluído o crime contra a administração pública por quem está a seu serviço, aplica-se o § 1º."
+    },
+    {
+     "text": "a lei brasileira só se aplica se houver requisição do Ministro da Justiça.",
+     "correct": false,
+     "rationale": "Errado: a requisição do Ministro da Justiça é exigida no crime de estrangeiro contra brasileiro fora do Brasil (CP, Art. 7º, § 3º, b), não na extraterritorialidade incondicionada do Art. 7º, I."
+    },
+    {
+     "text": "a lei brasileira só se aplica se o fato também for punível no país em que foi praticado.",
+     "correct": false,
+     "rationale": "Errado: a dupla tipicidade é condição da extraterritorialidade condicionada (CP, Art. 7º, § 2º, b), inaplicável aos casos do inciso I (CP, Art. 7º, § 1º)."
+    },
+    {
+     "text": "a lei brasileira não se aplica, porque a extraterritorialidade incondicionada protege apenas o patrimônio da União, e não o dos Estados.",
+     "correct": false,
+     "rationale": "Errado: o fundamento aqui é o crime contra a administração pública por quem está a seu serviço (CP, Art. 7º, I, c); além disso, a alínea b do mesmo inciso abrange também o patrimônio de Estado."
+    }
+   ],
+   "basis": "CP, Art. 7º, I, c, e § 1º",
+   "precedent": null
+  },
+  {
+   "key": "s1-cp-1-12-6",
+   "topic": "cp-1-12",
+   "purpose": "simulado",
+   "stem": "A bordo de um navio de cruzeiro estrangeiro, de propriedade privada, atracado no porto do Rio de Janeiro, um passageiro estrangeiro furta a bolsa de outra passageira, também estrangeira. A vítima procura a Polícia Civil do Rio de Janeiro. Sobre a lei penal aplicável, à luz do Código Penal, Art. 5º, é correto afirmar que",
+   "options": [
+    {
+     "text": "aplica-se a lei brasileira, pois o crime foi praticado a bordo de embarcação estrangeira de propriedade privada que se achava em porto brasileiro.",
+     "correct": true,
+     "rationale": "Certo: é também aplicável a lei brasileira aos crimes praticados a bordo de embarcações estrangeiras de propriedade privada, estando estas em porto ou mar territorial do Brasil (CP, Art. 5º, § 2º)."
+    },
+    {
+     "text": "aplica-se exclusivamente a lei do país da bandeira do navio, por ser a embarcação extensão do território estrangeiro.",
+     "correct": false,
+     "rationale": "Errado: a embarcação estrangeira privada em porto brasileiro não é tratada como extensão do território estrangeiro; a lei brasileira é aplicável (CP, Art. 5º, § 2º)."
+    },
+    {
+     "text": "aplica-se a lei brasileira somente se a vítima ou o autor forem brasileiros.",
+     "correct": false,
+     "rationale": "Errado: a regra do Art. 5º, § 2º, do CP não depende da nacionalidade dos envolvidos, mas da localização da embarcação privada em porto ou mar territorial brasileiro."
+    },
+    {
+     "text": "aplica-se a lei brasileira apenas se estiverem presentes as condições da extraterritorialidade condicionada do Art. 7º, § 2º, do CP.",
+     "correct": false,
+     "rationale": "Errado: o fato não ocorreu no estrangeiro; incide a territorialidade, com a regra específica do Art. 5º, § 2º, do CP, sem as condições do Art. 7º."
+    },
+    {
+     "text": "aplica-se a lei brasileira somente se o navio estivesse em alto-mar, já que lá não incide a soberania de outro Estado.",
+     "correct": false,
+     "rationale": "Errado: o alto-mar é critério para embarcações brasileiras mercantes ou privadas (CP, Art. 5º, § 1º); para a embarcação estrangeira privada, o critério é estar em porto ou mar territorial do Brasil (CP, Art. 5º, § 2º)."
+    }
+   ],
+   "basis": "CP, Art. 5º, §§ 1º e 2º",
+   "precedent": null
+  },
+  {
+   "key": "s1-cpp-ip-5",
+   "topic": "cpp-ip",
+   "purpose": "simulado",
+   "stem": "Concluídas as diligências, o Delegado de Polícia entende que não há indícios de autoria contra o investigado e que o caso deve ser encerrado. Meses depois de o inquérito ter sido arquivado por falta de base para a denúncia, uma testemunha até então desconhecida procura a delegacia com informações relevantes sobre o fato. Considerando o CPP, Arts. 17 e 18, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "A autoridade policial não podia mandar arquivar os autos e, após o arquivamento por falta de base para a denúncia, pode proceder a novas pesquisas por ter notícia de outras provas.",
+     "correct": true,
+     "rationale": "Certo: a autoridade policial não poderá mandar arquivar autos de inquérito (CPP, Art. 17) e, ordenado o arquivamento por falta de base para a denúncia, poderá proceder a novas pesquisas se de outras provas tiver notícia (CPP, Art. 18)."
+    },
+    {
+     "text": "O Delegado poderia ter arquivado o inquérito por despacho fundamentado, desde que comunicasse a decisão ao Ministério Público.",
+     "correct": false,
+     "rationale": "Errado: o CPP proíbe que a autoridade policial mande arquivar autos de inquérito (CPP, Art. 17)."
+    },
+    {
+     "text": "Arquivado o inquérito, o caso não pode ser reaberto em nenhuma hipótese, pois a decisão faz coisa julgada.",
+     "correct": false,
+     "rationale": "Errado: o arquivamento por falta de base para a denúncia não impede novas pesquisas diante de notícia de outras provas (CPP, Art. 18; STF, Súmula 524)."
+    },
+    {
+     "text": "A autoridade policial só pode realizar novas pesquisas se houver requisição expressa do Ministério Público.",
+     "correct": false,
+     "rationale": "Errado: o CPP autoriza a própria autoridade policial a proceder a novas pesquisas quando tiver notícia de outras provas (CPP, Art. 18)."
+    },
+    {
+     "text": "A autoridade policial pode reabrir as investigações para reexaminar as mesmas provas já constantes dos autos, se mudar seu entendimento.",
+     "correct": false,
+     "rationale": "Errado: o pressuposto das novas pesquisas é a notícia de outras provas, e não a reavaliação das já existentes (CPP, Art. 18; STF, Súmula 524)."
+    }
+   ],
+   "basis": "CPP, Arts. 17 e 18",
+   "precedent": "STF, Súmula 524: arquivado o inquérito policial por despacho judicial, não pode a ação penal ser iniciada sem novas provas."
+  },
+  {
+   "key": "s1-cpp-ip-6",
+   "topic": "cpp-ip",
+   "purpose": "simulado",
+   "stem": "O Delegado de Polícia investiga o desaparecimento de uma jovem, com fortes indícios de que é vítima de tráfico de pessoas em curso. Para localizá-la, pede ao juiz autorização para requisitar à operadora de telefonia os sinais que indiquem a posição do celular de um suspeito, mas não há manifestação judicial depois de 12 horas. Nos termos do CPP, Art. 13-B, a autoridade policial",
+   "options": [
+    {
+     "text": "pode requisitar diretamente à operadora a disponibilização imediata dos meios técnicos de localização, com imediata comunicação ao juiz.",
+     "correct": true,
+     "rationale": "Certo: não havendo manifestação judicial no prazo de 12 horas, a autoridade competente requisitará às prestadoras os meios técnicos que permitam a localização da vítima ou dos suspeitos, com imediata comunicação ao juiz (CPP, Art. 13-B, § 4º)."
+    },
+    {
+     "text": "deve aguardar a manifestação judicial por 24 horas antes de requisitar diretamente os sinais.",
+     "correct": false,
+     "rationale": "Errado: o prazo do Art. 13-B, § 4º, do CPP é de 12 horas; as 24 horas são o prazo de atendimento da requisição de dados cadastrais do Art. 13-A, parágrafo único."
+    },
+    {
+     "text": "pode requisitar diretamente os sinais e também o acesso ao conteúdo das conversas do suspeito, dada a urgência.",
+     "correct": false,
+     "rationale": "Errado: o sinal não permite acesso ao conteúdo da comunicação, que depende de autorização judicial, conforme a lei (CPP, Art. 13-B, § 2º, I)."
+    },
+    {
+     "text": "pode obter os sinais diretamente por até 60 dias, renováveis enquanto durar a investigação.",
+     "correct": false,
+     "rationale": "Errado: o sinal será fornecido por período não superior a 30 dias, renovável uma única vez por igual período; acima disso, exige-se ordem judicial (CPP, Art. 13-B, § 2º, II e III)."
+    },
+    {
+     "text": "pode requisitar diretamente os sinais, desde que instaure o inquérito policial em até 10 dias do registro da ocorrência.",
+     "correct": false,
+     "rationale": "Errado: nessa hipótese, o inquérito deve ser instaurado no prazo máximo de 72 horas, contado do registro da ocorrência (CPP, Art. 13-B, § 3º)."
+    }
+   ],
+   "basis": "CPP, Art. 13-B, §§ 2º, 3º e 4º",
+   "precedent": null
+  },
+  {
+   "key": "s1-cpp-ip-7",
+   "topic": "cpp-ip",
+   "purpose": "simulado",
+   "stem": "Um servidor da Polícia Civil do Rio de Janeiro, durante operação, efetua disparos que matam um suspeito, alegando legítima defesa. O Delegado de Polícia instaura inquérito para apurar o uso da força letal. Considerando o CPP, Art. 14-A, assinale a providência correta.",
+   "options": [
+    {
+     "text": "O investigado deve ser citado da instauração do procedimento e pode constituir defensor em até 48 horas; esgotado o prazo sem nomeação, a autoridade intima a instituição a que ele estava vinculado à época para indicar defensor em 48 horas.",
+     "correct": true,
+     "rationale": "Certo: é o procedimento do CPP, Art. 14-A, §§ 1º e 2º, aplicável também quando o fato envolve a alegação de excludente do Art. 23 do CP."
+    },
+    {
+     "text": "O investigado deve ser citado e pode constituir defensor em até 72 horas; não o fazendo, o juiz nomeará defensor dativo.",
+     "correct": false,
+     "rationale": "Errado: o prazo é de até 48 horas, e, esgotado sem nomeação, quem é intimada para indicar defensor é a instituição de vinculação do investigado (CPP, Art. 14-A, §§ 1º e 2º)."
+    },
+    {
+     "text": "O procedimento do Art. 14-A não se aplica, pois o investigado alega legítima defesa, excludente que afasta a investigação.",
+     "correct": false,
+     "rationale": "Errado: o Art. 14-A do CPP inclui expressamente as situações do Art. 23 do CP, entre elas a legítima defesa."
+    },
+    {
+     "text": "O procedimento do Art. 14-A só se aplica aos fatos consumados, não alcançando o uso da força letal na forma tentada.",
+     "correct": false,
+     "rationale": "Errado: o dispositivo abrange os fatos relacionados ao uso da força letal de forma consumada ou tentada (CPP, Art. 14-A, caput)."
+    },
+    {
+     "text": "Esgotado o prazo sem nomeação de defensor, a autoridade policial deve intimar o próprio investigado a indicar defensor no prazo de 10 dias, sob pena de prosseguimento sem defesa.",
+     "correct": false,
+     "rationale": "Errado: esgotado o prazo de 48 horas sem nomeação, a autoridade deve intimar a instituição de vinculação do investigado para que indique defensor em 48 horas (CPP, Art. 14-A, § 2º)."
+    }
+   ],
+   "basis": "CPP, Art. 14-A, caput, §§ 1º e 2º",
+   "precedent": null
+  },
+  {
+   "key": "s2-cp-13-25-1",
+   "topic": "cp-13-25",
+   "purpose": "tema",
+   "stem": "Carlos desferiu golpes de faca em Marina com intenção de matá-la. Socorrida, Marina foi levada ao hospital em ambulância que, no trajeto, colidiu violentamente com um caminhão. A perícia concluiu que a morte decorreu exclusivamente do traumatismo craniano sofrido na colisão, e não dos ferimentos de faca. Ao tipificar a conduta no inquérito, o Delegado de Polícia deve concluir que Carlos",
+   "options": [
+    {
+     "text": "responde por homicídio consumado, porque, sem os golpes de faca, Marina não estaria na ambulância, aplicando-se pura e simplesmente a regra de causalidade do caput do art. 13.",
+     "correct": false,
+     "rationale": "Errado: o § 1º do Art. 13 do CP excepciona a regra do caput; a causa superveniente relativamente independente que, por si só, produz o resultado exclui a imputação da morte."
+    },
+    {
+     "text": "não responde por crime algum, pois a superveniência de causa relativamente independente exclui a imputação de todos os fatos.",
+     "correct": false,
+     "rationale": "Errado: o Art. 13, § 1º, do CP exclui apenas a imputação do resultado; os fatos anteriores imputam-se a quem os praticou."
+    },
+    {
+     "text": "responde por tentativa de homicídio, pois a causa superveniente relativamente independente produziu, por si só, o resultado, imputando-se a ele apenas os fatos anteriores.",
+     "correct": true,
+     "rationale": "Certo: a colisão é causa superveniente relativamente independente que, por si só, produziu a morte, o que exclui a imputação do resultado; os fatos anteriores (golpes com intenção de matar) imputam-se a Carlos (CP, Art. 13, § 1º, c/c Art. 14, II)."
+    },
+    {
+     "text": "responde por homicídio culposo, já que o resultado morte só lhe pode ser atribuído a título de culpa, nos termos do art. 19.",
+     "correct": false,
+     "rationale": "Errado: o Art. 19 do CP trata do resultado que agrava especialmente a pena; no caso, a morte não é imputada a Carlos por força do Art. 13, § 1º, e ele agiu com dolo de matar."
+    },
+    {
+     "text": "responde por lesão corporal seguida de morte, pois agiu com dolo nos golpes e o resultado mais grave decorreu de desdobramento posterior.",
+     "correct": false,
+     "rationale": "Errado: Carlos agiu com intenção de matar, e não apenas de lesionar; além disso, o resultado morte não lhe é imputado, porque decorreu, por si só, de causa superveniente (CP, Art. 13, § 1º)."
+    }
+   ],
+   "basis": "CP, Art. 13, § 1º",
+   "precedent": null
+  },
+  {
+   "key": "s2-cp-13-25-2",
+   "topic": "cp-13-25",
+   "purpose": "tema",
+   "stem": "Ao apurar os fatos, o Delegado de Polícia constata que Rafael, com intenção de matar, efetuou um disparo contra Jorge, atingindo-o no abdômen. Ao ver a vítima caída, Rafael, por vontade própria, colocou-a em seu carro e a levou ao hospital, onde ela foi operada e sobreviveu, com lesões. À luz do Código Penal, a conduta de Rafael configura",
+   "options": [
+    {
+     "text": "tentativa de homicídio, com a pena do crime consumado diminuída de um a dois terços, pois o resultado morte não ocorreu.",
+     "correct": false,
+     "rationale": "Errado: a tentativa pressupõe que o crime não se consume por circunstâncias alheias à vontade do agente (CP, Art. 14, II); aqui foi o próprio Rafael quem, voluntariamente, impediu o resultado."
+    },
+    {
+     "text": "desistência voluntária, já que Rafael abandonou a execução antes de esgotar os meios de que dispunha.",
+     "correct": false,
+     "rationale": "Errado: Rafael não deixou de prosseguir na execução; ele a completou ao atingir a vítima e depois agiu para impedir o resultado, o que caracteriza o arrependimento eficaz, segunda hipótese do Art. 15 do CP."
+    },
+    {
+     "text": "arrependimento posterior, com redução de pena de um a dois terços, por ter reparado o dano antes do recebimento da denúncia.",
+     "correct": false,
+     "rationale": "Errado: o Art. 16 do CP só se aplica a crimes cometidos sem violência ou grave ameaça à pessoa e supõe reparação do dano ou restituição da coisa, o que não é o caso."
+    },
+    {
+     "text": "fato atípico, pois a voluntariedade do socorro afasta a punição por qualquer ato anterior.",
+     "correct": false,
+     "rationale": "Errado: o Art. 15 do CP afasta a punição pelo crime visado, mas o agente responde pelos atos já praticados, no caso as lesões corporais."
+    },
+    {
+     "text": "arrependimento eficaz, respondendo ele apenas pelos atos já praticados, isto é, pelas lesões corporais causadas.",
+     "correct": true,
+     "rationale": "Certo: o agente que, voluntariamente, impede que o resultado se produza só responde pelos atos já praticados (CP, Art. 15)."
+    }
+   ],
+   "basis": "CP, Art. 15",
+   "precedent": null
+  },
+  {
+   "key": "s2-cp-13-25-3",
+   "topic": "cp-13-25",
+   "purpose": "tema",
+   "stem": "De madrugada, em rua com sucessivos registros recentes de roubo, Paulo, ao chegar em casa, foi abordado por um homem encapuzado que, em tom ríspido, levou rapidamente a mão à cintura e gritou 'perdeu'. Supondo estar sendo assaltado, Paulo, que tinha a posse regular de uma arma, disparou e feriu o homem. Apurou-se depois que se tratava de um conhecido que pretendia lhe pregar um susto e retirava da cintura um telefone celular. Considerando que o Delegado de Polícia concluiu que o erro de Paulo foi plenamente justificado pelas circunstâncias, é correto afirmar que",
+   "options": [
+    {
+     "text": "Paulo é isento de pena, porque, por erro plenamente justificado pelas circunstâncias, supôs situação de fato que, se existisse, tornaria a ação legítima.",
+     "correct": true,
+     "rationale": "Certo: trata-se de descriminante putativa; é isento de pena quem, por erro plenamente justificado, supõe situação de fato que tornaria a ação legítima (CP, Art. 20, § 1º, primeira parte)."
+    },
+    {
+     "text": "Paulo responde por lesão corporal dolosa, com pena diminuída de um sexto a um terço, por ter incorrido em erro evitável sobre a ilicitude do fato.",
+     "correct": false,
+     "rationale": "Errado: a redução de um sexto a um terço é do erro evitável sobre a ilicitude do fato (CP, Art. 21); Paulo errou sobre a situação de fato, e o erro foi plenamente justificado (CP, Art. 20, § 1º)."
+    },
+    {
+     "text": "Paulo responde por lesão corporal culposa em qualquer caso, pois o erro sobre a situação de fato sempre deriva de culpa.",
+     "correct": false,
+     "rationale": "Errado: a punição a título de culpa só ocorre quando o erro deriva de culpa e o fato é punível como crime culposo; sendo o erro plenamente justificado, há isenção de pena (CP, Art. 20, § 1º, segunda parte)."
+    },
+    {
+     "text": "Paulo agiu em legítima defesa real, pois a agressão iminente se presume quando o fato ocorre em local de risco.",
+     "correct": false,
+     "rationale": "Errado: a legítima defesa real exige injusta agressão, atual ou iminente, efetivamente existente (CP, Art. 25); aqui a agressão era apenas imaginada, o que configura descriminante putativa."
+    },
+    {
+     "text": "Paulo não pode invocar o erro, pois o desconhecimento da lei é inescusável.",
+     "correct": false,
+     "rationale": "Errado: a regra do desconhecimento da lei (CP, Art. 21) não se confunde com o erro sobre a situação de fato, que tem disciplina própria no Art. 20, § 1º, do CP."
+    }
+   ],
+   "basis": "CP, Art. 20, § 1º",
+   "precedent": null
+  },
+  {
+   "key": "s2-cp-13-25-4",
+   "topic": "cp-13-25",
+   "purpose": "tema",
+   "stem": "Durante um roubo a uma farmácia em Duque de Caxias, o criminoso passou a manter uma funcionária como refém, com a arma apontada para a cabeça dela, ameaçando atirar. Frustradas as negociações, o Delegado de Polícia que comandava a ação, avaliando o risco concreto à refém, efetuou um único disparo, que atingiu o criminoso e fez cessar a ameaça. À luz do Código Penal, é correto afirmar que",
+   "options": [
+    {
+     "text": "o parágrafo único do art. 25 dispensa o agente de segurança pública da observância da moderação e da necessidade dos meios, bastando a existência de refém.",
+     "correct": false,
+     "rationale": "Errado: o parágrafo único do Art. 25 do CP exige expressamente que sejam observados os requisitos do caput, entre eles o uso moderado dos meios necessários."
+    },
+    {
+     "text": "a hipótese só pode ser enquadrada como estrito cumprimento de dever legal, pois a legítima defesa de terceiro não se aplica a agentes de segurança pública.",
+     "correct": false,
+     "rationale": "Errado: o caput do Art. 25 do CP abrange a defesa de direito de outrem, e o parágrafo único considera expressamente em legítima defesa o agente de segurança pública na situação de refém."
+    },
+    {
+     "text": "considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes, desde que observados os requisitos do caput do art. 25.",
+     "correct": true,
+     "rationale": "Certo: é a previsão do parágrafo único do Art. 25 do CP, condicionada aos requisitos do caput (injusta agressão atual ou iminente e uso moderado dos meios necessários)."
+    },
+    {
+     "text": "a excludente exige que a agressão à refém já tenha se iniciado, não bastando o mero risco de agressão.",
+     "correct": false,
+     "rationale": "Errado: o parágrafo único do Art. 25 do CP refere-se a agressão ou risco de agressão à vítima mantida refém."
+    },
+    {
+     "text": "reconhecida a excludente, o agente não responderá por eventual excesso, ainda que culposo, por se tratar de hipótese especial.",
+     "correct": false,
+     "rationale": "Errado: em qualquer das excludentes do Art. 23 do CP, o agente responde pelo excesso doloso ou culposo (CP, Art. 23, parágrafo único)."
+    }
+   ],
+   "basis": "CP, Art. 25, parágrafo único; Art. 23, parágrafo único",
+   "precedent": null
+  },
+  {
+   "key": "s2-cp-13-25-5",
+   "topic": "cp-13-25",
+   "purpose": "simulado",
+   "stem": "Marina, contratada por um clube para atuar como salva-vidas na piscina, percebeu que uma criança se afogava e, embora pudesse socorrê-la sem nenhum risco pessoal, nada fez, por desinteresse. A criança morreu. Ao analisar o fato, o Delegado de Polícia deve considerar que",
+   "options": [
+    {
+     "text": "Marina responde apenas por não ter prestado socorro, pois o dever de agir para evitar o resultado só incumbe a quem tem, por lei, obrigação de cuidado, proteção ou vigilância.",
+     "correct": false,
+     "rationale": "Errado: o dever de agir também incumbe a quem, de outra forma, assumiu a responsabilidade de impedir o resultado e a quem criou o risco com seu comportamento anterior (CP, Art. 13, § 2º, b e c)."
+    },
+    {
+     "text": "a omissão de Marina é penalmente relevante, pois ela assumiu a responsabilidade de impedir o resultado e devia e podia agir, de modo que o resultado lhe pode ser imputado.",
+     "correct": true,
+     "rationale": "Certo: a omissão é penalmente relevante quando o omitente devia e podia agir; o dever incumbe a quem, de outra forma, assumiu a responsabilidade de impedir o resultado (CP, Art. 13, § 2º, b)."
+    },
+    {
+     "text": "a omissão só seria relevante se Marina tivesse, com seu comportamento anterior, criado o risco do afogamento.",
+     "correct": false,
+     "rationale": "Errado: a criação do risco por comportamento anterior é apenas uma das três fontes do dever de agir (CP, Art. 13, § 2º, c); Marina se enquadra na alínea b."
+    },
+    {
+     "text": "como Marina não praticou ação alguma, não pode ser considerada causa do resultado, já que o Código Penal só considera causa a conduta positiva.",
+     "correct": false,
+     "rationale": "Errado: o Art. 13, caput, do CP considera causa a ação ou omissão sem a qual o resultado não teria ocorrido."
+    },
+    {
+     "text": "a omissão seria penalmente relevante ainda que Marina não pudesse agir, bastando a existência do dever de agir.",
+     "correct": false,
+     "rationale": "Errado: a relevância da omissão exige que o omitente devesse e pudesse agir para evitar o resultado (CP, Art. 13, § 2º)."
+    }
+   ],
+   "basis": "CP, Art. 13, caput e § 2º",
+   "precedent": null
+  },
+  {
+   "key": "s2-cp-13-25-6",
+   "topic": "cp-13-25",
+   "purpose": "simulado",
+   "stem": "Ricardo, querendo matar seu desafeto, entrou de madrugada na casa dele e disparou várias vezes contra o corpo deitado na cama. O laudo necroscópico concluiu que a vítima havia morrido horas antes, de infarto, sem qualquer relação com a conduta de Ricardo. Quanto ao homicídio, o Delegado de Polícia deve concluir que",
+   "options": [
+    {
+     "text": "há tentativa de homicídio, com a pena diminuída de um a dois terços, porque a execução foi iniciada e o resultado não ocorreu por circunstâncias alheias à vontade do agente.",
+     "correct": false,
+     "rationale": "Errado: não se pune a tentativa quando, por absoluta impropriedade do objeto, é impossível consumar-se o crime (CP, Art. 17); não se aplica o Art. 14, II e parágrafo único."
+    },
+    {
+     "text": "há homicídio consumado, já que Ricardo quis o resultado e praticou todos os atos executórios.",
+     "correct": false,
+     "rationale": "Errado: o crime só se consuma quando nele se reúnem todos os elementos da definição legal (CP, Art. 14, I); não se mata quem já está morto."
+    },
+    {
+     "text": "só haveria crime impossível se o meio empregado fosse absolutamente ineficaz, o que não ocorreu, pois a arma funcionava.",
+     "correct": false,
+     "rationale": "Errado: o Art. 17 do CP prevê duas hipóteses autônomas, a ineficácia absoluta do meio e a absoluta impropriedade do objeto; basta esta última."
+    },
+    {
+     "text": "não há tentativa punível, pois, por absoluta impropriedade do objeto, era impossível consumar-se o crime.",
+     "correct": true,
+     "rationale": "Certo: é o crime impossível por absoluta impropriedade do objeto, em que não se pune a tentativa (CP, Art. 17)."
+    },
+    {
+     "text": "a absoluta impropriedade do objeto apenas reduz a pena de um a dois terços, como na tentativa comum.",
+     "correct": false,
+     "rationale": "Errado: no crime impossível, a tentativa não é punida (CP, Art. 17); a redução de um a dois terços é a da tentativa punível (CP, Art. 14, parágrafo único)."
+    }
+   ],
+   "basis": "CP, Art. 17",
+   "precedent": null
+  },
+  {
+   "key": "s2-cp-13-25-7",
+   "topic": "cp-13-25",
+   "purpose": "simulado",
+   "stem": "Antônio, estrangeiro recém-chegado ao país, praticou conduta que é lícita em seu país de origem, acreditando sinceramente que também o fosse no Brasil. Ao relatar o inquérito, o Delegado de Polícia examina a incidência do art. 21 do Código Penal. Assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "Se o erro sobre a ilicitude do fato for evitável, a pena será diminuída de um a dois terços.",
+     "correct": false,
+     "rationale": "Errado: no erro evitável sobre a ilicitude, a pena poderá ser diminuída de um sexto a um terço (CP, Art. 21, caput)."
+    },
+    {
+     "text": "O erro sobre a ilicitude do fato exclui o dolo e permite a punição por crime culposo, se previsto em lei.",
+     "correct": false,
+     "rationale": "Errado: esse é o efeito do erro sobre elemento constitutivo do tipo (CP, Art. 20, caput); o erro sobre a ilicitude isenta de pena ou a diminui (CP, Art. 21)."
+    },
+    {
+     "text": "Considera-se inevitável o erro sempre que o agente atua sem consciência da ilicitude, ainda que lhe fosse possível atingi-la nas circunstâncias.",
+     "correct": false,
+     "rationale": "Errado: nesse caso o erro é evitável, pois era possível ao agente, nas circunstâncias, ter ou atingir a consciência da ilicitude (CP, Art. 21, parágrafo único)."
+    },
+    {
+     "text": "Como o desconhecimento da lei é inescusável, a alegação de erro sobre a ilicitude do fato é irrelevante e não produz efeito na pena.",
+     "correct": false,
+     "rationale": "Errado: o Art. 21 do CP distingue o desconhecimento da lei, inescusável, do erro sobre a ilicitude do fato, que isenta de pena se inevitável ou permite reduzi-la se evitável."
+    },
+    {
+     "text": "Se o erro sobre a ilicitude do fato for inevitável, Antônio ficará isento de pena; se evitável, a pena poderá ser diminuída de um sexto a um terço.",
+     "correct": true,
+     "rationale": "Certo: é a disciplina do erro sobre a ilicitude do fato (CP, Art. 21, caput)."
+    }
+   ],
+   "basis": "CP, Art. 21",
+   "precedent": null
+  },
+  {
+   "key": "s2-cpp-prisoes-1",
+   "topic": "cpp-prisoes",
+   "purpose": "tema",
+   "stem": "Um cidadão conduz à delegacia um homem que ele perseguiu logo após este subtrair o celular de uma pedestre, que não compareceu. Ninguém mais presenciou a subtração. Na delegacia, duas pessoas que aguardavam atendimento presenciam a apresentação do preso. O conduzido não se recusa a assinar os termos. Nesse cenário, o Delegado de Polícia deve",
+   "options": [
+    {
+     "text": "deixar de lavrar o auto, por falta de testemunhas da infração, instaurar inquérito por portaria e liberar o conduzido.",
+     "correct": false,
+     "rationale": "Errado: a falta de testemunhas da infração não impede o auto de prisão em flagrante (CPP, Art. 304, § 2º)."
+    },
+    {
+     "text": "lavrar o auto, que será assinado, com o condutor, por pelo menos duas pessoas que tenham testemunhado a apresentação do preso.",
+     "correct": true,
+     "rationale": "Certo: na falta de testemunhas da infração, assinam o auto, com o condutor, pelo menos duas pessoas que tenham testemunhado a apresentação do preso à autoridade (CPP, Art. 304, § 2º)."
+    },
+    {
+     "text": "lavrar o auto apenas com a assinatura do condutor, dispensadas outras assinaturas, por ser ele o único que presenciou a perseguição.",
+     "correct": false,
+     "rationale": "Errado: o Art. 304, § 2º, do CPP exige, além do condutor, a assinatura de pelo menos duas pessoas que testemunharam a apresentação do preso."
+    },
+    {
+     "text": "lavrar o auto com a assinatura de duas testemunhas que tenham ouvido sua leitura na presença do preso, regra própria da falta de testemunhas da infração.",
+     "correct": false,
+     "rationale": "Errado: a assinatura por duas testemunhas que ouviram a leitura é a regra para quando o acusado se recusa a assinar, não sabe ou não pode fazê-lo (CPP, Art. 304, § 3º), situação diversa da descrita."
+    },
+    {
+     "text": "aguardar o comparecimento da vítima para só então lavrar o auto, pois sua oitiva é requisito de validade da prisão em flagrante.",
+     "correct": false,
+     "rationale": "Errado: o Art. 304 do CPP prevê a oitiva do condutor, das testemunhas que o acompanharem e o interrogatório do preso, sem condicionar a lavratura à oitiva do ofendido."
+    }
+   ],
+   "basis": "CPP, Art. 304, §§ 2º e 3º",
+   "precedent": null
+  },
+  {
+   "key": "s2-cpp-prisoes-2",
+   "topic": "cpp-prisoes",
+   "purpose": "tema",
+   "stem": "Marina foi presa em flagrante às 22h de um sábado. Na delegacia, declarou não ter advogado e indicou sua irmã para ser avisada da prisão. Quanto às providências que cabem ao Delegado de Polícia, à luz do CPP, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "A comunicação à família pode aguardar a conclusão do auto, desde que feita em até 24 horas após a prisão.",
+     "correct": false,
+     "rationale": "Errado: a prisão e o local onde se encontra o preso devem ser comunicados imediatamente ao juiz competente, ao Ministério Público e à família do preso ou à pessoa por ele indicada (CPP, Art. 306, caput)."
+    },
+    {
+     "text": "O auto de prisão em flagrante deve ser encaminhado ao juiz em até 48 horas, prazo em que também se remete cópia à Defensoria Pública.",
+     "correct": false,
+     "rationale": "Errado: o prazo é de até 24 horas após a realização da prisão (CPP, Art. 306, § 1º)."
+    },
+    {
+     "text": "A cópia integral do auto só será remetida à Defensoria Pública se a presa requerer expressamente assistência jurídica gratuita.",
+     "correct": false,
+     "rationale": "Errado: a remessa de cópia integral à Defensoria Pública decorre do simples fato de o autuado não informar o nome de seu advogado (CPP, Art. 306, § 1º)."
+    },
+    {
+     "text": "A prisão e o local onde Marina se encontra devem ser comunicados imediatamente ao juiz competente, ao Ministério Público e à irmã indicada; em até 24 horas, o auto deve ser encaminhado ao juiz, com cópia integral à Defensoria Pública, e a nota de culpa deve ser entregue à presa, mediante recibo.",
+     "correct": true,
+     "rationale": "Certo: é o que dispõem o caput e os §§ 1º e 2º do Art. 306 do CPP."
+    },
+    {
+     "text": "A nota de culpa, entregue em até 24 horas, deve conter o motivo da prisão e a qualificação da vítima, dispensado o nome do condutor para preservá-lo.",
+     "correct": false,
+     "rationale": "Errado: a nota de culpa, assinada pela autoridade, contém o motivo da prisão, o nome do condutor e os das testemunhas (CPP, Art. 306, § 2º)."
+    }
+   ],
+   "basis": "CPP, Art. 306, caput e §§ 1º e 2º",
+   "precedent": null
+  },
+  {
+   "key": "s2-cpp-prisoes-3",
+   "topic": "cpp-prisoes",
+   "purpose": "tema",
+   "stem": "João foi preso em flagrante por roubo com emprego de arma, e o Delegado de Polícia remeteu o auto ao juízo dentro do prazo legal. Por dificuldades operacionais, a audiência de custódia não foi realizada nas 24 horas seguintes à prisão, e outras 24 horas transcorreram sem o ato. A defesa sustenta que a prisão se tornou automaticamente ilegal e deve ser relaxada de imediato, com base no art. 310, § 4º, do CPP. Considerando o entendimento do STF sobre esse dispositivo, é correto afirmar que",
+   "options": [
+    {
+     "text": "o decurso do prazo sem audiência de custódia não gera, por si só, o relaxamento automático da prisão; cabe ao juiz avaliar a possibilidade de prorrogação excepcional ou de realização por videoconferência, sem prejuízo da decretação imediata da preventiva, se presentes seus requisitos.",
+     "correct": true,
+     "rationale": "Certo: o STF deu interpretação conforme ao Art. 310, § 4º, do CPP, afastando o relaxamento automático; o juiz avalia a prorrogação excepcional ou a videoconferência, sem prejuízo da imediata decretação da preventiva."
+    },
+    {
+     "text": "o relaxamento é automático e obrigatório após 48 horas da prisão, vedada a decretação da preventiva no mesmo procedimento.",
+     "correct": false,
+     "rationale": "Errado: o STF afastou o relaxamento automático, e o próprio Art. 310, § 4º, do CPP ressalva a possibilidade de imediata decretação da preventiva."
+    },
+    {
+     "text": "o Delegado de Polícia, constatado o decurso do prazo, deve relaxar a prisão e pôr o preso em liberdade.",
+     "correct": false,
+     "rationale": "Errado: a audiência de custódia e as decisões do Art. 310 do CPP são atos do juiz; além disso, o STF afastou o relaxamento automático pelo simples decurso do prazo."
+    },
+    {
+     "text": "a não realização da audiência no prazo converte a prisão em flagrante em preventiva por força de lei, dispensando decisão fundamentada.",
+     "correct": false,
+     "rationale": "Errado: a conversão em preventiva exige decisão judicial fundamentada, com os requisitos do Art. 312 e a inadequação das cautelares diversas (CPP, Art. 310, II e § 6º; Art. 315)."
+    },
+    {
+     "text": "o prazo para a audiência de custódia é de 72 horas, de modo que ainda não há qualquer irregularidade.",
+     "correct": false,
+     "rationale": "Errado: o caput do Art. 310 do CPP fixa o prazo máximo de até 24 horas após a realização da prisão."
+    }
+   ],
+   "basis": "CPP, Art. 310, caput e § 4º",
+   "precedent": "STF, ADIs 6.298, 6.299, 6.300 e 6.305: interpretação conforme do art. 310, § 4º, do CPP, sem relaxamento automático pelo decurso do prazo."
+  },
+  {
+   "key": "s2-cpp-prisoes-4",
+   "topic": "cpp-prisoes",
+   "purpose": "tema",
+   "stem": "No curso de inquérito policial que apura homicídio, o Delegado de Polícia reúne elementos concretos de que o investigado vem ameaçando testemunhas. Ainda não há ação penal. Sobre a prisão preventiva nessa fase, é correto afirmar que",
+   "options": [
+    {
+     "text": "só é cabível após o oferecimento da denúncia, devendo o Delegado, até lá, limitar-se a representar por medidas cautelares diversas.",
+     "correct": false,
+     "rationale": "Errado: a prisão preventiva cabe em qualquer fase da investigação policial ou do processo penal (CPP, Art. 311)."
+    },
+    {
+     "text": "pode ser decretada pelo juiz de ofício, ao tomar conhecimento das ameaças pelos autos do inquérito.",
+     "correct": false,
+     "rationale": "Errado: o Art. 311 do CPP condiciona a decretação a requerimento do Ministério Público, do querelante ou do assistente, ou a representação da autoridade policial; não há previsão de decretação de ofício."
+    },
+    {
+     "text": "pode ser decretada pelo próprio Delegado de Polícia, por despacho fundamentado, com posterior comunicação ao juiz em 24 horas.",
+     "correct": false,
+     "rationale": "Errado: a prisão preventiva é decretada pelo juiz; à autoridade policial cabe representar por ela (CPP, Art. 311)."
+    },
+    {
+     "text": "pode ser decretada pelo juiz mediante representação da autoridade policial ou requerimento do Ministério Público, não sendo admitida a decretação de ofício.",
+     "correct": true,
+     "rationale": "Certo: em qualquer fase da investigação ou do processo, a preventiva é decretada pelo juiz a requerimento do Ministério Público, do querelante ou do assistente, ou por representação da autoridade policial (CPP, Art. 311)."
+    },
+    {
+     "text": "pode ser decretada com base apenas na gravidade abstrata do homicídio, dispensada a demonstração de perigo concreto.",
+     "correct": false,
+     "rationale": "Errado: é incabível a preventiva com base em gravidade abstrata do delito, devendo ser concretamente demonstrados a periculosidade e o risco (CPP, Art. 312, § 4º)."
+    }
+   ],
+   "basis": "CPP, Art. 311",
+   "precedent": null
+  },
+  {
+   "key": "s2-cpp-prisoes-5",
+   "topic": "cpp-prisoes",
+   "purpose": "simulado",
+   "stem": "Em investigação de extorsão mediante sequestro, o Delegado de Polícia localiza, cinco dias após a captura da vítima, o cativeiro em que ela ainda é mantida por dois vigias. Quanto à prisão desses vigias, é correto afirmar que",
+   "options": [
+    {
+     "text": "não cabe prisão em flagrante, pois já se passaram mais de 24 horas do início da execução, sendo necessária ordem judicial.",
+     "correct": false,
+     "rationale": "Errado: nas infrações permanentes, o agente está em flagrante enquanto não cessar a permanência, independentemente do tempo decorrido desde o início (CPP, Art. 303)."
+    },
+    {
+     "text": "só cabe prisão em flagrante se os vigias forem perseguidos logo após a libertação da vítima.",
+     "correct": false,
+     "rationale": "Errado: a perseguição logo após é apenas uma das hipóteses de flagrante (CPP, Art. 302, III); enquanto a vítima é mantida no cativeiro, a infração está sendo cometida e a permanência não cessou (CPP, Art. 303)."
+    },
+    {
+     "text": "é cabível a prisão em flagrante, pois, nas infrações permanentes, entende-se o agente em flagrante delito enquanto não cessar a permanência.",
+     "correct": true,
+     "rationale": "Certo: é a regra do Art. 303 do CPP; a autoridade policial e seus agentes deverão prender quem for encontrado em flagrante (CPP, Art. 301)."
+    },
+    {
+     "text": "a prisão em flagrante é mera faculdade da autoridade policial, que pode optar por apenas representar pela preventiva.",
+     "correct": false,
+     "rationale": "Errado: qualquer do povo poderá, mas as autoridades policiais e seus agentes deverão prender quem quer que seja encontrado em flagrante delito (CPP, Art. 301)."
+    },
+    {
+     "text": "cabe prisão em flagrante apenas do autor que capturou a vítima, não dos vigias que passaram a atuar depois.",
+     "correct": false,
+     "rationale": "Errado: quem mantém a vítima no cativeiro participa da infração enquanto dura a permanência e está em flagrante delito (CPP, Art. 303)."
+    }
+   ],
+   "basis": "CPP, Art. 303; Art. 301",
+   "precedent": null
+  },
+  {
+   "key": "s2-cpp-prisoes-6",
+   "topic": "cpp-prisoes",
+   "purpose": "simulado",
+   "stem": "Ao concluir inquérito que apura crime doloso cuja pena privativa de liberdade máxima cominada é de 4 anos, o Delegado de Polícia avalia representar pela prisão preventiva do investigado, que é primário, tem identidade civil comprovada e há indícios de que pretende fugir. O fato não se enquadra nas demais hipóteses do art. 313 do CPP. Nesse contexto, é correto afirmar que",
+   "options": [
+    {
+     "text": "a preventiva é admitida, pois o inciso I do art. 313 abrange crimes dolosos com pena máxima igual ou superior a 4 anos.",
+     "correct": false,
+     "rationale": "Errado: o Art. 313, I, do CPP exige pena privativa de liberdade máxima superior a 4 anos; pena máxima de exatamente 4 anos não basta."
+    },
+    {
+     "text": "a preventiva é admitida em qualquer crime doloso, bastando a presença do perigo de fuga previsto no art. 312.",
+     "correct": false,
+     "rationale": "Errado: além dos fundamentos do Art. 312, a preventiva exige o enquadramento em uma das hipóteses de admissibilidade do Art. 313 do CPP."
+    },
+    {
+     "text": "a preventiva seria admitida se o crime fosse culposo, desde que a pena máxima superasse 4 anos.",
+     "correct": false,
+     "rationale": "Errado: o Art. 313, I, do CPP refere-se apenas a crimes dolosos."
+    },
+    {
+     "text": "a preventiva é admitida por ser requerida ao fim do inquérito, como decorrência imediata da investigação criminal.",
+     "correct": false,
+     "rationale": "Errado: não se admite a preventiva como decorrência imediata de investigação criminal ou da apresentação ou recebimento de denúncia (CPP, Art. 313, § 2º)."
+    },
+    {
+     "text": "a preventiva não é admitida com base no inciso I do art. 313, que exige crime doloso punido com pena privativa de liberdade máxima superior a 4 anos.",
+     "correct": true,
+     "rationale": "Certo: o limite do Art. 313, I, do CPP é pena máxima superior a 4 anos; não incidindo outra hipótese do artigo, a preventiva não é admitida."
+    }
+   ],
+   "basis": "CPP, Art. 313, I e § 2º",
+   "precedent": null
+  },
+  {
+   "key": "s2-cpp-prisoes-7",
+   "topic": "cpp-prisoes",
+   "purpose": "simulado",
+   "stem": "Em inquérito presidido pelo Delegado de Polícia, o investigado teve a prisão preventiva decretada pelo juiz, mediante representação da autoridade policial. Passados mais de três meses, a defesa aponta que não houve nenhuma reavaliação da custódia. Sobre o tema, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "O órgão emissor da decisão deve revisar a necessidade da manutenção da preventiva a cada 90 dias, mediante decisão fundamentada, de ofício.",
+     "correct": true,
+     "rationale": "Certo: é o dever de revisão periódica previsto no Art. 316, parágrafo único, do CPP."
+    },
+    {
+     "text": "A revisão periódica cabe à autoridade policial, que deve relatar a cada 90 dias a necessidade da custódia ao juiz.",
+     "correct": false,
+     "rationale": "Errado: o dever de revisão é do órgão emissor da decisão que decretou a preventiva (CPP, Art. 316, parágrafo único)."
+    },
+    {
+     "text": "A revisão deve ocorrer a cada 60 dias e depende de provocação da defesa.",
+     "correct": false,
+     "rationale": "Errado: o prazo é de 90 dias e a revisão é feita de ofício (CPP, Art. 316, parágrafo único)."
+    },
+    {
+     "text": "A revisão periódica só é obrigatória após o recebimento da denúncia, não alcançando a fase de investigação.",
+     "correct": false,
+     "rationale": "Errado: o Art. 316, parágrafo único, do CPP impõe a revisão a partir da decretação da preventiva, sem restringi-la à fase processual."
+    },
+    {
+     "text": "Uma vez decretada, a preventiva só pode ser revogada a pedido da defesa, vedada a revogação de ofício.",
+     "correct": false,
+     "rationale": "Errado: o juiz pode, de ofício ou a pedido das partes, revogar a preventiva se verificar a falta de motivo para que subsista (CPP, Art. 316, caput)."
+    }
+   ],
+   "basis": "CPP, Art. 316, caput e parágrafo único",
+   "precedent": null
+  },
+  {
+   "key": "s2-cf-144-1",
+   "topic": "cf-144",
+   "purpose": "tema",
+   "stem": "Acerca das disposições gerais do art. 144 da Constituição Federal, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "A segurança pública é dever exclusivo do Estado, não cabendo aos particulares nenhuma responsabilidade na matéria.",
+     "correct": false,
+     "rationale": "Errado: a segurança pública é dever do Estado, direito e responsabilidade de todos (CF, Art. 144, caput)."
+    },
+    {
+     "text": "Os Municípios poderão constituir guardas municipais destinadas ao policiamento ostensivo geral e à apuração de infrações penais em seu território.",
+     "correct": false,
+     "rationale": "Errado: as guardas municipais destinam-se à proteção dos bens, serviços e instalações do Município, conforme dispuser a lei (CF, Art. 144, § 8º)."
+    },
+    {
+     "text": "A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio.",
+     "correct": true,
+     "rationale": "Certo: reproduz o caput do Art. 144 da CF."
+    },
+    {
+     "text": "A remuneração dos servidores policiais dos órgãos do art. 144 é fixada livremente por cada ente federativo, sem vinculação a regra constitucional específica.",
+     "correct": false,
+     "rationale": "Errado: a remuneração desses servidores será fixada na forma do § 4º do art. 39 da CF (CF, Art. 144, § 9º)."
+    },
+    {
+     "text": "A segurança viária, no âmbito dos Estados e dos Municípios, compete às polícias civis, como parte de suas funções de polícia judiciária.",
+     "correct": false,
+     "rationale": "Errado: a segurança viária compete, no âmbito dos Estados, do DF e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito (CF, Art. 144, § 10, II)."
+    }
+   ],
+   "basis": "CF, Art. 144, caput e §§ 8º, 9º e 10",
+   "precedent": null
+  },
+  {
+   "key": "s2-cf-144-2",
+   "topic": "cf-144",
+   "purpose": "tema",
+   "stem": "Em Niterói, ocorre um homicídio doloso em via pública. A primeira equipe a chegar ao local é de policiamento ostensivo, que isola e preserva a cena; uma equipe da guarda municipal também comparece. Discute-se, então, a quem cabe investigar o crime. À luz do art. 144 da Constituição Federal, a apuração da infração cabe",
+   "options": [
+    {
+     "text": "à polícia militar, por ter sido a primeira a chegar ao local, já que lhe cabe a preservação da ordem pública.",
+     "correct": false,
+     "rationale": "Errado: às polícias militares cabem a polícia ostensiva e a preservação da ordem pública (CF, Art. 144, § 5º), e não a apuração de infrações penais comuns."
+    },
+    {
+     "text": "à guarda municipal, por se tratar de crime ocorrido em via pública do Município.",
+     "correct": false,
+     "rationale": "Errado: as guardas municipais destinam-se à proteção dos bens, serviços e instalações municipais (CF, Art. 144, § 8º)."
+    },
+    {
+     "text": "à polícia civil, desde que sua direção seja exercida por ocupante de cargo em comissão de livre nomeação do Governador.",
+     "correct": false,
+     "rationale": "Errado: as polícias civis são dirigidas por delegados de polícia de carreira (CF, Art. 144, § 4º)."
+    },
+    {
+     "text": "à polícia civil apenas depois de concluída a investigação preliminar e a oitiva das testemunhas pela equipe de policiamento ostensivo.",
+     "correct": false,
+     "rationale": "Errado: a apuração das infrações penais, exceto as militares, incumbe às polícias civis desde o início (CF, Art. 144, § 4º); à polícia militar cabe a polícia ostensiva (§ 5º)."
+    },
+    {
+     "text": "à polícia civil, dirigida por delegado de polícia de carreira, à qual incumbem as funções de polícia judiciária e a apuração de infrações penais, ressalvada a competência da União e exceto as militares.",
+     "correct": true,
+     "rationale": "Certo: é a atribuição das polícias civis prevista no Art. 144, § 4º, da CF."
+    }
+   ],
+   "basis": "CF, Art. 144, §§ 4º, 5º e 8º",
+   "precedent": null
+  },
+  {
+   "key": "s2-cf-144-3",
+   "topic": "cf-144",
+   "purpose": "tema",
+   "stem": "Em debate sobre a estrutura da segurança pública no Estado do Rio de Janeiro, afirma-se que a Polícia Civil, por exercer funções de polícia judiciária, estaria subordinada ao Poder Judiciário estadual. À luz do art. 144, § 6º, da Constituição Federal, a Polícia Civil do Rio de Janeiro subordina-se",
+   "options": [
+    {
+     "text": "ao Tribunal de Justiça do Estado, por auxiliar a atividade jurisdicional como polícia judiciária.",
+     "correct": false,
+     "rationale": "Errado: o exercício da função de polícia judiciária não gera subordinação ao Judiciário; as polícias civis subordinam-se aos Governadores (CF, Art. 144, § 6º)."
+    },
+    {
+     "text": "ao Governador do Estado, assim como a polícia militar, o corpo de bombeiros militar e a polícia penal estadual.",
+     "correct": true,
+     "rationale": "Certo: as polícias militares e os corpos de bombeiros militares subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores (CF, Art. 144, § 6º)."
+    },
+    {
+     "text": "ao Ministério Público estadual, por ser este o titular da ação penal pública.",
+     "correct": false,
+     "rationale": "Errado: a subordinação das polícias civis é ao Governador do Estado (CF, Art. 144, § 6º)."
+    },
+    {
+     "text": "ao Exército, do qual é força auxiliar e reserva.",
+     "correct": false,
+     "rationale": "Errado: a condição de forças auxiliares e reserva do Exército é atribuída às polícias militares e aos corpos de bombeiros militares, e não às polícias civis; todos se subordinam ao Governador (CF, Art. 144, § 6º)."
+    },
+    {
+     "text": "à União, por integrar o sistema de órgãos de segurança pública previsto no art. 144.",
+     "correct": false,
+     "rationale": "Errado: a integração ao rol do Art. 144 não implica subordinação à União; as polícias civis subordinam-se aos Governadores (CF, Art. 144, § 6º)."
+    }
+   ],
+   "basis": "CF, Art. 144, § 6º",
+   "precedent": null
+  },
+  {
+   "key": "s2-cf-144-4",
+   "topic": "cf-144",
+   "purpose": "tema",
+   "stem": "O Delegado de Polícia titular de uma delegacia na capital fluminense recebe notícia de que um grupo furtou equipamentos de uma agência de empresa pública federal. Considerando o art. 144 da Constituição Federal, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "A apuração cabe à polícia civil, pois as polícias civis exercem a polícia judiciária com exclusividade em todo o território estadual, inclusive quanto a bens da União.",
+     "correct": false,
+     "rationale": "Errado: a atribuição das polícias civis é ressalvada a competência da União (CF, Art. 144, § 4º), e a polícia judiciária da União é exercida com exclusividade pela polícia federal (§ 1º, IV)."
+    },
+    {
+     "text": "A apuração cabe à polícia rodoviária federal, órgão da União com atribuição residual de investigação.",
+     "correct": false,
+     "rationale": "Errado: a polícia rodoviária federal destina-se ao patrulhamento ostensivo das rodovias federais (CF, Art. 144, § 2º)."
+    },
+    {
+     "text": "Por se tratar de infração em detrimento de bens de empresa pública federal, a apuração insere-se na competência da União ressalvada no § 4º, cabendo à polícia federal, que exerce com exclusividade a polícia judiciária da União.",
+     "correct": true,
+     "rationale": "Certo: cabe à polícia federal apurar infrações em detrimento de bens, serviços e interesses da União ou de suas empresas públicas e exercer com exclusividade a polícia judiciária da União (CF, Art. 144, § 1º, I e IV), o que está ressalvado na atribuição das polícias civis (§ 4º)."
+    },
+    {
+     "text": "A ressalva do § 4º alcança apenas as infrações militares, de modo que a polícia civil é competente para todos os demais crimes.",
+     "correct": false,
+     "rationale": "Errado: o § 4º do Art. 144 da CF contém duas restrições distintas: ressalva a competência da União e exclui as infrações militares."
+    },
+    {
+     "text": "A apuração caberá à polícia civil se a empresa pública federal assim requerer, pois a atribuição federal é facultativa.",
+     "correct": false,
+     "rationale": "Errado: a atribuição decorre diretamente da Constituição, sem depender de requerimento do ofendido (CF, Art. 144, § 1º, I e IV, e § 4º)."
+    }
+   ],
+   "basis": "CF, Art. 144, § 1º, I e IV, e § 4º",
+   "precedent": null
+  },
+  {
+   "key": "s2-cf-144-5",
+   "topic": "cf-144",
+   "purpose": "simulado",
+   "stem": "Um detento é morto a golpes de arma artesanal no interior de um presídio estadual no Rio de Janeiro. Sobre as atribuições constitucionais envolvidas, é correto afirmar que",
+   "options": [
+    {
+     "text": "a apuração do homicídio incumbe à polícia penal, por ter ocorrido dentro do estabelecimento penal.",
+     "correct": false,
+     "rationale": "Errado: às polícias penais cabe a segurança dos estabelecimentos penais (CF, Art. 144, § 5º-A); a apuração de infrações penais incumbe às polícias civis (§ 4º)."
+    },
+    {
+     "text": "a polícia penal não integra o rol dos órgãos de segurança pública do art. 144, sendo mero serviço administrativo do sistema prisional.",
+     "correct": false,
+     "rationale": "Errado: as polícias penais federal, estaduais e distrital integram expressamente o rol do Art. 144 da CF (inciso VI)."
+    },
+    {
+     "text": "à polícia penal, vinculada ao órgão administrador do sistema penal, cabe a segurança dos estabelecimentos penais, enquanto a apuração da infração penal incumbe à polícia civil.",
+     "correct": true,
+     "rationale": "Certo: a segurança dos estabelecimentos penais é da polícia penal (CF, Art. 144, § 5º-A), e a apuração de infrações penais, exceto as militares e ressalvada a competência da União, é da polícia civil (§ 4º)."
+    },
+    {
+     "text": "a apuração cabe à polícia militar, à qual incumbe a preservação da ordem pública, inclusive no interior dos presídios.",
+     "correct": false,
+     "rationale": "Errado: às polícias militares cabem a polícia ostensiva e a preservação da ordem pública (CF, Art. 144, § 5º), não a apuração de infrações penais."
+    },
+    {
+     "text": "por se tratar de crime em estabelecimento penal, a apuração é atribuição exclusiva da polícia judiciária da União.",
+     "correct": false,
+     "rationale": "Errado: o fato ocorreu em presídio estadual e não se enquadra nas hipóteses do Art. 144, § 1º, da CF; a apuração cabe à polícia civil (§ 4º)."
+    }
+   ],
+   "basis": "CF, Art. 144, VI, §§ 4º e 5º-A",
+   "precedent": null
+  },
+  {
+   "key": "s3-drogas-crimes-1",
+   "topic": "drogas-crimes",
+   "purpose": "tema",
+   "stem": "O Delegado de Polícia lavrou auto de prisão em flagrante de Marina, surpreendida transportando 300 g de cocaína em um ônibus intermunicipal. As diligências revelaram que ela é primária, tem bons antecedentes e não há elementos de que se dedique a atividades criminosas ou integre organização criminosa. No relatório do inquérito, o Delegado analisou as consequências jurídicas de eventual reconhecimento da forma privilegiada do tráfico. Sobre o tema, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "Reconhecido o privilégio, a pena pode ser reduzida de um sexto a dois terços, admite-se em tese a substituição por penas restritivas de direitos e o crime não tem natureza hedionda.",
+     "correct": true,
+     "rationale": "Certo: o Art. 33, § 4º, prevê redução de um sexto a dois terços para o agente primário, de bons antecedentes, que não se dedique a atividades criminosas nem integre organização criminosa; a expressão que vedava a conversão em restritivas teve a execução suspensa pela Resolução do Senado nº 5/2012, após o STF declará-la inconstitucional, e o STF afastou a natureza hedionda do tráfico privilegiado, orientação positivada no Art. 112, § 5º, da LEP."
+    },
+    {
+     "text": "Reconhecido o privilégio, a pena pode ser reduzida de um terço a dois terços, mantida a vedação legal de conversão em penas restritivas de direitos.",
+     "correct": false,
+     "rationale": "Errado: a fração do Art. 33, § 4º, é de um sexto a dois terços, e a vedação de conversão em restritivas está com a execução suspensa pela Resolução do Senado nº 5/2012."
+    },
+    {
+     "text": "O tráfico privilegiado conserva a natureza de crime equiparado a hediondo, porque a minorante incide apenas na dosimetria e não altera o tipo do caput do Art. 33.",
+     "correct": false,
+     "rationale": "Errado: o STF firmou que o tráfico privilegiado não é hediondo nem equiparado, e a LEP, no Art. 112, § 5º, dispõe expressamente que ele não se considera hediondo ou equiparado."
+    },
+    {
+     "text": "Para a redução basta que o agente seja primário, sendo irrelevantes os antecedentes e a eventual dedicação a atividades criminosas, que só influenciam a fixação da pena-base.",
+     "correct": false,
+     "rationale": "Errado: os requisitos do Art. 33, § 4º, são cumulativos: primariedade, bons antecedentes, não dedicação a atividades criminosas e não integração a organização criminosa."
+    },
+    {
+     "text": "A minorante do Art. 33, § 4º, alcança também os crimes de associação para o tráfico e de financiamento, desde que o agente seja primário e de bons antecedentes.",
+     "correct": false,
+     "rationale": "Errado: a redução incide nos delitos definidos no caput e no § 1º do Art. 33, não nos crimes autônomos dos Arts. 35 e 36."
+    }
+   ],
+   "basis": "Lei 11.343/2006, Art. 33, § 4º; Resolução do Senado nº 5/2012; LEP, Art. 112, § 5º",
+   "precedent": "STF, HC 97.256 (substituição por restritivas) e HC 118.533 (tráfico privilegiado não é hediondo)"
+  },
+  {
+   "key": "s3-drogas-crimes-2",
+   "topic": "drogas-crimes",
+   "purpose": "tema",
+   "stem": "No curso de inquérito, o Delegado de Polícia reuniu interceptações telefônicas demonstrando que Pedro e Lucas mantinham ajuste estável, com divisão de tarefas, para a venda de maconha em uma comunidade, embora tenham sido flagrados em uma única ocasião. Ao elaborar o relatório e indiciar ambos, o Delegado deve considerar que o crime de associação para o tráfico",
+   "options": [
+    {
+     "text": "exige a associação de duas ou mais pessoas para praticar, reiteradamente ou não, crimes dos Arts. 33, caput e § 1º, e 34, com pena de reclusão de 3 a 10 anos e 700 a 1.200 dias-multa.",
+     "correct": true,
+     "rationale": "Certo: é a redação do Art. 35, caput, que se satisfaz com duas pessoas e não exige reiteração para os crimes dos Arts. 33, caput e § 1º, e 34, com a pena indicada."
+    },
+    {
+     "text": "exige ao menos três pessoas associadas, à semelhança da associação criminosa do Código Penal, de modo que a dupla responde apenas pelo tráfico em concurso de agentes.",
+     "correct": false,
+     "rationale": "Errado: o Art. 35 fala em duas ou mais pessoas; o número mínimo de três é do tipo comum de associação criminosa, não do tipo especial da Lei de Drogas."
+    },
+    {
+     "text": "só se configura se demonstrado o propósito de praticar o tráfico de forma reiterada, ficando excluída a associação voltada a crime de maquinário do Art. 34.",
+     "correct": false,
+     "rationale": "Errado: o caput do Art. 35 usa a expressão reiteradamente ou não e inclui expressamente o crime do Art. 34."
+    },
+    {
+     "text": "tem pena de reclusão de 5 a 15 anos, idêntica à do tráfico, por se tratar de crime de mesma gravidade.",
+     "correct": false,
+     "rationale": "Errado: a pena do Art. 35 é de reclusão de 3 a 10 anos e 700 a 1.200 dias-multa; a de 5 a 15 anos é a do Art. 33, caput."
+    },
+    {
+     "text": "abrange a associação para o oferecimento eventual de droga, sem lucro, a pessoa do relacionamento para consumo conjunto.",
+     "correct": false,
+     "rationale": "Errado: o Art. 35 remete apenas aos Arts. 33, caput e § 1º, e 34; o § 3º do Art. 33 não está entre os crimes-fim da associação."
+    }
+   ],
+   "basis": "Lei 11.343/2006, Art. 35, caput",
+   "precedent": null
+  },
+  {
+   "key": "s3-drogas-crimes-3",
+   "topic": "drogas-crimes",
+   "purpose": "tema",
+   "stem": "Em investigação conduzida pela Polícia Civil do Rio de Janeiro, o Delegado de Polícia apurou que Roberto, empresário sem antecedentes, jamais teve contato com a droga, mas fornecia, de forma recorrente, o dinheiro para que terceiros adquirissem e transportassem grandes carregamentos de cocaína. Roberto agia sozinho, sem integrar o grupo. Ao indiciá-lo, a capitulação adequada é",
+   "options": [
+    {
+     "text": "o crime autônomo de financiar ou custear o tráfico, punido com reclusão de 8 a 20 anos e 1.500 a 4.000 dias-multa.",
+     "correct": true,
+     "rationale": "Certo: quem financia ou custeia os crimes dos Arts. 33, caput e § 1º, e 34, sem executá-los, responde pelo Art. 36, com a pena indicada."
+    },
+    {
+     "text": "o tráfico do Art. 33, caput, com a causa de aumento de quem financia ou custeia a prática do crime.",
+     "correct": false,
+     "rationale": "Errado: quem apenas financia, sem executar o tráfico, responde pelo tipo autônomo do Art. 36; a majorante do Art. 40, VII, alcança quem pratica o próprio tráfico e também o financia (entendimento consolidado do STJ)."
+    },
+    {
+     "text": "o crime do Art. 36, punido com reclusão de 3 a 10 anos e 700 a 1.200 dias-multa.",
+     "correct": false,
+     "rationale": "Errado: essa é a pena da associação do Art. 35; o financiamento do Art. 36 é punido com reclusão de 8 a 20 anos e 1.500 a 4.000 dias-multa."
+    },
+    {
+     "text": "a associação para o financiamento do Art. 35, parágrafo único, pois a recorrência dos aportes supre a exigência de vínculo associativo.",
+     "correct": false,
+     "rationale": "Errado: o Art. 35, parágrafo único, exige que o agente se associe a outrem para a prática reiterada do crime do Art. 36; Roberto agia sozinho, sem vínculo associativo."
+    },
+    {
+     "text": "o crime de colaborar como informante com grupo destinado ao tráfico, por ter prestado apoio material ao grupo sem integrá-lo.",
+     "correct": false,
+     "rationale": "Errado: o Art. 37 pune quem colabora como informante, isto é, fornecendo informações; custear a atividade é conduta do Art. 36."
+    }
+   ],
+   "basis": "Lei 11.343/2006, Arts. 36 e 40, VII",
+   "precedent": null
+  },
+  {
+   "key": "s3-drogas-crimes-4",
+   "topic": "drogas-crimes",
+   "purpose": "tema",
+   "stem": "Joana foi presa em flagrante vendendo crack no portão de uma escola estadual no Rio de Janeiro. As investigações conduzidas pelo Delegado de Polícia demonstraram que ela havia trazido a droga de São Paulo dias antes, especificamente para revendê-la no Rio. No relatório, a autoridade policial apontou as causas de aumento cabíveis. Está correto afirmar que",
+   "options": [
+    {
+     "text": "incidem as majorantes do tráfico nas imediações de estabelecimento de ensino e do tráfico entre Estados da Federação, com aumento de um sexto a dois terços.",
+     "correct": true,
+     "rationale": "Certo: o Art. 40, III, prevê o aumento para infração cometida nas imediações de estabelecimentos de ensino, e o Art. 40, V, para o tráfico entre Estados da Federação; a fração é de um sexto a dois terços."
+    },
+    {
+     "text": "incide a majorante da transnacionalidade, pois a droga atravessou a fronteira entre dois Estados antes de ser vendida.",
+     "correct": false,
+     "rationale": "Errado: transnacionalidade (Art. 40, I) envolve outro país; o tráfico entre Estados da Federação tem majorante própria no Art. 40, V."
+    },
+    {
+     "text": "as majorantes do Art. 40 implicam aumento de um terço até a metade da pena.",
+     "correct": false,
+     "rationale": "Errado: o caput do Art. 40 estabelece aumento de um sexto a dois terços."
+    },
+    {
+     "text": "a majorante relativa a estabelecimento de ensino exige prova de que os compradores eram alunos da escola.",
+     "correct": false,
+     "rationale": "Errado: o Art. 40, III, leva em conta o local (dependências ou imediações do estabelecimento); envolver ou visar criança ou adolescente é hipótese distinta, do Art. 40, VI."
+    },
+    {
+     "text": "as causas de aumento do Art. 40 aplicam-se a todos os crimes da Lei de Drogas, inclusive à prescrição culposa de drogas e à condução de embarcação após o consumo.",
+     "correct": false,
+     "rationale": "Errado: o Art. 40 incide sobre as penas dos Arts. 33 a 37, não sobre os Arts. 38 e 39."
+    }
+   ],
+   "basis": "Lei 11.343/2006, Art. 40, caput, III e V",
+   "precedent": null
+  },
+  {
+   "key": "s3-drogas-crimes-5",
+   "topic": "drogas-crimes",
+   "purpose": "simulado",
+   "stem": "Em inquérito instaurado pelo Delegado de Polícia, já havia relatórios de campana, depoimentos e imagens indicando que Bruno mantinha cocaína em depósito para venda em sua oficina. Um policial civil disfarçado, sem se identificar, procurou Bruno e comprou dele uma porção da droga, sendo Bruno preso logo em seguida. A defesa alega flagrante preparado. Sobre o caso, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "Bruno incorre no tipo de vender droga a policial disfarçado, porque presentes elementos probatórios razoáveis de conduta criminal preexistente, o que afasta a tese de crime impossível por preparação.",
+     "correct": true,
+     "rationale": "Certo: o Art. 33, § 1º, IV, tipifica a venda ou entrega de droga a policial disfarçado quando presentes elementos probatórios razoáveis de conduta criminal preexistente; além disso, ter em depósito já é conduta consumada antes da abordagem, de modo que não se aplica a Súmula 145 do STF."
+    },
+    {
+     "text": "Há crime impossível, pois toda venda a policial disfarçado configura flagrante preparado, nos termos da Súmula 145 do STF.",
+     "correct": false,
+     "rationale": "Errado: a Súmula 145 trata da preparação que torna impossível a consumação; o Art. 33, § 1º, IV, pune expressamente a venda a policial disfarçado quando há elementos razoáveis de conduta criminal preexistente."
+    },
+    {
+     "text": "O tipo da venda a policial disfarçado dispensa elementos de conduta criminal anterior, bastando que a negociação tenha sido gravada.",
+     "correct": false,
+     "rationale": "Errado: o Art. 33, § 1º, IV, exige expressamente elementos probatórios razoáveis de conduta criminal preexistente."
+    },
+    {
+     "text": "O tipo alcança apenas a venda de drogas prontas, não a de matéria-prima, insumo ou produto químico destinado à sua preparação.",
+     "correct": false,
+     "rationale": "Errado: o Art. 33, § 1º, IV, abrange drogas ou matéria-prima, insumo ou produto químico destinado à preparação de drogas."
+    },
+    {
+     "text": "A venda a policial disfarçado é forma privilegiada, punida com detenção de 1 a 3 anos.",
+     "correct": false,
+     "rationale": "Errado: o § 1º do Art. 33 sujeita o agente às mesmas penas do caput (reclusão de 5 a 15 anos e 500 a 1.500 dias-multa); a detenção de 1 a 3 anos é a do § 2º."
+    }
+   ],
+   "basis": "Lei 11.343/2006, Art. 33, § 1º, IV",
+   "precedent": "Súmula 145 do STF (flagrante preparado)"
+  },
+  {
+   "key": "s3-drogas-crimes-6",
+   "topic": "drogas-crimes",
+   "purpose": "simulado",
+   "stem": "Durante abordagem, Felipe foi conduzido à delegacia após ser visto oferecendo, em uma festa, um cigarro de maconha à namorada para que ambos o fumassem juntos. Apurou-se que a oferta foi eventual e sem qualquer objetivo de lucro. Ao analisar a capitulação, o Delegado de Polícia deve concluir que a conduta corresponde a",
+   "options": [
+    {
+     "text": "oferecimento de droga para consumo conjunto, punido com detenção de 6 meses a 1 ano e 700 a 1.500 dias-multa, sem prejuízo das penas do Art. 28.",
+     "correct": true,
+     "rationale": "Certo: o Art. 33, § 3º, tipifica oferecer droga, eventualmente e sem objetivo de lucro, a pessoa de seu relacionamento, para juntos a consumirem, com essa pena."
+    },
+    {
+     "text": "tráfico do Art. 33, caput, pois o tipo pune o fornecimento de drogas ainda que gratuitamente.",
+     "correct": false,
+     "rationale": "Errado: presentes a eventualidade, a ausência de lucro, a relação pessoal e o consumo conjunto, incide o tipo específico do Art. 33, § 3º, e não o caput."
+    },
+    {
+     "text": "induzimento ao uso indevido de droga, punido com detenção de 1 a 3 anos e 100 a 300 dias-multa.",
+     "correct": false,
+     "rationale": "Errado: essa é a figura do Art. 33, § 2º (induzir, instigar ou auxiliar alguém ao uso); a oferta eventual para consumo conjunto tem tipo próprio no § 3º."
+    },
+    {
+     "text": "oferecimento para consumo conjunto, que exige oferta habitual a pessoas do relacionamento do agente.",
+     "correct": false,
+     "rationale": "Errado: o Art. 33, § 3º, exige justamente que a oferta seja eventual."
+    },
+    {
+     "text": "oferecimento para consumo conjunto, cuja pena substitui e afasta as medidas do Art. 28.",
+     "correct": false,
+     "rationale": "Errado: o Art. 33, § 3º, aplica-se sem prejuízo das penas previstas no Art. 28."
+    }
+   ],
+   "basis": "Lei 11.343/2006, Art. 33, §§ 2º e 3º",
+   "precedent": null
+  },
+  {
+   "key": "s3-drogas-crimes-7",
+   "topic": "drogas-crimes",
+   "purpose": "simulado",
+   "stem": "Em operação contra associação dedicada ao tráfico em uma comunidade, o Delegado de Polícia identificou Thiago, mototaxista que não integrava o grupo, mas recebia pagamentos para avisar por rádio a aproximação de viaturas policiais. Ao indiciá-lo, o Delegado deve considerar que a conduta de Thiago",
+   "options": [
+    {
+     "text": "caracteriza o crime de colaborar, como informante, com grupo destinado ao tráfico, punido com reclusão de 2 a 6 anos e 300 a 700 dias-multa.",
+     "correct": true,
+     "rationale": "Certo: o Art. 37 pune quem colabora, como informante, com grupo, organização ou associação destinados à prática dos crimes dos Arts. 33, caput e § 1º, e 34, com essa pena."
+    },
+    {
+     "text": "caracteriza associação para o tráfico, pois todo colaborador do grupo integra automaticamente a associação.",
+     "correct": false,
+     "rationale": "Errado: o Art. 35 exige o vínculo associativo; o colaborador eventual que não integra o grupo e apenas presta informações enquadra-se no Art. 37."
+    },
+    {
+     "text": "caracteriza o crime de informante, punido com reclusão de 3 a 10 anos e 1.200 a 2.000 dias-multa.",
+     "correct": false,
+     "rationale": "Errado: a pena de 3 a 10 anos e 1.200 a 2.000 dias-multa é a do Art. 34; o Art. 37 prevê reclusão de 2 a 6 anos e 300 a 700 dias-multa."
+    },
+    {
+     "text": "é atípica, pois o crime de informante exige que o colaborador seja agente público com acesso a dados sigilosos.",
+     "correct": false,
+     "rationale": "Errado: o Art. 37 não exige qualidade especial do agente; a atuação prevalecendo-se de função pública é causa de aumento do Art. 40, II."
+    },
+    {
+     "text": "caracteriza o crime de informante, ao qual não se aplicam as causas de aumento do Art. 40.",
+     "correct": false,
+     "rationale": "Errado: o Art. 40 alcança as penas dos Arts. 33 a 37, incluindo o crime do informante."
+    }
+   ],
+   "basis": "Lei 11.343/2006, Art. 37",
+   "precedent": null
+  },
+  {
+   "key": "s3-abuso-autoridade-1",
+   "topic": "abuso-autoridade",
+   "purpose": "tema",
+   "stem": "O Delegado de Polícia Carlos lavrou auto de prisão em flagrante de Marcos pelo crime de tráfico, considerando a quantidade, o fracionamento da droga e o local da apreensão. Ao final, a capitulação foi alterada para posse para consumo pessoal, por se entender que as provas não demonstravam a destinação comercial. A defesa de Marcos então representou contra Carlos por abuso de autoridade, sem indicar qualquer motivação pessoal do Delegado. À luz da Lei 13.869/2019, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "Não há crime de abuso de autoridade, porque a divergência na avaliação de fatos e provas não o configura e porque não se demonstrou a finalidade específica exigida pela lei.",
+     "correct": true,
+     "rationale": "Certo: o Art. 1º, § 2º, afasta o abuso de autoridade na divergência de interpretação de lei ou de avaliação de fatos e provas, e o § 1º exige que a conduta seja praticada com a finalidade específica de prejudicar outrem, beneficiar a si ou a terceiro, ou por mero capricho ou satisfação pessoal."
+    },
+    {
+     "text": "Há crime, pois a posterior alteração da capitulação demonstra objetivamente que a privação de liberdade ocorreu em desconformidade com as hipóteses legais.",
+     "correct": false,
+     "rationale": "Errado: o resultado diverso na avaliação da prova não basta; o Art. 1º, § 2º, exclui expressamente essa divergência, e o § 1º exige dolo com finalidade específica."
+    },
+    {
+     "text": "Há crime na modalidade culposa, já que o Delegado foi negligente ao avaliar a destinação da droga.",
+     "correct": false,
+     "rationale": "Errado: a Lei 13.869/2019 não prevê forma culposa; o Art. 1º, § 1º, exige dolo acrescido de finalidade específica."
+    },
+    {
+     "text": "A finalidade específica do Art. 1º, § 1º, limita-se ao propósito de prejudicar outrem; agir para beneficiar terceiro é matéria apenas de improbidade administrativa.",
+     "correct": false,
+     "rationale": "Errado: o Art. 1º, § 1º, abrange prejudicar outrem, beneficiar a si mesmo ou a terceiro, e ainda o mero capricho ou satisfação pessoal."
+    },
+    {
+     "text": "A excludente do Art. 1º, § 2º, alcança a divergência na interpretação da lei, mas não a avaliação de fatos e provas feita pela autoridade policial.",
+     "correct": false,
+     "rationale": "Errado: o Art. 1º, § 2º, menciona tanto a interpretação de lei quanto a avaliação de fatos e provas, sem restringir a autoridade alcançada."
+    }
+   ],
+   "basis": "Lei 13.869/2019, Art. 1º, §§ 1º e 2º",
+   "precedent": null
+  },
+  {
+   "key": "s3-abuso-autoridade-2",
+   "topic": "abuso-autoridade",
+   "purpose": "tema",
+   "stem": "Munido de mandado de busca e apreensão domiciliar, o Delegado de Polícia chegou ao endereço do investigado às 21h30, após longo deslocamento, e decidiu ingressar imediatamente para cumprir a ordem, apesar de não haver qualquer indício de flagrante ou situação de socorro. Considerando a Lei 13.869/2019, é correto afirmar que",
+   "options": [
+    {
+     "text": "a conduta amolda-se, em tese, ao crime de quem cumpre mandado de busca domiciliar após as 21h ou antes das 5h, com pena de detenção de 1 a 4 anos e multa, desde que presente a finalidade específica do Art. 1º, § 1º.",
+     "correct": true,
+     "rationale": "Certo: o Art. 22, § 1º, III, sujeita às penas do caput (detenção de 1 a 4 anos e multa) quem cumpre mandado de busca domiciliar após as 21h ou antes das 5h; como todo crime da lei, depende da finalidade específica do Art. 1º, § 1º."
+    },
+    {
+     "text": "a conduta é atípica, pois a existência de mandado judicial afasta o crime em qualquer horário.",
+     "correct": false,
+     "rationale": "Errado: o Art. 22, § 1º, III, pune justamente o cumprimento do mandado fora do intervalo legal, ainda que a ordem judicial seja válida."
+    },
+    {
+     "text": "a conduta é atípica, pois a lei veda apenas o cumprimento de mandado entre 22h e 6h.",
+     "correct": false,
+     "rationale": "Errado: o Art. 22, § 1º, III, fixa o limite após as 21h ou antes das 5h."
+    },
+    {
+     "text": "o ingresso noturno só deixaria de ser crime diante de certeza absoluta de flagrante delito, não bastando indícios.",
+     "correct": false,
+     "rationale": "Errado: o Art. 22, § 2º, afasta o crime quando houver fundados indícios da necessidade do ingresso em razão de flagrante delito ou de desastre, ou para prestar socorro."
+    },
+    {
+     "text": "a conduta configura crime punido com detenção de 6 meses a 2 anos, por se tratar de figura equiparada de menor gravidade.",
+     "correct": false,
+     "rationale": "Errado: o § 1º do Art. 22 manda aplicar a mesma pena do caput, detenção de 1 a 4 anos e multa."
+    }
+   ],
+   "basis": "Lei 13.869/2019, Art. 22, § 1º, III, e § 2º; Art. 1º, § 1º",
+   "precedent": null
+  },
+  {
+   "key": "s3-abuso-autoridade-3",
+   "topic": "abuso-autoridade",
+   "purpose": "tema",
+   "stem": "Após lavrar auto de prisão em flagrante na madrugada de sábado, o Delegado de Polícia deixou de entregar a nota de culpa ao preso, providenciando-a somente três dias depois, e não comunicou a prisão nem o local da custódia à família do conduzido, embora soubesse que isso o prejudicaria na contratação de defesa. Sobre a responsabilização penal à luz da Lei 13.869/2019, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "Deixar de entregar ao preso, no prazo de 24 horas, a nota de culpa assinada pela autoridade, com o motivo da prisão e os nomes do condutor e das testemunhas, é conduta típica punida com detenção de 6 meses a 2 anos e multa.",
+     "correct": true,
+     "rationale": "Certo: o Art. 12, parágrafo único, III, sujeita essa conduta à pena do caput (detenção de 6 meses a 2 anos e multa); no caso, o propósito de prejudicar o preso atende à finalidade específica do Art. 1º, § 1º."
+    },
+    {
+     "text": "A nota de culpa deve ser entregue em até 48 horas, de modo que o atraso só se tornou típico a partir do terceiro dia.",
+     "correct": false,
+     "rationale": "Errado: o Art. 12, parágrafo único, III, fixa o prazo de 24 horas."
+    },
+    {
+     "text": "A comunicação à família só é exigida quando o preso a requer expressamente; sem pedido, a omissão é atípica.",
+     "correct": false,
+     "rationale": "Errado: o Art. 12, parágrafo único, II, pune quem deixa de comunicar, imediatamente, a prisão e o local onde o preso se encontra à sua família ou à pessoa por ele indicada, sem condicionar a requerimento."
+    },
+    {
+     "text": "A falta de comunicação do flagrante à autoridade judiciária no prazo legal é crime ainda que haja justificativa idônea para o atraso.",
+     "correct": false,
+     "rationale": "Errado: o caput do Art. 12 pune quem deixa injustificadamente de comunicar a prisão em flagrante à autoridade judiciária no prazo legal."
+    },
+    {
+     "text": "As omissões descritas são punidas com detenção de 1 a 4 anos e multa, pena idêntica à da decretação de prisão ilegal.",
+     "correct": false,
+     "rationale": "Errado: o Art. 12 e seu parágrafo único preveem detenção de 6 meses a 2 anos e multa; a pena de 1 a 4 anos é a do Art. 9º."
+    }
+   ],
+   "basis": "Lei 13.869/2019, Art. 12, caput e parágrafo único, II e III; Art. 1º, § 1º",
+   "precedent": null
+  },
+  {
+   "key": "s3-abuso-autoridade-4",
+   "topic": "abuso-autoridade",
+   "purpose": "tema",
+   "stem": "Às 23h, policiais civis cumpriram mandado de prisão preventiva contra Rafael e o apresentaram ao Delegado de Polícia, que pretendia interrogá-lo imediatamente, ainda durante a madrugada, embora Rafael estivesse sem advogado e não tivesse manifestado vontade de depor. Considerando a Lei 13.869/2019, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "Como a captura não decorreu de flagrante, o interrogatório durante o repouso noturno só é admitido se o preso, devidamente assistido, consentir em prestar declarações; fora disso, a conduta pode configurar crime, desde que presente a finalidade específica do Art. 1º, § 1º.",
+     "correct": true,
+     "rationale": "Certo: o Art. 18 pune submeter o preso a interrogatório policial durante o repouso noturno, salvo se capturado em flagrante delito ou se ele, devidamente assistido, consentir em prestar declarações; a tipicidade depende ainda da finalidade específica do Art. 1º, § 1º."
+    },
+    {
+     "text": "O interrogatório é lícito, pois o cumprimento de mandado judicial de prisão autoriza a oitiva do preso a qualquer hora.",
+     "correct": false,
+     "rationale": "Errado: as ressalvas do Art. 18 são o flagrante e o consentimento do preso devidamente assistido; a prisão por mandado não está entre elas."
+    },
+    {
+     "text": "Basta o consentimento verbal de Rafael para que o interrogatório noturno seja realizado, ainda que ele permaneça sem assistência.",
+     "correct": false,
+     "rationale": "Errado: o Art. 18 exige que o preso consinta devidamente assistido."
+    },
+    {
+     "text": "A vedação ao interrogatório noturno alcança inclusive o preso capturado em flagrante delito.",
+     "correct": false,
+     "rationale": "Errado: o Art. 18 ressalva expressamente o preso capturado em flagrante delito."
+    },
+    {
+     "text": "A conduta, se praticada, sujeita o Delegado a detenção de 1 a 4 anos e multa.",
+     "correct": false,
+     "rationale": "Errado: a pena do Art. 18 é de detenção de 6 meses a 2 anos e multa."
+    }
+   ],
+   "basis": "Lei 13.869/2019, Art. 18; Art. 1º, § 1º",
+   "precedent": null
+  },
+  {
+   "key": "s3-abuso-autoridade-5",
+   "topic": "abuso-autoridade",
+   "purpose": "simulado",
+   "stem": "A Delegada de Polícia Marina recebeu notícia anônima, sem dados concretos, de que um servidor estadual receberia propina. Antes de instaurar inquérito, determinou, em despacho fundamentado, diligências preliminares sumárias para verificar a procedência mínima da informação. O investigado alegou que já essa verificação configuraria abuso de autoridade. À luz da Lei 13.869/2019, é correto afirmar que",
+   "options": [
+    {
+     "text": "não há crime, pois a lei ressalva expressamente a sindicância ou investigação preliminar sumária devidamente justificada.",
+     "correct": true,
+     "rationale": "Certo: o Art. 27 pune instaurar procedimento investigatório à falta de qualquer indício, mas seu parágrafo único afasta o crime na sindicância ou investigação preliminar sumária devidamente justificada; além disso, a cautela da Delegada afasta a finalidade do Art. 1º, § 1º."
+    },
+    {
+     "text": "há crime, pois qualquer procedimento apuratório iniciado a partir de notícia anônima configura abuso de autoridade.",
+     "correct": false,
+     "rationale": "Errado: o Art. 27, parágrafo único, ressalva a investigação preliminar sumária justificada, que é exatamente a providência adequada diante de notícia anônima."
+    },
+    {
+     "text": "a ressalva legal alcança qualquer investigação preliminar, ainda que instaurada sem justificativa.",
+     "correct": false,
+     "rationale": "Errado: o Art. 27, parágrafo único, exige que a sindicância ou investigação preliminar sumária seja devidamente justificada."
+    },
+    {
+     "text": "o tipo do Art. 27 se limita a procedimentos de infração penal, não alcançando os de ilícito funcional ou infração administrativa.",
+     "correct": false,
+     "rationale": "Errado: o Art. 27 abrange procedimento investigatório de infração penal ou administrativa, à falta de indício de crime, de ilícito funcional ou de infração administrativa."
+    },
+    {
+     "text": "instaurar inquérito sem qualquer indício é crime punido com detenção de 1 a 4 anos e multa.",
+     "correct": false,
+     "rationale": "Errado: a pena do Art. 27 é de detenção de 6 meses a 2 anos e multa."
+    }
+   ],
+   "basis": "Lei 13.869/2019, Art. 27 e parágrafo único; Art. 1º, § 1º",
+   "precedent": null
+  },
+  {
+   "key": "s3-abuso-autoridade-6",
+   "topic": "abuso-autoridade",
+   "purpose": "simulado",
+   "stem": "O Delegado de Polícia responsável por inquérito sobre homicídio de grande repercussão, ainda em fase inicial das diligências, publicou em seu perfil pessoal em rede social e repetiu em entrevista a uma emissora de TV que o investigado era o autor do crime, para atender ao clamor do público e se promover pessoalmente. À luz da Lei 13.869/2019, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "A conduta amolda-se ao crime de antecipar o responsável pelas investigações, por meio de comunicação, inclusive rede social, atribuição de culpa antes de concluídas as apurações e formalizada a acusação, punido com detenção de 6 meses a 2 anos e multa.",
+     "correct": true,
+     "rationale": "Certo: é o tipo do Art. 38, que alcança qualquer meio de comunicação, inclusive rede social; a busca de promoção pessoal revela a satisfação pessoal exigida pelo Art. 1º, § 1º."
+    },
+    {
+     "text": "Somente a publicação em rede social é típica; a declaração em entrevista à televisão não está abrangida pelo tipo.",
+     "correct": false,
+     "rationale": "Errado: o Art. 38 refere-se a meio de comunicação, inclusive rede social, e não apenas a ela."
+    },
+    {
+     "text": "A conduta configura o crime de divulgar gravação sem relação com a prova, punido com detenção de 1 a 4 anos e multa.",
+     "correct": false,
+     "rationale": "Errado: o Art. 28 pune a divulgação de gravação ou trecho de gravação; atribuir culpa antecipadamente em comunicação pública é o tipo do Art. 38."
+    },
+    {
+     "text": "A conduta só seria típica se a atribuição de culpa ocorresse depois de formalizada a acusação.",
+     "correct": false,
+     "rationale": "Errado: o Art. 38 pune justamente a antecipação da culpa antes de concluídas as apurações e formalizada a acusação."
+    },
+    {
+     "text": "O tipo dispensa qualquer finalidade específica, bastando a atribuição pública de culpa.",
+     "correct": false,
+     "rationale": "Errado: todas as condutas da lei dependem da finalidade específica do Art. 1º, § 1º (prejudicar outrem, beneficiar a si ou a terceiro, ou mero capricho ou satisfação pessoal)."
+    }
+   ],
+   "basis": "Lei 13.869/2019, Art. 38; Art. 1º, § 1º",
+   "precedent": null
+  },
+  {
+   "key": "s3-improbidade-1",
+   "topic": "improbidade",
+   "purpose": "tema",
+   "stem": "Investigação interna revelou que o Delegado de Polícia titular de uma delegacia aceitou promessa de pagamento mensal feita por um contraventor para deixar de reprimir a exploração do jogo do bicho na área da unidade. Antes do primeiro pagamento, o ajuste foi descoberto. Quanto à improbidade administrativa, a conduta",
+   "options": [
+    {
+     "text": "configura ato de improbidade que importa enriquecimento ilícito, pois a lei alcança quem recebe vantagem para tolerar jogo de azar ou aceita promessa de tal vantagem, desde que dolosa a conduta.",
+     "correct": true,
+     "rationale": "Certo: o Art. 9º, V, inclui receber vantagem para tolerar a exploração ou a prática de jogos de azar ou aceitar promessa de tal vantagem, e o caput exige ato doloso."
+    },
+    {
+     "text": "não configura enriquecimento ilícito, pois esse tipo exige o efetivo ingresso da vantagem no patrimônio do agente.",
+     "correct": false,
+     "rationale": "Errado: o Art. 9º, V, contempla expressamente a aceitação de promessa da vantagem."
+    },
+    {
+     "text": "configura apenas ato que causa lesão ao erário, já que a omissão do Delegado prejudica a arrecadação estatal.",
+     "correct": false,
+     "rationale": "Errado: o Art. 10 exige perda patrimonial efetiva e comprovada às entidades públicas; a vantagem indevida em razão do cargo enquadra-se no Art. 9º."
+    },
+    {
+     "text": "configura enriquecimento ilícito ainda que o agente tenha agido com culpa, por se tratar de vantagem indevida.",
+     "correct": false,
+     "rationale": "Errado: o caput do Art. 9º exige a prática de ato doloso; não há modalidade culposa."
+    },
+    {
+     "text": "só configura improbidade se comprovado dano ao erário, requisito comum a todas as espécies de ato ímprobo.",
+     "correct": false,
+     "rationale": "Errado: o enriquecimento ilícito do Art. 9º não depende de dano ao erário; a perda patrimonial efetiva é exigência do Art. 10."
+    }
+   ],
+   "basis": "Lei 8.429/1992, Art. 9º, caput e V",
+   "precedent": null
+  },
+  {
+   "key": "s3-improbidade-2",
+   "topic": "improbidade",
+   "purpose": "tema",
+   "stem": "O Delegado de Polícia titular de uma unidade, responsável por atestar a execução de contrato de manutenção de viaturas, aprovou, por desatenção na conferência das notas, pagamento por peças em valor superior ao de mercado. Não se apurou intenção de favorecer a empresa nem qualquer vantagem para o Delegado, mas houve prejuízo comprovado. À luz da Lei 8.429/1992, é correto afirmar que",
+   "options": [
+    {
+     "text": "não há ato de improbidade que cause lesão ao erário, pois a lei exige ação ou omissão dolosa, além de perda patrimonial efetiva e comprovada.",
+     "correct": true,
+     "rationale": "Certo: o caput do Art. 10 exige ação ou omissão dolosa que enseje, efetiva e comprovadamente, perda patrimonial; a conduta meramente negligente não basta, sem prejuízo de outras esferas de responsabilização."
+    },
+    {
+     "text": "há improbidade por lesão ao erário, pois basta a culpa grave quando há prejuízo comprovado.",
+     "correct": false,
+     "rationale": "Errado: o Art. 10 exige conduta dolosa; não há improbidade culposa no texto vigente."
+    },
+    {
+     "text": "há improbidade por lesão ao erário, pois o dano nas aquisições acima do preço de mercado é presumido.",
+     "correct": false,
+     "rationale": "Errado: o Art. 10 exige perda patrimonial efetiva e comprovada; o dano não é presumido."
+    },
+    {
+     "text": "afastada a lesão ao erário, a conduta se enquadra automaticamente como violação a princípios da administração pública.",
+     "correct": false,
+     "rationale": "Errado: o Art. 11 também exige ação ou omissão dolosa e conduta prevista em seu rol; a ausência de dolo impede o enquadramento."
+    },
+    {
+     "text": "a inobservância de formalidades sem perda patrimonial efetiva impõe ressarcimento integral, como sanção mínima.",
+     "correct": false,
+     "rationale": "Errado: o Art. 10, § 1º, dispõe que, sem perda patrimonial efetiva, não haverá imposição de ressarcimento."
+    }
+   ],
+   "basis": "Lei 8.429/1992, Art. 10, caput e § 1º",
+   "precedent": null
+  },
+  {
+   "key": "s3-improbidade-3",
+   "topic": "improbidade",
+   "purpose": "tema",
+   "stem": "Representação apresentada contra um Delegado de Polícia descreve que ele teria violado o dever de lealdade às instituições ao descumprir orientação interna sobre escala de plantão, sem apontar enriquecimento, dano ao erário ou enquadramento em qualquer das condutas listadas no Art. 11 da Lei 8.429/1992. Sobre a viabilidade de responsabilização por violação a princípios, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "Não se configura o ato do Art. 11, pois ele exige conduta dolosa caracterizada por uma das condutas listadas, com demonstração objetiva da ilegalidade e indicação das normas violadas.",
+     "correct": true,
+     "rationale": "Certo: o caput do Art. 11 exige ação ou omissão dolosa caracterizada por uma das condutas descritas nos incisos (rol taxativo), e o § 3º exige demonstração objetiva da ilegalidade com indicação das normas violadas."
+    },
+    {
+     "text": "Configura-se o ato do Art. 11, pois seu rol é exemplificativo, como indica a expressão notadamente usada pela lei.",
+     "correct": false,
+     "rationale": "Errado: a expressão notadamente aparece nos Arts. 9º e 10; o Art. 11 fala em conduta caracterizada por uma das seguintes condutas, o que torna o rol taxativo."
+    },
+    {
+     "text": "Configura-se o ato do Art. 11, pois a violação a princípios dispensa dolo quando há lesividade relevante ao bem jurídico.",
+     "correct": false,
+     "rationale": "Errado: o caput do Art. 11 exige ação ou omissão dolosa; a lesividade relevante do § 4º é requisito adicional, não substituto do dolo."
+    },
+    {
+     "text": "O ato do Art. 11 somente é punível se houver comprovação de dano ao erário ou de enriquecimento do agente.",
+     "correct": false,
+     "rationale": "Errado: o Art. 11, § 4º, dispõe que esses atos independem do reconhecimento de dano ao erário e de enriquecimento ilícito."
+    },
+    {
+     "text": "Basta a demonstração do dolo genérico de descumprir a norma, sendo irrelevante qualquer fim de obter proveito indevido.",
+     "correct": false,
+     "rationale": "Errado: o Art. 11, § 1º, exige a comprovação do fim de obter proveito ou benefício indevido para si ou para outra pessoa ou entidade."
+    }
+   ],
+   "basis": "Lei 8.429/1992, Art. 11, caput e §§ 1º, 3º e 4º",
+   "precedent": null
+  },
+  {
+   "key": "s3-improbidade-4",
+   "topic": "improbidade",
+   "purpose": "tema",
+   "stem": "Um Delegado de Polícia foi condenado por ato de improbidade que atenta contra os princípios da administração pública, por ter revelado dolosamente a um investigado, para beneficiá-lo, a data de uma operação sigilosa. Quanto às sanções cabíveis segundo a Lei 8.429/1992, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "Sujeita-se a multa civil de até 24 vezes o valor da remuneração e à proibição de contratar com o poder público ou receber benefícios fiscais ou creditícios por prazo não superior a 4 anos, sanções executáveis somente após o trânsito em julgado.",
+     "correct": true,
+     "rationale": "Certo: são as cominações do Art. 12, III, para a hipótese do Art. 11 (no caso, inciso III), e o § 9º do Art. 12 condiciona a execução das sanções ao trânsito em julgado."
+    },
+    {
+     "text": "Sujeita-se à perda da função pública e à suspensão dos direitos políticos de 3 a 5 anos, além de multa civil.",
+     "correct": false,
+     "rationale": "Errado: o Art. 12, III, no texto vigente, não prevê perda da função nem suspensão dos direitos políticos para a hipótese do Art. 11."
+    },
+    {
+     "text": "Sujeita-se a multa civil de até 100 vezes o valor da remuneração, aplicada obrigatoriamente em conjunto com as demais sanções.",
+     "correct": false,
+     "rationale": "Errado: o limite do Art. 12, III, é de 24 vezes a remuneração, e o caput permite aplicação isolada ou cumulativa, conforme a gravidade."
+    },
+    {
+     "text": "As sanções podem ser executadas logo após a decisão colegiada, independentemente do trânsito em julgado.",
+     "correct": false,
+     "rationale": "Errado: o Art. 12, § 9º, determina que as sanções somente poderão ser executadas após o trânsito em julgado da sentença condenatória."
+    },
+    {
+     "text": "Sujeita-se à proibição de contratar com o poder público pelo prazo de até 12 anos.",
+     "correct": false,
+     "rationale": "Errado: o prazo de até 12 anos é o do Art. 12, II (lesão ao erário); para o Art. 11, o limite é de 4 anos."
+    }
+   ],
+   "basis": "Lei 8.429/1992, Art. 11, III; Art. 12, caput, III, e § 9º",
+   "precedent": null
+  },
+  {
+   "key": "s3-improbidade-5",
+   "topic": "improbidade",
+   "purpose": "simulado",
+   "stem": "Ao longo de três anos de exercício na Polícia Civil do Rio de Janeiro, um Delegado de Polícia adquiriu imóveis e veículos de alto valor, incompatíveis com sua remuneração e sem outra fonte de renda declarada, enquanto pesavam suspeitas de recebimento de vantagens em razão do cargo. Sobre o enquadramento previsto na Lei 8.429/1992, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "A aquisição, no exercício do cargo e em razão dele, de bens de valor desproporcional à evolução do patrimônio ou à renda constitui enriquecimento ilícito, assegurada ao agente a demonstração da licitude da origem dessa evolução.",
+     "correct": true,
+     "rationale": "Certo: é a hipótese do Art. 9º, VII, que expressamente assegura ao agente a demonstração da licitude da origem da evolução patrimonial."
+    },
+    {
+     "text": "A desproporção patrimonial gera presunção absoluta de enriquecimento ilícito, vedada ao agente qualquer prova em sentido contrário.",
+     "correct": false,
+     "rationale": "Errado: o Art. 9º, VII, assegura ao agente a demonstração da licitude da origem da evolução patrimonial."
+    },
+    {
+     "text": "A conduta é ato que causa lesão ao erário, pois o acréscimo patrimonial do agente presume prejuízo às entidades públicas.",
+     "correct": false,
+     "rationale": "Errado: o acréscimo indevido do patrimônio do agente é hipótese do Art. 9º; o Art. 10 exige perda patrimonial efetiva e comprovada das entidades."
+    },
+    {
+     "text": "O enquadramento dispensa dolo, bastando a constatação objetiva da desproporção entre bens e renda.",
+     "correct": false,
+     "rationale": "Errado: o caput do Art. 9º exige vantagem auferida mediante a prática de ato doloso."
+    },
+    {
+     "text": "Comprovado o enriquecimento ilícito, a multa civil corresponde a até 24 vezes o valor da remuneração do agente.",
+     "correct": false,
+     "rationale": "Errado: no caso do Art. 9º, a multa civil é equivalente ao valor do acréscimo patrimonial (Art. 12, I); o parâmetro de 24 vezes a remuneração é do Art. 12, III."
+    }
+   ],
+   "basis": "Lei 8.429/1992, Art. 9º, VII; Art. 12, I",
+   "precedent": null
+  },
+  {
+   "key": "s3-improbidade-6",
+   "topic": "improbidade",
+   "purpose": "simulado",
+   "stem": "Um Delegado de Polícia foi condenado por enriquecimento ilícito praticado quando exercia esse cargo. Antes do trânsito em julgado, ele tomou posse em outro cargo efetivo em autarquia estadual. Sua defesa sustenta que a perda da função atinge apenas o vínculo que ele mantinha na época dos fatos e que o período entre a decisão colegiada e o trânsito em julgado deve ser descontado da suspensão dos direitos políticos. Considerando a Lei 8.429/1992 e o entendimento do STF, assinale a afirmativa correta.",
+   "options": [
+    {
+     "text": "As duas teses defensivas se apoiam em dispositivos com eficácia suspensa por decisão cautelar do STF, de modo que não podem ser invocadas como regras em vigor.",
+     "correct": true,
+     "rationale": "Certo: o Art. 12, § 1º (perda da função restrita ao vínculo da época) e o Art. 12, § 10 (cômputo retroativo do intervalo entre a decisão colegiada e o trânsito em julgado) tiveram a eficácia suspensa por medida cautelar na ADI 7.236."
+    },
+    {
+     "text": "A perda da função atinge apenas o vínculo de mesma qualidade e natureza mantido na época da infração, regra que vigora plenamente.",
+     "correct": false,
+     "rationale": "Errado: o Art. 12, § 1º, está com eficácia suspensa por cautelar do STF na ADI 7.236 e não pode ser aplicado como regra vigente."
+    },
+    {
+     "text": "O intervalo entre a decisão colegiada e o trânsito em julgado deve ser computado retroativamente no prazo da suspensão dos direitos políticos, conforme regra plenamente eficaz.",
+     "correct": false,
+     "rationale": "Errado: o Art. 12, § 10, teve a eficácia suspensa por cautelar do STF na ADI 7.236."
+    },
+    {
+     "text": "Na hipótese de enriquecimento ilícito, a suspensão dos direitos políticos é de até 12 anos.",
+     "correct": false,
+     "rationale": "Errado: para o Art. 9º, o Art. 12, I, prevê suspensão dos direitos políticos até 14 anos; o limite de 12 anos é do Art. 12, II."
+    },
+    {
+     "text": "A multa civil não pode ultrapassar o valor do acréscimo patrimonial, ainda que se mostre ineficaz diante da situação econômica do réu.",
+     "correct": false,
+     "rationale": "Errado: o Art. 12, § 2º, permite aumentar a multa até o dobro quando, pela situação econômica do réu, o valor calculado for ineficaz para reprovação e prevenção."
+    }
+   ],
+   "basis": "Lei 8.429/1992, Art. 12, I, §§ 1º, 2º e 10",
+   "precedent": "STF, ADI 7.236 (medida cautelar que suspendeu a eficácia do Art. 12, §§ 1º e 10)"
+  },
+  {
+   "key": "s4-orcrim-1",
+   "topic": "orcrim",
+   "purpose": "tema",
+   "stem": "O Delegado de Polícia investiga um grupo de quatro pessoas que, com divisão de tarefas informal (uma escolhe as lojas, duas subtraem as mercadorias e a quarta revende o produto), pratica reiteradamente furtos simples (CP, Art. 155, caput: reclusão de 1 a 4 anos, e multa) em estabelecimentos do centro do Rio de Janeiro, sem qualquer elemento de transnacionalidade. À luz da Lei 12.850/2013, o grupo",
+   "options": [
+    {
+     "text": "não configura organização criminosa, porque as infrações praticadas não têm pena máxima superior a 4 anos e o grupo não tem caráter transnacional.",
+     "correct": true,
+     "rationale": "Certo: o conceito exige a prática de infrações cujas penas máximas sejam superiores a 4 anos, ou de caráter transnacional; o furto simples tem pena máxima de exatamente 4 anos. Isso não impede o exame de outro tipo penal, como a associação criminosa (Lei 12.850/2013, Art. 1º, § 1º)."
+    },
+    {
+     "text": "configura organização criminosa, porque reúne quatro pessoas e há divisão de tarefas voltada à obtenção de vantagem.",
+     "correct": false,
+     "rationale": "Errado: número de integrantes e divisão de tarefas não bastam; falta o requisito da pena máxima superior a 4 anos ou da transnacionalidade (Lei 12.850/2013, Art. 1º, § 1º)."
+    },
+    {
+     "text": "configura organização criminosa, porque basta que a pena máxima das infrações seja igual ou superior a 4 anos.",
+     "correct": false,
+     "rationale": "Errado: a lei fala em penas máximas superiores a 4 anos, e não iguais ou superiores (Lei 12.850/2013, Art. 1º, § 1º)."
+    },
+    {
+     "text": "não configura organização criminosa, porque a lei exige a associação de 5 ou mais pessoas.",
+     "correct": false,
+     "rationale": "Errado: o número mínimo é de 4 pessoas, que o grupo atinge; o que falta é o requisito relativo à pena ou à transnacionalidade (Lei 12.850/2013, Art. 1º, § 1º)."
+    },
+    {
+     "text": "não configura organização criminosa, porque a divisão de tarefas precisa estar formalizada em estrutura hierárquica documentada.",
+     "correct": false,
+     "rationale": "Errado: a lei admite a divisão de tarefas \"ainda que informalmente\"; a informalidade não afasta o conceito (Lei 12.850/2013, Art. 1º, § 1º)."
+    }
+   ],
+   "basis": "Lei 12.850/2013, Art. 1º, § 1º",
+   "precedent": null
+  },
+  {
+   "key": "s4-orcrim-2",
+   "topic": "orcrim",
+   "purpose": "tema",
+   "stem": "Nos autos de inquérito policial que apura a atuação de uma organização criminosa, Carlos, investigado e assistido por seu advogado, manifesta ao Delegado de Polícia interesse em colaborar. Sobre a formalização do acordo de colaboração premiada nessa fase, é correto afirmar que",
+   "options": [
+    {
+     "text": "as negociações podem ocorrer entre o Delegado de Polícia, o investigado e seu advogado, com a manifestação do Ministério Público, sem participação do juiz.",
+     "correct": true,
+     "rationale": "Certo: o juiz não participa das negociações, que ocorrem entre o delegado de polícia, o investigado e sua defesa técnica, com a manifestação do Ministério Público (Lei 12.850/2013, Art. 4º, § 6º). O STF reconheceu a legitimidade do delegado para celebrar o acordo na ADI 5.508."
+    },
+    {
+     "text": "o Delegado de Polícia não tem legitimidade para negociar o acordo, que é atribuição exclusiva do Ministério Público.",
+     "correct": false,
+     "rationale": "Errado: a lei prevê expressamente a negociação pelo delegado de polícia nos autos do inquérito, com manifestação do Ministério Público (Lei 12.850/2013, Art. 4º, § 6º; Art. 6º, II e IV)."
+    },
+    {
+     "text": "o juiz deve participar das negociações para assegurar a voluntariedade da manifestação de Carlos.",
+     "correct": false,
+     "rationale": "Errado: o juiz não participa das negociações; a voluntariedade é verificada depois, na homologação, com a oitiva sigilosa do colaborador (Lei 12.850/2013, Art. 4º, §§ 6º e 7º, IV)."
+    },
+    {
+     "text": "as tratativas podem prosseguir sem a presença do advogado, se Carlos renunciar expressamente a essa assistência.",
+     "correct": false,
+     "rationale": "Errado: nenhuma tratativa sobre colaboração deve ser realizada sem a presença de advogado, e o colaborador deve estar assistido em todos os atos (Lei 12.850/2013, Art. 3º-C, § 1º; Art. 4º, § 15)."
+    },
+    {
+     "text": "o Delegado de Polícia só pode negociar o acordo depois do recebimento da denúncia, quando o Ministério Público passa a ser parte.",
+     "correct": false,
+     "rationale": "Errado: a negociação pelo delegado ocorre justamente nos autos do inquérito, isto é, antes da denúncia (Lei 12.850/2013, Art. 4º, §§ 2º e 6º)."
+    }
+   ],
+   "basis": "Lei 12.850/2013, Art. 4º, § 6º",
+   "precedent": "STF, ADI 5.508: o delegado de polícia pode formalizar acordo de colaboração premiada na fase de inquérito."
+  },
+  {
+   "key": "s4-orcrim-3",
+   "topic": "orcrim",
+   "purpose": "tema",
+   "stem": "O Delegado de Polícia, com a manifestação do Ministério Público, formaliza acordo de colaboração premiada com Marina, investigada assistida por advogado. Entre as cláusulas, consta que a colaboradora renuncia ao direito de impugnar a decisão que vier a homologar o acordo. Remetido o termo ao juiz, essa cláusula",
+   "options": [
+    {
+     "text": "é nula de pleno direito, e o juiz pode recusar a homologação, devolvendo a proposta às partes para as adequações necessárias.",
+     "correct": true,
+     "rationale": "Certo: são nulas de pleno direito as previsões de renúncia ao direito de impugnar a decisão homologatória, e o juiz pode recusar a homologação, devolvendo a proposta para adequação (Lei 12.850/2013, Art. 4º, §§ 7º-B e 8º)."
+    },
+    {
+     "text": "é válida, porque o acordo é negócio jurídico processual e a renúncia foi livremente pactuada.",
+     "correct": false,
+     "rationale": "Errado: embora o acordo seja negócio jurídico processual (Art. 3º-A), a lei declara nula a renúncia ao direito de impugnar a homologação (Lei 12.850/2013, Art. 4º, § 7º-B)."
+    },
+    {
+     "text": "é válida, desde que a renúncia tenha sido firmada na presença e com a assinatura do advogado da colaboradora.",
+     "correct": false,
+     "rationale": "Errado: a assistência do advogado não convalida a cláusula, que é nula de pleno direito (Lei 12.850/2013, Art. 4º, § 7º-B)."
+    },
+    {
+     "text": "torna nulo todo o acordo, devendo o juiz rejeitá-lo definitivamente e determinar o arquivamento da proposta.",
+     "correct": false,
+     "rationale": "Errado: a lei prevê a recusa da homologação com devolução às partes para as adequações necessárias, e não a rejeição definitiva (Lei 12.850/2013, Art. 4º, § 8º)."
+    },
+    {
+     "text": "só pode ser afastada pelo tribunal, em recurso do Ministério Público, depois de homologado o acordo.",
+     "correct": false,
+     "rationale": "Errado: o próprio juiz, ao analisar a regularidade e a legalidade na homologação, deve afastar a cláusula nula (Lei 12.850/2013, Art. 4º, §§ 7º, I, 7º-B e 8º)."
+    }
+   ],
+   "basis": "Lei 12.850/2013, Art. 4º, §§ 7º-B e 8º",
+   "precedent": null
+  },
+  {
+   "key": "s4-orcrim-4",
+   "topic": "orcrim",
+   "purpose": "tema",
+   "stem": "Firmado acordo de colaboração premiada em inquérito conduzido pelo Delegado de Polícia, o pedido de homologação é distribuído. Antes de oferecida a denúncia, um veículo de imprensa requer acesso ao termo, sob o argumento de interesse público, e o advogado de um investigado pede vista de todo o material, inclusive das diligências ainda em curso. Sobre o sigilo, é correto afirmar que",
+   "options": [
+    {
+     "text": "o acordo e os depoimentos do colaborador permanecem em sigilo até o recebimento da denúncia ou da queixa-crime, sendo vedado ao magistrado decidir por sua publicidade em qualquer hipótese.",
+     "correct": true,
+     "rationale": "Certo: é a regra literal do sigilo do acordo e dos depoimentos (Lei 12.850/2013, Art. 7º, § 3º)."
+    },
+    {
+     "text": "o sigilo do acordo cessa com o oferecimento da denúncia, ainda que ela não tenha sido recebida.",
+     "correct": false,
+     "rationale": "Errado: o marco é o recebimento da denúncia ou da queixa-crime, e não o seu oferecimento (Lei 12.850/2013, Art. 7º, § 3º)."
+    },
+    {
+     "text": "o juiz pode levantar o sigilo antes da denúncia, se reconhecer interesse público relevante na divulgação.",
+     "correct": false,
+     "rationale": "Errado: é vedado ao magistrado decidir pela publicidade do acordo e dos depoimentos em qualquer hipótese antes do recebimento da denúncia (Lei 12.850/2013, Art. 7º, § 3º)."
+    },
+    {
+     "text": "o advogado tem acesso amplo e irrestrito aos autos, inclusive às diligências em andamento, independentemente de autorização judicial.",
+     "correct": false,
+     "rationale": "Errado: o acesso da defesa depende de autorização judicial, abrange os elementos que digam respeito ao direito de defesa e ressalva as diligências em andamento (Lei 12.850/2013, Art. 7º, § 2º; Súmula Vinculante 14, que se refere a elementos já documentados)."
+    },
+    {
+     "text": "o acesso aos autos é restrito ao juiz e ao Ministério Público, excluído o Delegado de Polícia após a remessa do termo.",
+     "correct": false,
+     "rationale": "Errado: o acesso é restrito ao juiz, ao Ministério Público e ao delegado de polícia (Lei 12.850/2013, Art. 7º, § 2º)."
+    }
+   ],
+   "basis": "Lei 12.850/2013, Art. 7º, §§ 2º e 3º",
+   "precedent": "Súmula Vinculante 14 (acesso da defesa aos elementos de prova já documentados)."
+  },
+  {
+   "key": "s4-orcrim-5",
+   "topic": "orcrim",
+   "purpose": "simulado",
+   "stem": "Em inquérito sobre organização criminosa dedicada ao tráfico de armas, o único elemento que aponta Pedro como gerente financeiro do grupo são as declarações de um colaborador cujo acordo já foi homologado. O Delegado de Polícia avalia representar pela prisão preventiva de Pedro e pelo sequestro de seus bens. Nessa situação,",
+   "options": [
+    {
+     "text": "nenhuma das medidas pode ser decretada com fundamento apenas nas declarações do colaborador, sendo necessário reunir elementos de corroboração.",
+     "correct": true,
+     "rationale": "Certo: medidas cautelares reais ou pessoais não serão decretadas com fundamento apenas nas declarações do colaborador (Lei 12.850/2013, Art. 4º, § 16, I)."
+    },
+    {
+     "text": "as medidas podem ser decretadas, porque a homologação judicial confere às declarações valor probatório suficiente.",
+     "correct": false,
+     "rationale": "Errado: a homologação não supre a exigência de corroboração; a vedação vale para qualquer medida cautelar baseada só na palavra do colaborador (Lei 12.850/2013, Art. 4º, § 16, I)."
+    },
+    {
+     "text": "as medidas podem ser decretadas, porque o colaborador renunciou ao direito ao silêncio e prestou compromisso de dizer a verdade.",
+     "correct": false,
+     "rationale": "Errado: o compromisso do Art. 4º, § 14, não afasta a vedação de decretar cautelares apenas com base nas declarações do colaborador (Lei 12.850/2013, Art. 4º, § 16, I)."
+    },
+    {
+     "text": "a vedação alcança apenas a sentença condenatória, de modo que as cautelares podem se basear exclusivamente nas declarações.",
+     "correct": false,
+     "rationale": "Errado: a vedação abrange as medidas cautelares reais ou pessoais, o recebimento da denúncia ou queixa e a sentença condenatória (Lei 12.850/2013, Art. 4º, § 16, I a III)."
+    },
+    {
+     "text": "a vedação alcança apenas as medidas cautelares pessoais, sendo possível o sequestro de bens com base só nas declarações.",
+     "correct": false,
+     "rationale": "Errado: a lei inclui expressamente as medidas cautelares reais (Lei 12.850/2013, Art. 4º, § 16, I)."
+    }
+   ],
+   "basis": "Lei 12.850/2013, Art. 4º, § 16",
+   "precedent": null
+  },
+  {
+   "key": "s4-orcrim-6",
+   "topic": "orcrim",
+   "purpose": "simulado",
+   "stem": "Investigado por integrar uma organização criminosa, sem ser seu líder, Rafael é o primeiro a procurar as autoridades e propõe colaborar revelando dois homicídios praticados pelo grupo. Verifica-se, porém, que o Delegado de Polícia já havia instaurado inquérito para apurar esses mesmos homicídios. Quanto à possibilidade de o Ministério Público deixar de oferecer denúncia contra Rafael, é correto afirmar que",
+   "options": [
+    {
+     "text": "ela não se aplica, pois a instauração prévia de inquérito sobre os fatos caracteriza conhecimento prévio da infração.",
+     "correct": true,
+     "rationale": "Certo: o não oferecimento da denúncia exige que a infração não seja de prévio conhecimento, e considera-se existente esse conhecimento quando a autoridade policial já instaurou inquérito sobre os fatos (Lei 12.850/2013, Art. 4º, §§ 4º e 4º-A)."
+    },
+    {
+     "text": "ela se aplica, pois o conhecimento prévio só se caracteriza com o oferecimento de denúncia sobre os fatos.",
+     "correct": false,
+     "rationale": "Errado: basta a instauração de inquérito ou procedimento investigatório para caracterizar o conhecimento prévio (Lei 12.850/2013, Art. 4º, § 4º-A)."
+    },
+    {
+     "text": "ela se aplica, pois os únicos requisitos são não ser o líder da organização e ser o primeiro a colaborar.",
+     "correct": false,
+     "rationale": "Errado: além desses requisitos, a proposta deve referir-se a infração de cuja existência não haja prévio conhecimento (Lei 12.850/2013, Art. 4º, § 4º, caput, I e II)."
+    },
+    {
+     "text": "ela é substituída pelo não indiciamento, benefício que o Delegado de Polícia pode conceder diretamente a Rafael.",
+     "correct": false,
+     "rationale": "Errado: o benefício do Art. 4º, § 4º, é a possibilidade de o Ministério Público não oferecer denúncia; a lei não prevê não indiciamento como prêmio concedido pelo delegado (Lei 12.850/2013, Art. 4º, § 4º)."
+    },
+    {
+     "text": "ela não se aplica, e também fica vedado o perdão judicial, por não ter sido previsto na proposta inicial.",
+     "correct": false,
+     "rationale": "Errado: a primeira parte procede, mas o perdão judicial pode ser requerido ou representado ainda que não previsto na proposta inicial (Lei 12.850/2013, Art. 4º, § 2º)."
+    }
+   ],
+   "basis": "Lei 12.850/2013, Art. 4º, §§ 4º e 4º-A",
+   "precedent": null
+  },
+  {
+   "key": "s4-orcrim-7",
+   "topic": "orcrim",
+   "purpose": "simulado",
+   "stem": "Ainda na fase de inquérito, o Delegado de Polícia planeja a investigação de uma organização criminosa e analisa os meios de obtenção da prova previstos na Lei 12.850/2013. É correto afirmar que",
+   "options": [
+    {
+     "text": "esses meios são permitidos em qualquer fase da persecução penal, sem prejuízo de outros já previstos em lei, e incluem a ação controlada e a infiltração por policiais.",
+     "correct": true,
+     "rationale": "Certo: o Art. 3º admite os meios de obtenção da prova em qualquer fase da persecução, sem prejuízo de outros previstos em lei, e lista a ação controlada e a infiltração por policiais (Lei 12.850/2013, Art. 3º, caput, III e VII)."
+    },
+    {
+     "text": "esses meios só podem ser utilizados após o recebimento da denúncia, sob o controle do juízo da ação penal.",
+     "correct": false,
+     "rationale": "Errado: a lei os admite em qualquer fase da persecução penal, inclusive na investigação (Lei 12.850/2013, Art. 3º, caput)."
+    },
+    {
+     "text": "o rol do Art. 3º é taxativo, sendo vedado o uso de qualquer outro meio de obtenção de prova na investigação de organização criminosa.",
+     "correct": false,
+     "rationale": "Errado: o caput ressalva expressamente outros meios já previstos em lei (Lei 12.850/2013, Art. 3º, caput)."
+    },
+    {
+     "text": "a interceptação de comunicações telefônicas e o afastamento do sigilo bancário seguem disciplina própria da Lei 12.850/2013, dispensada a legislação específica.",
+     "correct": false,
+     "rationale": "Errado: ambos se realizam nos termos da legislação específica (Lei 12.850/2013, Art. 3º, V e VI)."
+    },
+    {
+     "text": "a colaboração premiada é meio de prova autônomo, suficiente por si só para fundamentar a sentença condenatória.",
+     "correct": false,
+     "rationale": "Errado: o acordo é negócio jurídico processual e meio de obtenção de prova, e nenhuma sentença condenatória se funda apenas nas declarações do colaborador (Lei 12.850/2013, Art. 3º-A; Art. 4º, § 16, III)."
+    }
+   ],
+   "basis": "Lei 12.850/2013, Art. 3º",
+   "precedent": null
+  },
+  {
+   "key": "s4-maria-da-penha-1",
+   "topic": "maria-da-penha",
+   "purpose": "tema",
+   "stem": "Marina comparece à delegacia e relata agressões praticadas por seu companheiro, que possui uma pistola registrada em casa. O Delegado de Polícia remete ao juízo o expediente com o pedido de medidas protetivas de urgência formulado pela ofendida. Recebido o expediente, caberá ao juiz",
+   "options": [
+    {
+     "text": "no prazo de 48 horas, decidir sobre as medidas protetivas e determinar a apreensão imediata da arma de fogo sob a posse do agressor.",
+     "correct": true,
+     "rationale": "Certo: o juiz tem 48 horas para conhecer do expediente e decidir sobre as medidas, cabendo-lhe determinar a apreensão imediata de arma de fogo sob a posse do agressor (Lei 11.340/2006, Art. 18, I e IV)."
+    },
+    {
+     "text": "no prazo de 24 horas, decidir sobre as medidas protetivas, comunicando ao Ministério Público apenas ao final do inquérito.",
+     "correct": false,
+     "rationale": "Errado: o prazo é de 48 horas, e a comunicação ao Ministério Público integra as providências desde logo (Lei 11.340/2006, Art. 18, caput e III)."
+    },
+    {
+     "text": "no prazo de 72 horas, decidir sobre as medidas protetivas, após designar audiência com a ofendida e o agressor.",
+     "correct": false,
+     "rationale": "Errado: o prazo é de 48 horas, e as medidas podem ser concedidas de imediato, sem audiência das partes (Lei 11.340/2006, Art. 18, caput; Art. 19, § 1º)."
+    },
+    {
+     "text": "no prazo de 48 horas, decidir sobre as medidas protetivas, sendo a apreensão da arma condicionada à prévia oitiva do agressor.",
+     "correct": false,
+     "rationale": "Errado: o prazo está correto, mas a lei determina a apreensão imediata da arma, sem condicioná-la à oitiva do agressor (Lei 11.340/2006, Art. 18, IV)."
+    },
+    {
+     "text": "no prazo de 48 horas, encaminhar obrigatoriamente a ofendida à assistência judiciária, só então decidindo sobre as medidas.",
+     "correct": false,
+     "rationale": "Errado: o encaminhamento ao órgão de assistência judiciária ocorre \"quando for o caso\" e não condiciona a decisão sobre as medidas (Lei 11.340/2006, Art. 18, I e II)."
+    }
+   ],
+   "basis": "Lei 11.340/2006, Art. 18",
+   "precedent": null
+  },
+  {
+   "key": "s4-maria-da-penha-2",
+   "topic": "maria-da-penha",
+   "purpose": "tema",
+   "stem": "Ana procura a autoridade policial e narra que o ex-companheiro a persegue e a intimida diariamente, mas afirma que não deseja, por ora, registrar boletim de ocorrência nem ver instaurado inquérito policial. Ela pede apenas proteção. Sobre as medidas protetivas de urgência nesse contexto, é correto afirmar que",
+   "options": [
+    {
+     "text": "podem ser concedidas independentemente da tipificação penal da violência, do ajuizamento de ação, da existência de inquérito policial ou do registro de boletim de ocorrência.",
+     "correct": true,
+     "rationale": "Certo: é a regra expressa do Art. 19, § 5º; as medidas são concedidas em cognição sumária, inclusive a partir do depoimento da ofendida perante a autoridade policial (Lei 11.340/2006, Art. 19, §§ 4º e 5º)."
+    },
+    {
+     "text": "dependem da prévia instauração de inquérito policial, que lhes serve de suporte.",
+     "correct": false,
+     "rationale": "Errado: a concessão independe da existência de inquérito policial (Lei 11.340/2006, Art. 19, § 5º)."
+    },
+    {
+     "text": "exigem, no mínimo, o registro do boletim de ocorrência, para documentar o risco alegado.",
+     "correct": false,
+     "rationale": "Errado: a concessão independe do registro de boletim de ocorrência (Lei 11.340/2006, Art. 19, § 5º)."
+    },
+    {
+     "text": "só podem ser concedidas se a conduta narrada corresponder a um tipo penal definido.",
+     "correct": false,
+     "rationale": "Errado: a concessão independe da tipificação penal da violência (Lei 11.340/2006, Art. 19, § 5º)."
+    },
+    {
+     "text": "dependem de prévia audiência do agressor, para que se assegure o contraditório antes da decisão.",
+     "correct": false,
+     "rationale": "Errado: as medidas podem ser concedidas de imediato, independentemente de audiência das partes (Lei 11.340/2006, Art. 19, § 1º)."
+    }
+   ],
+   "basis": "Lei 11.340/2006, Art. 19, § 5º",
+   "precedent": null
+  },
+  {
+   "key": "s4-maria-da-penha-3",
+   "topic": "maria-da-penha",
+   "purpose": "tema",
+   "stem": "Policiais conduzem à delegacia João, surpreendido em frente à casa da ex-companheira, contra quem havia medida protetiva de proibição de aproximação, regularmente deferida e da qual ele fora intimado. Ao analisar a situação, o Delegado de Polícia deve",
+   "options": [
+    {
+     "text": "lavrar o auto de prisão em flagrante pelo crime de descumprimento de medida protetiva, sem arbitrar fiança, que só pode ser concedida pela autoridade judicial.",
+     "correct": true,
+     "rationale": "Certo: descumprir decisão que defere medida protetiva é crime (reclusão de 2 a 5 anos, e multa), e, havendo prisão em flagrante, apenas a autoridade judicial pode conceder fiança (Lei 11.340/2006, Art. 24-A, caput e § 2º)."
+    },
+    {
+     "text": "lavrar o auto de prisão em flagrante e arbitrar fiança, pois o crime é punido com detenção.",
+     "correct": false,
+     "rationale": "Errado: a pena é de reclusão de 2 a 5 anos, e a fiança, no flagrante, é reservada à autoridade judicial (Lei 11.340/2006, Art. 24-A, caput e § 2º)."
+    },
+    {
+     "text": "lavrar o auto de prisão em flagrante e registrar que o crime é inafiançável, não podendo nem o juiz conceder fiança.",
+     "correct": false,
+     "rationale": "Errado: o crime não é inafiançável; a lei apenas reserva a concessão da fiança à autoridade judicial (Lei 11.340/2006, Art. 24-A, § 2º)."
+    },
+    {
+     "text": "deixar de lavrar o flagrante, porque o descumprimento de medida protetiva autoriza apenas a representação por prisão preventiva.",
+     "correct": false,
+     "rationale": "Errado: o descumprimento é crime autônomo e admite prisão em flagrante, sem prejuízo de outras sanções cabíveis (Lei 11.340/2006, Art. 24-A, caput, §§ 2º e 3º)."
+    },
+    {
+     "text": "lavrar termo circunstanciado pelo crime de desobediência, pois a lei não tipifica de forma específica o descumprimento.",
+     "correct": false,
+     "rationale": "Errado: há tipo penal específico para o descumprimento de medida protetiva (Lei 11.340/2006, Art. 24-A)."
+    }
+   ],
+   "basis": "Lei 11.340/2006, Art. 24-A, caput e § 2º",
+   "precedent": null
+  },
+  {
+   "key": "s4-maria-da-penha-4",
+   "topic": "maria-da-penha",
+   "purpose": "tema",
+   "stem": "Julgue as afirmativas sobre as medidas protetivas de urgência previstas na Lei 11.340/2006 e assinale a correta.",
+   "options": [
+    {
+     "text": "As medidas protetivas de urgência vigorarão enquanto persistir risco à integridade física, psicológica, sexual, patrimonial ou moral da ofendida ou de seus dependentes.",
+     "correct": true,
+     "rationale": "Certo: é o texto do Art. 19, § 6º; a lei não fixa prazo determinado de vigência (Lei 11.340/2006, Art. 19, § 6º)."
+    },
+    {
+     "text": "As medidas protetivas de urgência vigoram pelo prazo máximo de 90 dias, prorrogável uma única vez por igual período.",
+     "correct": false,
+     "rationale": "Errado: a lei não estabelece prazo fixo; a vigência perdura enquanto persistir o risco (Lei 11.340/2006, Art. 19, § 6º)."
+    },
+    {
+     "text": "Uma vez concedidas, as medidas não podem ser substituídas por outras, salvo por meio de nova ação judicial.",
+     "correct": false,
+     "rationale": "Errado: as medidas podem ser substituídas a qualquer tempo por outras de maior eficácia (Lei 11.340/2006, Art. 19, § 2º)."
+    },
+    {
+     "text": "A restrição ou suspensão de visitas aos dependentes menores dispensa a oitiva da equipe de atendimento multidisciplinar.",
+     "correct": false,
+     "rationale": "Errado: a medida exige que seja ouvida a equipe de atendimento multidisciplinar ou serviço similar (Lei 11.340/2006, Art. 22, IV)."
+    },
+    {
+     "text": "O auxílio-aluguel pode ser concedido à ofendida por período não superior a 12 meses.",
+     "correct": false,
+     "rationale": "Errado: o limite é de 6 meses (Lei 11.340/2006, Art. 23, VI)."
+    }
+   ],
+   "basis": "Lei 11.340/2006, Art. 19, § 6º",
+   "precedent": null
+  },
+  {
+   "key": "s4-maria-da-penha-5",
+   "topic": "maria-da-penha",
+   "purpose": "simulado",
+   "stem": "Medidas protetivas de urgência foram deferidas em favor de Luíza pelo juízo de família, que impôs ao ex-marido monitoração eletrônica com área de exclusão em torno da residência dela. O sistema alerta a unidade policial de que o monitorado rompeu a tornozeleira e ingressou no perímetro proibido. Sobre a responsabilidade penal do agressor, é correto afirmar que",
+   "options": [
+    {
+     "text": "há crime de descumprimento de medida protetiva, independentemente de as medidas terem sido deferidas por juízo cível, com pena aumentada de 1/3 até a metade.",
+     "correct": true,
+     "rationale": "Certo: a configuração do crime independe da competência civil ou criminal do juiz que deferiu as medidas, e a pena é aumentada de 1/3 até a metade quando o descumprimento decorre da violação da área de exclusão ou da remoção do dispositivo (Lei 11.340/2006, Art. 24-A, §§ 1º e 4º)."
+    },
+    {
+     "text": "o fato é atípico em relação ao Art. 24-A, porque as medidas foram deferidas por juízo sem competência criminal.",
+     "correct": false,
+     "rationale": "Errado: a lei afirma que o crime independe da competência civil ou criminal do juiz (Lei 11.340/2006, Art. 24-A, § 1º)."
+    },
+    {
+     "text": "há crime de descumprimento de medida protetiva, com pena aumentada de 1/6 a 2/3.",
+     "correct": false,
+     "rationale": "Errado: a fração de aumento prevista é de 1/3 até a metade (Lei 11.340/2006, Art. 24-A, § 4º)."
+    },
+    {
+     "text": "há crime de descumprimento, mas o aumento de pena só incide se, além da violação do perímetro, houver nova agressão à vítima.",
+     "correct": false,
+     "rationale": "Errado: o aumento decorre da própria violação da área de exclusão ou da remoção, violação ou alteração do dispositivo sem autorização judicial (Lei 11.340/2006, Art. 24-A, § 4º)."
+    },
+    {
+     "text": "a remoção da tornozeleira configura apenas falta disciplinar, sem repercussão no crime de descumprimento.",
+     "correct": false,
+     "rationale": "Errado: a remoção, violação ou alteração do dispositivo sem autorização judicial é causa de aumento de pena do crime (Lei 11.340/2006, Art. 24-A, § 4º)."
+    }
+   ],
+   "basis": "Lei 11.340/2006, Art. 24-A, §§ 1º e 4º",
+   "precedent": null
+  },
+  {
+   "key": "s4-maria-da-penha-6",
+   "topic": "maria-da-penha",
+   "purpose": "simulado",
+   "stem": "Em procedimento de violência doméstica, a ofendida, que mora na mesma rua do agressor, se oferece na delegacia para levar a ele a notificação de um ato do processo, a fim de agilizar o trâmite. Sobre as comunicações envolvendo a ofendida e o agressor, é correto afirmar que",
+   "options": [
+    {
+     "text": "a ofendida não pode entregar intimação ou notificação ao agressor, e deve ser notificada dos atos processuais relativos a ele, especialmente do ingresso e da saída da prisão.",
+     "correct": true,
+     "rationale": "Certo: a lei veda que a ofendida entregue intimação ou notificação ao agressor e assegura sua notificação dos atos processuais relativos a ele, em especial os pertinentes à prisão (Lei 11.340/2006, Art. 21, caput e parágrafo único)."
+    },
+    {
+     "text": "a entrega pela ofendida é admitida se ela manifestar concordância expressa, reduzida a termo.",
+     "correct": false,
+     "rationale": "Errado: a vedação é absoluta e não é afastada pela concordância da ofendida (Lei 11.340/2006, Art. 21, parágrafo único)."
+    },
+    {
+     "text": "a entrega pela ofendida é admitida apenas quando não houver medida protetiva de afastamento em vigor.",
+     "correct": false,
+     "rationale": "Errado: a lei não prevê exceção; a ofendida não pode entregar intimação ou notificação ao agressor (Lei 11.340/2006, Art. 21, parágrafo único)."
+    },
+    {
+     "text": "a notificação da ofendida sobre a soltura do agressor é dispensada quando ela tiver advogado constituído, bastando a intimação deste.",
+     "correct": false,
+     "rationale": "Errado: a notificação da ofendida ocorre sem prejuízo da intimação de seu advogado (Lei 11.340/2006, Art. 21, caput)."
+    },
+    {
+     "text": "a ofendida só precisa ser notificada da sentença, e não dos atos relativos à prisão do agressor.",
+     "correct": false,
+     "rationale": "Errado: a lei destaca justamente os atos pertinentes ao ingresso e à saída do agressor da prisão (Lei 11.340/2006, Art. 21, caput)."
+    }
+   ],
+   "basis": "Lei 11.340/2006, Art. 21",
+   "precedent": null
+  },
+  {
+   "key": "s4-interceptacao-1",
+   "topic": "interceptacao",
+   "purpose": "tema",
+   "stem": "O Delegado de Polícia apura crime de ameaça (CP, Art. 147: detenção, de 1 a 6 meses, ou multa) praticado por telefone. A vítima indicou o número de onde partem as ligações, há indícios razoáveis de autoria e, segundo o Delegado, a prova dificilmente poderá ser obtida por outro meio. Quanto à interceptação das comunicações telefônicas do suspeito, ela",
+   "options": [
+    {
+     "text": "não é admitida, porque o fato investigado constitui infração penal punida, no máximo, com pena de detenção.",
+     "correct": true,
+     "rationale": "Certo: basta a ocorrência de qualquer das hipóteses do Art. 2º para que a interceptação seja inadmitida, e a ameaça é punida no máximo com detenção (Lei 9.296/1996, Art. 2º, III)."
+    },
+    {
+     "text": "é admitida, porque há indícios razoáveis de autoria e a prova não pode ser feita por outros meios.",
+     "correct": false,
+     "rationale": "Errado: os requisitos dos incisos I e II não bastam se o fato for punido, no máximo, com detenção; as vedações são autônomas (Lei 9.296/1996, Art. 2º, caput e III)."
+    },
+    {
+     "text": "só seria admitida se a pena máxima do crime fosse superior a 4 anos.",
+     "correct": false,
+     "rationale": "Errado: o critério da interceptação telefônica é a natureza da pena (vedação para infração punida no máximo com detenção); o limite de pena máxima superior a 4 anos é exigido para a captação ambiental (Lei 9.296/1996, Art. 2º, III; Art. 8º-A, II)."
+    },
+    {
+     "text": "é admitida, porque a vedação do Art. 2º, III, aplica-se somente às contravenções penais.",
+     "correct": false,
+     "rationale": "Errado: a vedação alcança qualquer infração penal punida, no máximo, com detenção, e não só contravenções (Lei 9.296/1996, Art. 2º, III)."
+    },
+    {
+     "text": "é admitida, desde que o juiz fixe prazo inferior a 15 dias, em razão da menor gravidade do crime.",
+     "correct": false,
+     "rationale": "Errado: a redução do prazo não supera a vedação legal; a medida é inadmissível (Lei 9.296/1996, Art. 2º, III)."
+    }
+   ],
+   "basis": "Lei 9.296/1996, Art. 2º, III",
+   "precedent": null
+  },
+  {
+   "key": "s4-interceptacao-2",
+   "topic": "interceptacao",
+   "purpose": "tema",
+   "stem": "Concluído o inquérito e recebida a denúncia contra Paulo por roubo, o Delegado de Polícia que presidiu a investigação recebe, durante a instrução processual, informação de que o réu combina por telefone a coação de testemunhas. Sobre a legitimidade para requerer a interceptação nessa fase, é correto afirmar que",
+   "options": [
+    {
+     "text": "na instrução processual penal, o requerimento cabe ao representante do Ministério Público, pois a autoridade policial é legitimada apenas na investigação criminal.",
+     "correct": true,
+     "rationale": "Certo: a autoridade policial pode requerer a interceptação na investigação criminal; o Ministério Público, na investigação e na instrução processual penal (Lei 9.296/1996, Art. 3º, I e II). O Delegado pode levar a informação ao Ministério Público."
+    },
+    {
+     "text": "o Delegado de Polícia pode requerer, pois a lei o legitima na investigação e na instrução processual penal, nas mesmas condições do Ministério Público.",
+     "correct": false,
+     "rationale": "Errado: a legitimidade da autoridade policial limita-se à investigação criminal (Lei 9.296/1996, Art. 3º, I)."
+    },
+    {
+     "text": "o Delegado de Polícia pode requerer, desde que haja prévia manifestação favorável do Ministério Público.",
+     "correct": false,
+     "rationale": "Errado: a lei não prevê essa forma de legitimação; na instrução, o requerimento cabe ao Ministério Público (Lei 9.296/1996, Art. 3º, I e II)."
+    },
+    {
+     "text": "o Delegado de Polícia pode requerer, porque é a autoridade policial que conduz os procedimentos de interceptação.",
+     "correct": false,
+     "rationale": "Errado: conduzir a execução da medida deferida (Art. 6º) não se confunde com a legitimidade para requerê-la, que na instrução é do Ministério Público (Lei 9.296/1996, Art. 3º, II; Art. 6º, caput)."
+    },
+    {
+     "text": "o Ministério Público só pode requerer a interceptação na instrução se o réu estiver preso.",
+     "correct": false,
+     "rationale": "Errado: a lei não condiciona o requerimento do Ministério Público à prisão do réu (Lei 9.296/1996, Art. 3º, II)."
+    }
+   ],
+   "basis": "Lei 9.296/1996, Art. 3º",
+   "precedent": null
+  },
+  {
+   "key": "s4-interceptacao-3",
+   "topic": "interceptacao",
+   "purpose": "tema",
+   "stem": "Deferida a interceptação telefônica requerida pelo Delegado de Polícia em investigação de extorsão mediante sequestro, as conversas captadas indicam que o grupo prepara novo crime, mas o prazo fixado na decisão está prestes a terminar. Sobre a duração da diligência, é correto afirmar que",
+   "options": [
+    {
+     "text": "ela não pode exceder 15 dias, renovável por igual tempo uma vez comprovada a indispensabilidade do meio de prova, mediante nova decisão fundamentada.",
+     "correct": true,
+     "rationale": "Certo: é o prazo do Art. 5º, que admite renovação por igual tempo comprovada a indispensabilidade (Lei 9.296/1996, Art. 5º). O STF admite renovações sucessivas, desde que cada uma seja fundamentada (RE 625.263)."
+    },
+    {
+     "text": "ela não pode exceder 30 dias, renovável por igual período.",
+     "correct": false,
+     "rationale": "Errado: o prazo legal é de 15 dias (Lei 9.296/1996, Art. 5º)."
+    },
+    {
+     "text": "ela tem prazo de 15 dias improrrogável, exigindo-se novo procedimento autônomo para continuar a captação.",
+     "correct": false,
+     "rationale": "Errado: a lei admite a renovação por igual tempo, comprovada a indispensabilidade do meio de prova (Lei 9.296/1996, Art. 5º)."
+    },
+    {
+     "text": "ela se renova automaticamente enquanto durar o inquérito, bastando comunicação ao juiz.",
+     "correct": false,
+     "rationale": "Errado: a renovação depende de comprovação da indispensabilidade e de decisão fundamentada, sob pena de nulidade (Lei 9.296/1996, Art. 5º)."
+    },
+    {
+     "text": "ela tem prazo de 15 dias contado da data do requerimento do Delegado de Polícia, e não da decisão.",
+     "correct": false,
+     "rationale": "Errado: a lei vincula o prazo à forma de execução da diligência fixada na decisão; não há previsão de contagem a partir do requerimento (Lei 9.296/1996, Art. 5º)."
+    }
+   ],
+   "basis": "Lei 9.296/1996, Art. 5º",
+   "precedent": "STF, RE 625.263 (Tema 661): são lícitas sucessivas renovações da interceptação, desde que fundamentadas."
+  },
+  {
+   "key": "s4-interceptacao-4",
+   "topic": "interceptacao",
+   "purpose": "tema",
+   "stem": "Carlos, servidor lotado em uma delegacia, utiliza equipamento da unidade para interceptar, sem ordem judicial, as ligações telefônicas do ex-sócio de um amigo, a pedido deste. Descoberto o fato, o Delegado de Polícia instaura inquérito. A conduta de Carlos configura",
+   "options": [
+    {
+     "text": "o crime do Art. 10 da Lei 9.296/1996, punido com reclusão de 2 a 4 anos, e multa.",
+     "correct": true,
+     "rationale": "Certo: realizar interceptação de comunicações telefônicas sem autorização judicial é crime punido com reclusão de 2 a 4 anos, e multa (Lei 9.296/1996, Art. 10, caput)."
+    },
+    {
+     "text": "o crime do Art. 10-A da Lei 9.296/1996, por se tratar de captação de sinais acústicos.",
+     "correct": false,
+     "rationale": "Errado: o Art. 10-A trata da captação ambiental; a interceptação de ligações telefônicas está no Art. 10 (Lei 9.296/1996, Arts. 10 e 10-A)."
+    },
+    {
+     "text": "o crime do Art. 10 da Lei 9.296/1996, punido com detenção de 1 a 3 anos.",
+     "correct": false,
+     "rationale": "Errado: a pena é de reclusão de 2 a 4 anos, e multa (Lei 9.296/1996, Art. 10, caput)."
+    },
+    {
+     "text": "o crime do Art. 10 da Lei 9.296/1996, com pena aplicada em dobro por ser Carlos funcionário público.",
+     "correct": false,
+     "rationale": "Errado: a aplicação da pena em dobro ao funcionário público é prevista no Art. 10-A, § 2º, para violação de sigilo de captação ambiental, e não para o Art. 10 (Lei 9.296/1996, Art. 10; Art. 10-A, § 2º)."
+    },
+    {
+     "text": "fato atípico, porque o conteúdo interceptado não foi divulgado nem utilizado em processo.",
+     "correct": false,
+     "rationale": "Errado: o crime se perfaz com a realização da interceptação sem autorização judicial, independentemente de divulgação (Lei 9.296/1996, Art. 10, caput)."
+    }
+   ],
+   "basis": "Lei 9.296/1996, Art. 10",
+   "precedent": null
+  },
+  {
+   "key": "s4-interceptacao-5",
+   "topic": "interceptacao",
+   "purpose": "simulado",
+   "stem": "Durante o plantão noturno, o Delegado de Polícia toma conhecimento de que a vítima de um sequestro está em cativeiro e de que os autores se comunicam por telefone. Diante da urgência, ele formula ao juiz pedido verbal de interceptação. Sobre esse pedido, é correto afirmar que",
+   "options": [
+    {
+     "text": "excepcionalmente, o juiz pode admitir o pedido verbal, presentes os pressupostos da interceptação, condicionando a concessão à sua redução a termo, e decidirá no prazo máximo de 24 horas.",
+     "correct": true,
+     "rationale": "Certo: a lei admite excepcionalmente o pedido verbal, condicionado à redução a termo, e fixa o prazo máximo de 24 horas para a decisão (Lei 9.296/1996, Art. 4º, §§ 1º e 2º)."
+    },
+    {
+     "text": "o pedido verbal é vedado, devendo o Delegado apresentar representação escrita, ainda que em situação de urgência.",
+     "correct": false,
+     "rationale": "Errado: o pedido verbal é admitido excepcionalmente (Lei 9.296/1996, Art. 4º, § 1º)."
+    },
+    {
+     "text": "o pedido verbal é admitido e, dada a urgência, dispensa a redução a termo.",
+     "correct": false,
+     "rationale": "Errado: a concessão fica condicionada à redução do pedido a termo (Lei 9.296/1996, Art. 4º, § 1º)."
+    },
+    {
+     "text": "o pedido verbal é admitido, e o juiz tem até 48 horas para decidir.",
+     "correct": false,
+     "rationale": "Errado: o prazo máximo para a decisão é de 24 horas (Lei 9.296/1996, Art. 4º, § 2º)."
+    },
+    {
+     "text": "o pedido verbal é admitido e dispensa a demonstração da necessidade da medida e a indicação dos meios a serem empregados.",
+     "correct": false,
+     "rationale": "Errado: o pedido deve demonstrar que a interceptação é necessária e indicar os meios a serem empregados, e o pedido verbal exige a presença dos pressupostos (Lei 9.296/1996, Art. 4º, caput e § 1º)."
+    }
+   ],
+   "basis": "Lei 9.296/1996, Art. 4º, §§ 1º e 2º",
+   "precedent": null
+  },
+  {
+   "key": "s4-interceptacao-6",
+   "topic": "interceptacao",
+   "purpose": "simulado",
+   "stem": "Cumprida a interceptação telefônica deferida em inquérito policial, o Delegado de Polícia organiza o material obtido, que inclui gravações sem interesse para a prova. Quanto ao processamento desse material, é correto afirmar que",
+   "options": [
+    {
+     "text": "a interceptação ocorre em autos apartados, cuja apensação ao inquérito somente poderá ser feita imediatamente antes do relatório da autoridade policial.",
+     "correct": true,
+     "rationale": "Certo: a interceptação tramita em autos apartados, preservado o sigilo, e, no inquérito, a apensação só ocorre imediatamente antes do relatório (Lei 9.296/1996, Art. 8º, caput e parágrafo único)."
+    },
+    {
+     "text": "os resultados devem ser juntados de imediato aos autos principais do inquérito, para facilitar o acesso às partes.",
+     "correct": false,
+     "rationale": "Errado: o material fica em autos apartados e só é apensado imediatamente antes do relatório (Lei 9.296/1996, Art. 8º)."
+    },
+    {
+     "text": "o Delegado de Polícia pode inutilizar diretamente as gravações sem interesse para a prova, registrando o fato no auto circunstanciado.",
+     "correct": false,
+     "rationale": "Errado: a inutilização depende de decisão judicial, a requerimento do Ministério Público ou da parte interessada (Lei 9.296/1996, Art. 9º, caput)."
+    },
+    {
+     "text": "o auto circunstanciado é dispensado quando houver transcrição integral das gravações.",
+     "correct": false,
+     "rationale": "Errado: cumprida a diligência, o resultado é encaminhado ao juiz acompanhado de auto circunstanciado com o resumo das operações, sem previsão de dispensa (Lei 9.296/1996, Art. 6º, §§ 1º e 2º)."
+    },
+    {
+     "text": "o resultado da interceptação deve ser encaminhado diretamente ao Ministério Público, que decide sobre o seu apensamento.",
+     "correct": false,
+     "rationale": "Errado: o resultado é encaminhado ao juiz, ciente o Ministério Público (Lei 9.296/1996, Art. 6º, §§ 2º e 3º)."
+    }
+   ],
+   "basis": "Lei 9.296/1996, Art. 8º",
+   "precedent": null
+  },
+  {
+   "key": "s4-hediondos-1",
+   "topic": "hediondos",
+   "purpose": "tema",
+   "stem": "Durante um plantão, o Delegado de Polícia lavra autos de prisão em flagrante por diversos fatos. Considerando o rol da Lei 8.072/1990, é crime hediondo",
+   "options": [
+    {
+     "text": "a tentativa de roubo circunstanciado pelo emprego de arma de fogo.",
+     "correct": true,
+     "rationale": "Certo: o roubo circunstanciado pelo emprego de arma de fogo (CP, Art. 157, § 2º-A, I) é hediondo, consumado ou tentado (Lei 8.072/1990, Art. 1º, caput e II, b)."
+    },
+    {
+     "text": "o roubo majorado pelo concurso de duas ou mais pessoas.",
+     "correct": false,
+     "rationale": "Errado: entre as formas de roubo, a lei inclui a restrição de liberdade da vítima, o emprego de arma de fogo e o resultado lesão grave ou morte, mas não o concurso de pessoas (Lei 8.072/1990, Art. 1º, II)."
+    },
+    {
+     "text": "o roubo majorado pelo emprego de arma branca.",
+     "correct": false,
+     "rationale": "Errado: apenas o emprego de arma de fogo, inclusive de uso proibido ou restrito, torna o roubo hediondo (Lei 8.072/1990, Art. 1º, II, b)."
+    },
+    {
+     "text": "a lesão corporal de natureza grave (CP, Art. 129, § 1º) praticada contra policial em serviço.",
+     "correct": false,
+     "rationale": "Errado: contra os agentes do Art. 144 da CF, são hediondas a lesão gravíssima (Art. 129, § 2º) e a lesão seguida de morte (Art. 129, § 3º), não a lesão grave do § 1º (Lei 8.072/1990, Art. 1º, I-A, a)."
+    },
+    {
+     "text": "o furto qualificado pelo rompimento de obstáculo.",
+     "correct": false,
+     "rationale": "Errado: o furto hediondo é o qualificado pelo emprego de explosivo ou artefato análogo que cause perigo comum (CP, Art. 155, § 4º-A) (Lei 8.072/1990, Art. 1º, IX)."
+    }
+   ],
+   "basis": "Lei 8.072/1990, Art. 1º, II, b",
+   "precedent": null
+  },
+  {
+   "key": "s4-hediondos-2",
+   "topic": "hediondos",
+   "purpose": "tema",
+   "stem": "Em uma mesma operação, a Polícia Civil do Rio de Janeiro prende Carlos portando, sem autorização, uma pistola de calibre de uso restrito, e Bruno portando arma de fogo de uso proibido. Considerando a Lei 8.072/1990, é correto afirmar que",
+   "options": [
+    {
+     "text": "apenas a conduta de Bruno é hedionda, pois a lei considera hediondo o porte ilegal de arma de fogo de uso proibido, sem mencionar a de uso restrito.",
+     "correct": true,
+     "rationale": "Certo: o parágrafo único, II, refere-se somente à posse ou porte ilegal de arma de fogo de uso proibido (Lei 10.826/2003, Art. 16) (Lei 8.072/1990, Art. 1º, parágrafo único, II)."
+    },
+    {
+     "text": "ambas as condutas são hediondas, pois a lei abrange o porte ilegal de arma de fogo de uso restrito ou proibido.",
+     "correct": false,
+     "rationale": "Errado: o texto vigente menciona apenas a arma de fogo de uso proibido (Lei 8.072/1990, Art. 1º, parágrafo único, II)."
+    },
+    {
+     "text": "nenhuma das condutas é hedionda, pois o rol da lei abrange apenas crimes do Código Penal.",
+     "correct": false,
+     "rationale": "Errado: o parágrafo único inclui crimes da legislação especial, como os dos Arts. 16, 17 e 18 do Estatuto do Desarmamento (Lei 8.072/1990, Art. 1º, parágrafo único, II a IV)."
+    },
+    {
+     "text": "apenas a conduta de Carlos é hedionda, porque a arma de uso restrito tem maior potencial lesivo.",
+     "correct": false,
+     "rationale": "Errado: é o porte de arma de uso proibido, e não o de uso restrito, que consta do rol (Lei 8.072/1990, Art. 1º, parágrafo único, II)."
+    },
+    {
+     "text": "as condutas só seriam hediondas se houvesse disparo ou emprego efetivo da arma contra alguém.",
+     "correct": false,
+     "rationale": "Errado: a posse ou o porte ilegal de arma de uso proibido é hediondo por si só, sem exigência de disparo (Lei 8.072/1990, Art. 1º, parágrafo único, II)."
+    }
+   ],
+   "basis": "Lei 8.072/1990, Art. 1º, parágrafo único, II",
+   "precedent": null
+  },
+  {
+   "key": "s4-hediondos-3",
+   "topic": "hediondos",
+   "purpose": "tema",
+   "stem": "O Delegado de Polícia lavra auto de prisão em flagrante de Marcos pela prática de estupro (CP, Art. 213, caput). A defesa, alegando que o preso é primário e tem residência fixa, requer ao Delegado o arbitramento de fiança. Diante da Lei 8.072/1990, é correto afirmar que",
+   "options": [
+    {
+     "text": "o crime é insuscetível de fiança, mas essa vedação não impede que o juiz conceda liberdade provisória sem fiança, se ausentes os requisitos da prisão preventiva.",
+     "correct": true,
+     "rationale": "Certo: a lei veda apenas a fiança, além de anistia, graça e indulto; não há vedação legal à liberdade provisória sem fiança (Lei 8.072/1990, Art. 2º, II)."
+    },
+    {
+     "text": "o Delegado pode arbitrar fiança, porque o preso é primário e tem residência fixa.",
+     "correct": false,
+     "rationale": "Errado: os crimes hediondos são insuscetíveis de fiança, independentemente das condições pessoais do preso (Lei 8.072/1990, Art. 2º, II)."
+    },
+    {
+     "text": "o crime é insuscetível de fiança e de qualquer forma de liberdade provisória, devendo o preso permanecer custodiado até a sentença.",
+     "correct": false,
+     "rationale": "Errado: a lei veda a fiança, mas não proíbe a liberdade provisória sem fiança (Lei 8.072/1990, Art. 2º, II)."
+    },
+    {
+     "text": "o crime é insuscetível de anistia e graça, mas admite indulto e fiança.",
+     "correct": false,
+     "rationale": "Errado: os crimes hediondos são insuscetíveis de anistia, graça, indulto e fiança (Lei 8.072/1990, Art. 2º, I e II)."
+    },
+    {
+     "text": "a inafiançabilidade alcança apenas o estupro consumado, admitindo-se fiança na forma tentada.",
+     "correct": false,
+     "rationale": "Errado: os crimes do rol são hediondos consumados ou tentados, e a vedação de fiança alcança ambas as formas (Lei 8.072/1990, Art. 1º, caput e V; Art. 2º, II)."
+    }
+   ],
+   "basis": "Lei 8.072/1990, Art. 2º, I e II",
+   "precedent": "STF, HC 104.339: é inconstitucional a vedação abstrata de liberdade provisória; a manutenção da prisão exige fundamento concreto"
+  },
+  {
+   "key": "s4-hediondos-4",
+   "topic": "hediondos",
+   "purpose": "tema",
+   "stem": "Inquérito conduzido pelo Delegado de Polícia resultou na condenação de Pedro, primário, a 6 anos de reclusão por tráfico de drogas (Lei 11.343/2006, Art. 33, caput), sem reconhecimento do tráfico privilegiado. Sobre o regime inicial e a apelação, é correto afirmar que",
+   "options": [
+    {
+     "text": "o regime inicial deve ser fixado segundo os critérios do Art. 33 do Código Penal, pois o STF declarou inconstitucional a imposição obrigatória do regime inicial fechado.",
+     "correct": true,
+     "rationale": "Certo: embora o Art. 2º, § 1º, preveja o início em regime fechado, o STF declarou inconstitucional essa obrigatoriedade (HC 111.840); o regime inicial segue o Art. 33 do CP, o que pode permitir, no caso, o semiaberto (Lei 8.072/1990, Art. 2º, § 1º)."
+    },
+    {
+     "text": "o regime inicial fechado é obrigatório, por força do Art. 2º, § 1º, da Lei 8.072/1990.",
+     "correct": false,
+     "rationale": "Errado: a obrigatoriedade do regime inicial fechado foi declarada inconstitucional pelo STF (HC 111.840) (Lei 8.072/1990, Art. 2º, § 1º)."
+    },
+    {
+     "text": "o regime inicial fechado é obrigatório, salvo se reconhecido o tráfico privilegiado.",
+     "correct": false,
+     "rationale": "Errado: a inconstitucionalidade da imposição obrigatória vale para todos os crimes do Art. 2º, e não apenas para o tráfico privilegiado (STF, HC 111.840)."
+    },
+    {
+     "text": "o regime inicial deve ser obrigatoriamente o aberto, por se tratar de réu primário.",
+     "correct": false,
+     "rationale": "Errado: afastada a obrigatoriedade do fechado, aplicam-se os critérios do Art. 33 do CP, que não impõem o aberto para pena de 6 anos."
+    },
+    {
+     "text": "Pedro não poderá apelar em liberdade, pois a lei veda o recurso em liberdade nos crimes equiparados a hediondos.",
+     "correct": false,
+     "rationale": "Errado: em caso de sentença condenatória, o juiz decidirá fundamentadamente se o réu poderá apelar em liberdade (Lei 8.072/1990, Art. 2º, § 3º)."
+    }
+   ],
+   "basis": "Lei 8.072/1990, Art. 2º, §§ 1º e 3º",
+   "precedent": "STF, HC 111.840: inconstitucionalidade da obrigatoriedade do regime inicial fechado do Art. 2º, § 1º, da Lei 8.072/1990."
+  },
+  {
+   "key": "s4-hediondos-5",
+   "topic": "hediondos",
+   "purpose": "simulado",
+   "stem": "O Delegado de Polícia investiga extorsão mediante sequestro (CP, Art. 159) e representa pela prisão temporária de dois suspeitos, demonstrando sua imprescindibilidade para as investigações. Considerando a Lei 8.072/1990, a prisão temporária",
+   "options": [
+    {
+     "text": "terá o prazo de 30 dias, prorrogável por igual período em caso de extrema e comprovada necessidade.",
+     "correct": true,
+     "rationale": "Certo: nos crimes do Art. 2º, a prisão temporária tem prazo de 30 dias, prorrogável por igual período em caso de extrema e comprovada necessidade (Lei 8.072/1990, Art. 2º, § 4º)."
+    },
+    {
+     "text": "terá o prazo de 5 dias, prorrogável por igual período em caso de extrema e comprovada necessidade.",
+     "correct": false,
+     "rationale": "Errado: esse é o prazo geral da Lei 7.960/1989; para os crimes hediondos e equiparados, o prazo é de 30 dias (Lei 8.072/1990, Art. 2º, § 4º)."
+    },
+    {
+     "text": "terá o prazo de 30 dias, improrrogável.",
+     "correct": false,
+     "rationale": "Errado: o prazo de 30 dias é prorrogável por igual período em caso de extrema e comprovada necessidade (Lei 8.072/1990, Art. 2º, § 4º)."
+    },
+    {
+     "text": "terá o prazo de 60 dias, prorrogável por igual período.",
+     "correct": false,
+     "rationale": "Errado: o prazo é de 30 dias, prorrogável por mais 30 (Lei 8.072/1990, Art. 2º, § 4º)."
+    },
+    {
+     "text": "terá o prazo de 30 dias, prorrogável automaticamente se o inquérito não estiver concluído.",
+     "correct": false,
+     "rationale": "Errado: a prorrogação não é automática; exige extrema e comprovada necessidade (Lei 8.072/1990, Art. 2º, § 4º)."
+    }
+   ],
+   "basis": "Lei 8.072/1990, Art. 2º, § 4º",
+   "precedent": null
+  },
+  {
+   "key": "s4-hediondos-6",
+   "topic": "hediondos",
+   "purpose": "simulado",
+   "stem": "O Delegado de Polícia investiga duas organizações criminosas, ambas com mais de quatro integrantes e estrutura ordenada: a primeira dedica-se a estelionatos contra idosos; a segunda, a roubos com emprego de arma de fogo. Sobre a natureza hedionda do crime de organização criminosa nesses casos, é correto afirmar que",
+   "options": [
+    {
+     "text": "apenas a organização voltada aos roubos com emprego de arma de fogo pratica crime hediondo, pois a lei exige que a organização seja direcionada à prática de crime hediondo ou equiparado.",
+     "correct": true,
+     "rationale": "Certo: o crime de organização criminosa é hediondo quando direcionado à prática de crime hediondo ou equiparado, e o roubo com emprego de arma de fogo é hediondo (Lei 8.072/1990, Art. 1º, II, b, e parágrafo único, V)."
+    },
+    {
+     "text": "ambas praticam crime hediondo, pois o crime de organização criminosa é sempre hediondo.",
+     "correct": false,
+     "rationale": "Errado: a hediondez depende do direcionamento à prática de crime hediondo ou equiparado (Lei 8.072/1990, Art. 1º, parágrafo único, V)."
+    },
+    {
+     "text": "nenhuma pratica crime hediondo, pois o rol abrange apenas crimes previstos no Código Penal.",
+     "correct": false,
+     "rationale": "Errado: o parágrafo único inclui crimes da legislação especial, entre eles a organização criminosa nas condições do inciso V (Lei 8.072/1990, Art. 1º, parágrafo único, V)."
+    },
+    {
+     "text": "o crime de organização criminosa só é hediondo quando a organização for armada, independentemente dos crimes a que se destina.",
+     "correct": false,
+     "rationale": "Errado: o emprego de arma de fogo é causa de aumento da Lei 12.850/2013; o critério da hediondez é o direcionamento a crime hediondo ou equiparado (Lei 8.072/1990, Art. 1º, parágrafo único, V)."
+    },
+    {
+     "text": "o crime de organização criminosa só é hediondo quando a organização tiver caráter transnacional.",
+     "correct": false,
+     "rationale": "Errado: a transnacionalidade não é o critério legal; o que importa é o direcionamento à prática de crime hediondo ou equiparado (Lei 8.072/1990, Art. 1º, parágrafo único, V)."
+    }
+   ],
+   "basis": "Lei 8.072/1990, Art. 1º, parágrafo único, V",
+   "precedent": null
+  }
+ ]
+}

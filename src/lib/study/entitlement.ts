@@ -15,10 +15,8 @@ import {
   licensedPreviousExamContentSatisfied,
 } from "@/lib/commerce/previous-exam-content";
 
-export async function getStudyEntitlement(
-  userId: number,
-  now = new Date(),
-): Promise<StudyEntitlement> {
+/** Assinatura Master válida (Stripe ativa no período ou acesso manual/sintético com fim finito). */
+export async function validMasterSubscription(userId: number, now = new Date()) {
   const [validSubscription] = await getDb()
     .select({
       id: subscriptions.id,
@@ -49,6 +47,14 @@ export async function getStudyEntitlement(
       ),
     )
     .limit(1);
+  return validSubscription ?? null;
+}
+
+export async function getStudyEntitlement(
+  userId: number,
+  now = new Date(),
+): Promise<StudyEntitlement> {
+  const validSubscription = await validMasterSubscription(userId, now);
 
   if (validSubscription)
     return {

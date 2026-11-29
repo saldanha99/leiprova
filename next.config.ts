@@ -52,6 +52,8 @@ const nextConfig: NextConfig = {
   },
   outputFileTracingIncludes: {
     "/*": ["node_modules/@swc/helpers/**/*"],
+    // PDF do material direcionado (Assinatura Master): fora de /public, servido só pela rota protegida.
+    "/materiais/pcrj-delegado/pdf": ["private/materiais/**/*"],
   },
   poweredByHeader: false,
   compress: true,

@@ -1,107 +1,120 @@
 import "server-only";
 
-import { and, asc, eq, inArray, sql } from "drizzle-orm";
+import { and, asc, eq, or, sql } from "drizzle-orm";
 
 import { getDb } from "@/lib/db/client";
-import { legalActs, legalArticles, legalVersions, questionOptions, questions } from "@/lib/db/schema";
+import { legalActs, legalArticles, legalVersions } from "@/lib/db/schema";
 import type { MaterialTopic, MaterialWeek } from "@/lib/materials/pcrj-delegado-piloto";
+import {
+  alertsForArticle,
+  alertsForText,
+  answerKeyProblems,
+  articleRangeLabel,
+  balancedPositions,
+  LETTERS,
+  markRevoked,
+  nearDuplicates,
+  placeCorrect,
+  questionProblems,
+  type AuthoredQuestion,
+  type MaterialTarget,
+} from "@/lib/materials/quality";
 
-export type MaterialQuestion = {
-  id: number;
-  prompt: string;
-  explanation: string;
-  articleRef: string;
-  options: { key: string; text: string; correct: boolean }[];
+export type RenderedQuestion = {
+  key: string;
+  stem: string;
+  options: { letter: string; text: string; correct: boolean; rationale: string }[];
+  correctLetter: string;
+  basis: string;
+  precedent: string | null;
+  alerts: string[];
+  topicTitle: string;
 };
 export type LoadedTopic = MaterialTopic & {
   sourceUrl: string | null;
-  articles: { ref: string; text: string }[];
-  items: MaterialQuestion[];
+  rangeLabel: string;
+  articles: { ref: string; text: string; alerts: string[] }[];
+  items: RenderedQuestion[];
 };
-export type LoadedMaterial = { weeks: { week: number; goal: string; topics: LoadedTopic[] }[]; simulado: (MaterialQuestion & { topic: string })[] };
+export type LoadedMaterial = {
+  weeks: { week: number; goal: string; topics: LoadedTopic[] }[];
+  simulado: RenderedQuestion[];
+  /** Portões de qualidade que falharam (o material não deve ser liberado com algum). */
+  problems: string[];
+};
+
+type Plan = { target: MaterialTarget; weeks: readonly MaterialWeek[]; simulado: { questions: number } };
 
 const articleNumber = sql<number>`(substring(${legalArticles.articleRef} from '([0-9]+)'))::int`;
 
-/** Questões válidas para material: revisadas, com comentário e exatamente uma alternativa correta. */
-async function candidateQuestions(articleIds: number[]) {
-  if (!articleIds.length) return [];
+export async function loadEditalMaterial(plan: Plan, authored: readonly AuthoredQuestion[]): Promise<LoadedMaterial> {
   const db = getDb();
-  const rows = await db
-    .select({ id: questions.id, prompt: questions.prompt, explanation: questions.explanation, articleId: questions.legalArticleId })
-    .from(questions)
-    .where(and(inArray(questions.legalArticleId, articleIds), eq(questions.editorialStatus, "reviewed"), sql`length(coalesce(${questions.explanation}, '')) > 60`))
-    .orderBy(asc(questions.id))
-    .limit(400);
-  if (!rows.length) return [];
-  const options = await db
-    .select({ questionId: questionOptions.questionId, key: questionOptions.optionKey, text: questionOptions.text, correct: questionOptions.isCorrect, order: questionOptions.sortOrder })
-    .from(questionOptions)
-    .where(inArray(questionOptions.questionId, rows.map((row) => row.id)))
-    .orderBy(asc(questionOptions.questionId), asc(questionOptions.sortOrder));
-  return rows
-    .map((row) => ({ ...row, options: options.filter((option) => option.questionId === row.id) }))
-    .filter((row) => row.options.length >= 4 && row.options.filter((option) => option.correct).length === 1);
-}
+  const problems: string[] = [];
+  const topicTitle = new Map(plan.weeks.flatMap((week) => week.topics.map((topic) => [topic.id, topic.title] as const)));
 
-/** Uma questão por artigo, em rodízio, até completar: o material cobre a faixa inteira, não um artigo só. */
-function spread<T extends { articleId: number | null; id: number }>(rows: T[], count: number, used: Set<number>) {
-  const byArticle = new Map<number, T[]>();
-  for (const row of rows) if (!used.has(row.id) && row.articleId) byArticle.set(row.articleId, [...(byArticle.get(row.articleId) ?? []), row]);
-  const picked: T[] = [];
-  const queues = [...byArticle.values()];
-  for (let round = 0; picked.length < count && queues.some((queue) => queue.length > round); round += 1) {
-    for (const queue of queues) {
-      if (picked.length >= count) break;
-      const row = queue[round];
-      if (row) picked.push(row);
-    }
-  }
-  for (const row of picked) used.add(row.id);
-  return picked;
-}
+  // Portões por questão (cargo/órgão, metadado interno, comentário em todas, letra no comentário).
+  const valid = authored.filter((question) => {
+    const found = questionProblems(question, plan.target);
+    for (const problem of found) problems.push(`${question.key}: ${problem}`);
+    if (!topicTitle.has(question.topic)) problems.push(`${question.key}: tema desconhecido ${question.topic}`);
+    return !found.length && topicTitle.has(question.topic);
+  });
+  for (const [a, b] of nearDuplicates(valid)) problems.push(`duplicadas: ${a} x ${b}`);
 
-export async function loadEditalMaterial(plan: { weeks: readonly MaterialWeek[]; simulado: { questions: number } }): Promise<LoadedMaterial> {
-  const db = getDb();
-  const used = new Set<number>();
-  const leftovers: { topic: string; rows: Awaited<ReturnType<typeof candidateQuestions>>; refs: Map<number, string> }[] = [];
+  // Ordem do material: temas na ordem das semanas e, depois, o simulado. O gabarito é distribuído nessa ordem.
+  const ordered = [
+    ...plan.weeks.flatMap((week) => week.topics.flatMap((topic) => valid.filter((q) => q.topic === topic.id && q.purpose === "tema").slice(0, topic.questions))),
+    ...valid.filter((q) => q.purpose === "simulado").slice(0, plan.simulado.questions),
+  ];
+  const positions = balancedPositions(ordered.length);
+  const rendered = new Map<string, RenderedQuestion>();
+  ordered.forEach((question, index) => {
+    const options = placeCorrect(question.options, positions[index]).map((option, i) => ({ letter: LETTERS[i], ...option }));
+    const alertText = [question.basis, ...question.options.map((option) => option.rationale)].join(" ");
+    rendered.set(question.key, {
+      key: question.key,
+      stem: question.stem,
+      options,
+      correctLetter: options.find((option) => option.correct)!.letter,
+      basis: question.basis,
+      precedent: question.precedent,
+      alerts: alertsForText(alertText).map((alert) => alert.text),
+      topicTitle: topicTitle.get(question.topic)!,
+    });
+  });
+  for (const problem of answerKeyProblems(ordered.map((question) => rendered.get(question.key)!.correctLetter))) problems.push(problem);
+
   const weeks = [];
   for (const week of plan.weeks) {
     const topics: LoadedTopic[] = [];
     for (const topic of week.topics) {
       const articles = await db
-        .select({ id: legalArticles.id, ref: legalArticles.articleRef, text: legalArticles.literalText, sourceUrl: legalVersions.sourceUrl })
+        .select({ ref: legalArticles.articleRef, text: legalArticles.literalText, sourceUrl: legalVersions.sourceUrl })
         .from(legalArticles)
         .innerJoin(legalVersions, and(eq(legalVersions.id, legalArticles.legalVersionId), eq(legalVersions.status, "current")))
         .innerJoin(legalActs, eq(legalActs.id, legalVersions.legalActId))
-        .where(and(eq(legalActs.slug, topic.law.slug), sql`${articleNumber} between ${topic.law.from} and ${topic.law.to}`))
+        .where(and(
+          eq(legalActs.slug, topic.law.slug),
+          or(...topic.law.ranges.map(([from, to]) => sql`${articleNumber} between ${from} and ${to}`)),
+        ))
         .orderBy(asc(legalArticles.id));
-      const refs = new Map(articles.map((article) => [article.id, article.ref]));
-      const rows = await candidateQuestions(articles.map((article) => article.id));
-      const picked = spread(rows, topic.questions, used);
-      leftovers.push({ topic: topic.title, rows, refs });
+      const items = ordered.filter((q) => q.topic === topic.id && q.purpose === "tema").map((q) => rendered.get(q.key)!);
+      if (items.length < topic.questions) problems.push(`${topic.id}: ${items.length} de ${topic.questions} questões válidas`);
       topics.push({
         ...topic,
         sourceUrl: articles[0]?.sourceUrl ?? null,
-        articles: articles.map((article) => ({ ref: article.ref, text: article.text })),
-        items: picked.map((row) => ({
-          id: row.id, prompt: row.prompt, explanation: row.explanation ?? "", articleRef: refs.get(row.articleId ?? 0) ?? "",
-          options: row.options.map((option) => ({ key: option.key, text: option.text, correct: option.correct })),
+        rangeLabel: articleRangeLabel(articles.map((article) => article.ref)),
+        articles: articles.map((article) => ({
+          ref: article.ref,
+          text: markRevoked(article.text),
+          alerts: alertsForArticle(topic.law.slug, article.ref).map((alert) => `${alert.provision ? `${alert.provision}: ` : ""}${alert.text}`),
         })),
+        items,
       });
     }
     weeks.push({ week: week.week, goal: week.goal, topics });
   }
-  // Simulado: questões ainda não usadas, distribuídas entre os temas das quatro semanas.
-  const simulado: LoadedMaterial["simulado"] = [];
-  const perTopic = Math.ceil(plan.simulado.questions / Math.max(1, leftovers.length));
-  for (const item of leftovers) {
-    for (const row of spread(item.rows, perTopic, used)) {
-      if (simulado.length >= plan.simulado.questions) break;
-      simulado.push({
-        id: row.id, topic: item.topic, prompt: row.prompt, explanation: row.explanation ?? "", articleRef: item.refs.get(row.articleId ?? 0) ?? "",
-        options: row.options.map((option) => ({ key: option.key, text: option.text, correct: option.correct })),
-      });
-    }
-  }
-  return { weeks, simulado };
+  const simulado = ordered.filter((q) => q.purpose === "simulado").map((q) => rendered.get(q.key)!);
+  if (simulado.length < plan.simulado.questions) problems.push(`simulado: ${simulado.length} de ${plan.simulado.questions} questões válidas`);
+  return { weeks, simulado, problems };
 }

@@ -1,135 +1,19 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
+import { EditalMaterialView } from "@/components/materials/edital-material-view";
 import { isDatabaseConfigured } from "@/lib/db/client";
-import { loadEditalMaterial, type MaterialQuestion } from "@/lib/db/edital-material";
+import { loadEditalMaterial } from "@/lib/db/edital-material";
 import { PCRJ_DELEGADO_PILOT } from "@/lib/materials/pcrj-delegado-piloto";
+import authored from "@/lib/materials/pcrj-delegado-questoes.json";
+import type { AuthoredQuestion } from "@/lib/materials/quality";
 
-export const metadata: Metadata = {
-  title: PCRJ_DELEGADO_PILOT.title,
-  robots: { index: false, follow: false },
-};
-
+export const metadata: Metadata = { title: PCRJ_DELEGADO_PILOT.title, robots: { index: false, follow: false } };
 export const dynamic = "force-dynamic";
 
-/** Piloto do material direcionado (29/11/2026): só existe no staging até a revisão e a decisão de venda. */
-const isStaging = () => process.env.LEIPROVA_QA_ENVIRONMENT === "staging";
-
-function Question({ item, number, showAnswer }: { item: MaterialQuestion; number: number; showAnswer: boolean }) {
-  const correct = item.options.find((option) => option.correct);
-  return (
-    <li className="material-question">
-      <p><strong>{number}.</strong> {item.prompt}</p>
-      <ol type="A">
-        {item.options.map((option) => <li key={option.key}>{option.text}</li>)}
-      </ol>
-      {showAnswer ? (
-        <div className="material-answer">
-          <p><strong>Gabarito: {correct?.key}</strong> · {item.articleRef}</p>
-          <p>{item.explanation}</p>
-        </div>
-      ) : null}
-    </li>
-  );
-}
-
-export default async function PcrjDelegadoPilotPage() {
-  if (!isStaging() || !isDatabaseConfigured()) notFound();
-  const plan = PCRJ_DELEGADO_PILOT;
-  const material = await loadEditalMaterial(plan);
-  let questionNumber = 0;
-
-  return (
-    <main className="material">
-      <style>{`
-        .material{max-width:880px;margin:0 auto;padding:40px 24px;font:16px/1.65 system-ui,sans-serif;color:#14161a;background:#fff}
-        .material h1{font-size:30px;line-height:1.2;margin:0 0 8px}.material h2{font-size:22px;margin:40px 0 8px;border-bottom:2px solid #e8b33a;padding-bottom:4px}
-        .material h3{font-size:18px;margin:28px 0 6px}.material table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
-        .material th,.material td{border:1px solid #d7d9de;padding:6px 8px;text-align:left;vertical-align:top}.material th{background:#f4f1e8}
-        .material-note{background:#fff7e0;border:1px solid #f0d38a;padding:12px 14px;border-radius:8px;font-size:14px}
-        .material-law{background:#f7f8fa;border-left:3px solid #8a93a3;padding:8px 12px;font-size:14px;white-space:pre-wrap;margin:6px 0}
-        .material-question{margin:14px 0}.material-question ol{margin:6px 0 6px 22px}.material-answer{background:#eef7ef;border-radius:6px;padding:8px 12px;font-size:14px}
-        .material-break{page-break-before:always}@media print{.material{padding:0}.material h2{page-break-after:avoid}}
-      `}</style>
-
-      <header>
-        <p style={{ fontSize: 13, letterSpacing: ".12em", textTransform: "uppercase", color: "#6b7280" }}>Edital Lei Seca · material direcionado por edital</p>
-        <h1>{plan.title}</h1>
-        <p className="material-note">
-          <strong>Piloto para revisão.</strong> Plano montado sobre o conteúdo programático do último edital oficial ({" "}
-          <a href={plan.reference.noticeUrl}>{plan.reference.notice}</a>). O novo concurso tem banca contratada:{" "}
-          <a href={plan.reference.nextBoardUrl}>{plan.reference.nextBoard}</a>; quando o edital novo sair, o plano será
-          conferido e atualizado. Artigos: texto oficial do acervo. Questões: inéditas do Edital Lei Seca, não são da
-          banca. Resumos escritos para este material, ainda sem revisão humana registrada.
-        </p>
-      </header>
-
-      <section>
-        <h2>Plano de metas — 4 semanas</h2>
-        <table>
-          <thead><tr><th>Semana</th><th>Disciplina</th><th>Tema</th><th>Leitura de lei seca</th><th>Questões</th></tr></thead>
-          <tbody>
-            {material.weeks.flatMap((week) => week.topics.map((topic, index) => (
-              <tr key={topic.id}>
-                {index === 0 ? <td rowSpan={week.topics.length}><strong>{week.week}</strong><br />{week.goal}</td> : null}
-                <td>{topic.discipline}</td>
-                <td>{topic.title}</td>
-                <td>{topic.law.label}, arts. {topic.law.from}{topic.law.to !== topic.law.from ? ` a ${topic.law.to}` : ""} ({topic.articles.length} dispositivos)</td>
-                <td>{topic.items.length}</td>
-              </tr>
-            )))}
-          </tbody>
-        </table>
-        <p style={{ fontSize: 14 }}>
-          Rotina sugerida para cada tema: 1) ler os artigos; 2) ler o resumo; 3) responder às questões sem consultar;
-          4) conferir o gabarito comentado e voltar ao artigo de cada erro. No fim da semana 4, fazer o simulado.
-        </p>
-      </section>
-
-      {material.weeks.map((week) => (
-        <section key={week.week} className="material-break">
-          <h2>Semana {week.week}</h2>
-          <p>{week.goal}</p>
-          {week.topics.map((topic) => (
-            <article key={topic.id}>
-              <h3>{topic.discipline} · {topic.title}</h3>
-              {topic.summary.map((paragraph) => <p key={paragraph.slice(0, 24)}>{paragraph}</p>)}
-              <details open>
-                <summary><strong>Lei seca — {topic.law.label}</strong>{topic.sourceUrl ? <> (<a href={topic.sourceUrl}>fonte oficial</a>)</> : null}</summary>
-                {topic.articles.map((article) => <div key={article.ref} className="material-law">{article.text}</div>)}
-              </details>
-              <h4>Questões comentadas</h4>
-              <ol style={{ listStyle: "none", padding: 0 }}>
-                {topic.items.map((item) => <Question key={item.id} item={item} number={++questionNumber} showAnswer />)}
-              </ol>
-            </article>
-          ))}
-        </section>
-      ))}
-
-      <section className="material-break">
-        <h2>Simulado — {material.simulado.length} questões</h2>
-        <p>Responda sem consultar e confira o gabarito comentado no fim.</p>
-        <ol style={{ listStyle: "none", padding: 0 }}>
-          {material.simulado.map((item, index) => <Question key={item.id} item={item} number={index + 1} showAnswer={false} />)}
-        </ol>
-      </section>
-
-      <section className="material-break">
-        <h2>Gabarito comentado do simulado</h2>
-        <ol>
-          {material.simulado.map((item) => {
-            const correct = item.options.find((option) => option.correct);
-            return (
-              <li key={item.id} style={{ marginBottom: 10 }}>
-                <strong>{correct?.key}</strong> · {item.topic} · {item.articleRef}
-                <br />
-                <span style={{ fontSize: 14 }}>{item.explanation}</span>
-              </li>
-            );
-          })}
-        </ol>
-      </section>
-    </main>
-  );
+/** Prévia do material no staging (sem controle de acesso); em produção, /materiais/pcrj-delegado. */
+export default async function PcrjDelegadoPreviewPage() {
+  if (process.env.LEIPROVA_QA_ENVIRONMENT !== "staging" || !isDatabaseConfigured()) notFound();
+  const material = await loadEditalMaterial(PCRJ_DELEGADO_PILOT, (authored as { questions: AuthoredQuestion[] }).questions);
+  return <EditalMaterialView plan={PCRJ_DELEGADO_PILOT} material={material} />;
 }
