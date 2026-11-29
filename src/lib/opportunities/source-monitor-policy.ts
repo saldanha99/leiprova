@@ -131,12 +131,15 @@ export const OFFICIAL_OPPORTUNITY_SOURCE_POLICIES = [
     publisher: "Ministério da Fazenda",
     allowedHosts: ["www.gov.br"],
     allowedPathPrefixes: ["/fazenda/pt-br/assuntos/noticias/"],
+    // gov.br responde 403 a HEAD e 200 a GET (conferido em 29/11/2026): exceção declarada, só status.
+    headRestrictedGetFallback: true,
   },
   {
     id: "agu",
     publisher: "Advocacia-Geral da União",
     allowedHosts: ["www.gov.br"],
     allowedPathPrefixes: ["/agu/pt-br/comunicacao/noticias/"],
+    headRestrictedGetFallback: true,
   },
   {
     id: "trt3",
@@ -188,7 +191,8 @@ export type OpportunitySourceMetadata = Readonly<{
   publisher: string;
   url: string;
   hostname: string;
-  requestMethod: "HEAD";
+  /** GET só para fonte com exceção declarada (HEAD recusado); o conteúdo nunca é guardado. */
+  requestMethod: "HEAD" | "GET";
   httpStatus: number;
   observedAt: string;
   contentType: string | null;
@@ -208,6 +212,7 @@ const METADATA_INPUT_KEYS = new Set([
   "contentLength",
   "etag",
   "lastModified",
+  "requestMethod",
 ]);
 
 const ISO_INSTANT_PATTERN =
@@ -407,7 +412,7 @@ export function normalizeOpportunitySourceMetadata(input: unknown): OpportunityS
 
   return Object.freeze({
     ...officialUrl,
-    requestMethod: "HEAD",
+    requestMethod: input.requestMethod === "GET" && "headRestrictedGetFallback" in policy ? "GET" : "HEAD",
     httpStatus: Number(input.httpStatus),
     observedAt: normalizeObservedAt(input.observedAt),
     contentType: normalizeOptionalMetadataText(input.contentType, "contentType"),

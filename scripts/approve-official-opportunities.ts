@@ -174,7 +174,16 @@ async function checkAllSources() {
 
   for (const source of uniqueSources) {
     try {
-      const observation = await checkOpportunitySourceMetadata(source);
+      // Falha de rede (ex.: PNCP com conexão reiniciada) tenta de novo até 3 vezes; resposta HTTP não.
+      let observation: Awaited<ReturnType<typeof checkOpportunitySourceMetadata>> | null = null;
+      for (let attempt = 1; !observation; attempt += 1) {
+        try {
+          observation = await checkOpportunitySourceMetadata(source);
+        } catch (networkError) {
+          if (attempt >= 3) throw networkError;
+          await new Promise((resolve) => setTimeout(resolve, 2_000 * attempt));
+        }
+      }
       const disposition = classifyOpportunitySourceHttpStatus(observation.httpStatus);
       if (disposition === "failed") {
         throw new OpportunitySourceCheckError(
