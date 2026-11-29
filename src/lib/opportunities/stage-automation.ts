@@ -50,7 +50,12 @@ const stageIndex = (stage: string) =>
  * Casa a descoberta com UM concurso do calendário: sigla do órgão no título/URL, mesma UF,
  * URL nova, fonte oficial pela política e etapa à frente da atual. Ambíguo (2+) = nenhum.
  */
-export function matchDiscovery(item: DiscoveryItem, targets: readonly CalendarTarget[]): { target: CalendarTarget; stage: AlertStage; url: string } | null {
+export function matchDiscovery(
+  item: DiscoveryItem,
+  targets: readonly CalendarTarget[],
+  /** URLs que já são fonte de QUALQUER concurso: edital já cadastrado em outra edição não é etapa nova. */
+  globallyKnown: ReadonlySet<string> = new Set(),
+): { target: CalendarTarget; stage: AlertStage; url: string } | null {
   const stage = stageOfDiscovery(item.kind);
   if (!stage || !item.url) return null;
   let url: string;
@@ -59,6 +64,8 @@ export function matchDiscovery(item: DiscoveryItem, targets: readonly CalendarTa
   } catch {
     return null;
   }
+  const urlKey = (value: string) => value.replace(/\/$/u, "").toLowerCase();
+  if (globallyKnown.has(urlKey(url))) return null;
   const text = compact(`${item.title ?? ""} ${item.role ?? ""} ${url}`);
   const hits = targets.filter((target) => {
     const acronym = compact(target.institutionAcronym);
@@ -109,8 +116,8 @@ export async function proposeStagesFromDiscoveries(db: Db, checkSource: (url: st
   if (!targets.length) return { discoveries: 0, proposed: 0 };
   const known = await db
     .select({ opportunityId: opportunitySourceDocuments.opportunityId, url: opportunitySourceDocuments.sourceUrl })
-    .from(opportunitySourceDocuments)
-    .where(inArray(opportunitySourceDocuments.opportunityId, targets.map((target) => target.id)));
+    .from(opportunitySourceDocuments);
+  const globallyKnown = new Set(known.map((row) => row.url.replace(/\/$/u, "").toLowerCase()));
   const calendar: CalendarTarget[] = targets.map((target) => ({
     ...target,
     knownUrls: known.filter((row) => row.opportunityId === target.id).map((row) => row.url),
@@ -127,7 +134,7 @@ export async function proposeStagesFromDiscoveries(db: Db, checkSource: (url: st
     if (!Array.isArray(items)) continue;
     for (const raw of items) {
       discoveries += 1;
-      const match = matchDiscovery(raw as DiscoveryItem, calendar);
+      const match = matchDiscovery(raw as DiscoveryItem, calendar, globallyKnown);
       if (!match) continue;
       const httpStatus = await checkSource(match.url).catch(() => 0);
       if (httpStatus < 200 || httpStatus >= 400) continue;
@@ -163,6 +170,7 @@ export async function proposeStagesFromDiscoveries(db: Db, checkSource: (url: st
         .returning({ id: opportunityStageEvents.id });
       proposed += inserted.length;
       match.target.knownUrls = [...match.target.knownUrls, match.url];
+      globallyKnown.add(match.url.replace(/\/$/u, "").toLowerCase());
     }
   }
   return { discoveries, proposed };

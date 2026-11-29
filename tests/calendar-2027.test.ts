@@ -49,6 +49,9 @@ describe("Guardião move a etapa", () => {
     expect(matchDiscovery({ kind: "notice", title: "DPE RN", url: "https://www.cebraspe.org.br/concursos/DPE_RN_26", jurisdiction: "SP" }, targets)).toBeNull();
     expect(matchDiscovery({ kind: "announcement", title: "MPRJ aviso", url: "https://www.mprj.mp.br/documents/2/aviso.pdf" }, targets)).toBeNull();
     expect(stageOfDiscovery("correction")).toBeNull();
+    // Edital já cadastrado como fonte de outra edição (ex.: PC-MA Delegado) não move o registro genérico.
+    const known = new Set(["https://www.cebraspe.org.br/concursos/dpe_rn_26"]);
+    expect(matchDiscovery({ kind: "notice", title: "DPE RN", url: "https://www.cebraspe.org.br/concursos/DPE_RN_26", jurisdiction: "RN" }, targets, known)).toBeNull();
   });
 
   it("o e-mail do aviso traz a fonte e o link de descadastro", () => {
