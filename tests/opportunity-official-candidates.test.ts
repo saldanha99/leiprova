@@ -18,7 +18,8 @@ describe("candidatos oficiais internos de oportunidades", () => {
       expect(candidate.sourceContentStored).toBe(false);
       expect(candidate.statusAsOf).toMatch(/^2026-\d{2}-\d{2}$/);
       expect(candidate.officialSources.length).toBeGreaterThan(0);
-      expect(isOpportunityFreshForPublicCatalog(candidate, "2026-09-01")).toBe(true);
+      // Os candidatos do calendário 2027 (29/11/2026) valem na data da conferência deles.
+      expect(isOpportunityFreshForPublicCatalog(candidate, candidate.statusAsOf === "2026-11-29" ? "2026-11-29" : "2026-09-01")).toBe(true);
       expect(Object.isFrozen(candidate)).toBe(true);
       expect(Object.isFrozen(candidate.officialSources)).toBe(true);
 
@@ -66,6 +67,18 @@ describe("candidatos oficiais internos de oportunidades", () => {
       "tce-ma-2026",
       "tc-df-analista-2026",
       "camara-analista-legislativo-2026",
+      "receita-federal-auditor-analista-2026",
+      "agu-carreiras-juridicas-2026",
+      "trt3-servidores-2027",
+      "pcrj-delegado-2026",
+      "pcrj-perito-2026",
+      "pcpa-area-fim-2026",
+      "mprj-promotor-xl",
+      "dpern-defensor-2026",
+      "pcpe-agente-escrivao-delegado-2026",
+      "trt4-servidores-2026",
+      "trt8-servidores-2026",
+      "tjpb-analista-2026",
     ]);
     expect(getOfficialOpportunityCandidate("enam-2026-2")?.lifecycleStatus).toBe(
       "registration_open",
@@ -93,7 +106,7 @@ describe("candidatos oficiais internos de oportunidades", () => {
       candidate.officialSources.map((source) => source.url),
     );
 
-    expect(urls).toHaveLength(19);
+    expect(urls).toHaveLength(31);
     expect(new Set(urls).size).toBe(urls.length);
     expect(urls).not.toContain(
       "https://www.ba.gov.br/policiacivil/noticias/2026-03/24530/governo-da-bahia-alcanca-marca-de-9000-policiais-peritos-e-bombeiros",

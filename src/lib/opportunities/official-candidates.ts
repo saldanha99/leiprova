@@ -20,6 +20,20 @@ export type InternalOpportunitySourceCandidate = Readonly<{
   status: "pending_review";
   sourcePolicy: "metadata_only";
   sourceContentStored: false;
+  /** Etapas que ESTE documento comprova, com a data dita nele (null = sem data oficial). */
+  stages?: readonly CandidateStageEvidence[];
+}>;
+
+export type CandidateStageEvidence = Readonly<{
+  stage:
+    | "authorized"
+    | "commission_formed"
+    | "organizer_selected"
+    | "pre_notice"
+    | "notice_published"
+    | "registration_open"
+    | "registration_closed";
+  occurredOn: IsoDate | null;
 }>;
 
 export type InternalOrganizerSignal = Readonly<{
@@ -45,6 +59,8 @@ export type InternalOpportunityCandidate = Readonly<{
   officialNoticeNumber: string | null;
   lifecycleStatus:
     | "authorized"
+    | "commission_formed"
+    | "organizer_selected"
     | "pre_notice"
     | "notice_published"
     | "registration_open"
@@ -115,6 +131,40 @@ function bankNoticeCandidate(
         documentType: "notice",
         ...PENDING_SOURCE_POLICY,
       },
+    ],
+    organizerSignals: [
+      {
+        organizationName: page.organizationName,
+        responsibleType: "external_organizer",
+        role: "primary_responsible",
+        quizBankSlug: bank,
+        status: "pending_review",
+        sourceUrl: candidate.officialUrl,
+      },
+    ],
+    ...INTERNAL_REVIEW_GATE,
+  });
+}
+
+/** Edital na página da banca (calendário 2027), com as etapas que a página comprova. */
+const CALENDAR_BANK_PAGES = {
+  ...BANK_NOTICE_PAGES,
+  fcc: { sourceId: "fcc-concursos", publisher: "Fundação Carlos Chagas", organizationName: "Fundação Carlos Chagas" },
+} as const;
+
+function calendarNoticeCandidate(
+  bank: keyof typeof CALENDAR_BANK_PAGES,
+  candidate: Omit<
+    InternalOpportunityCandidate,
+    "officialSources" | "organizerSignals" | keyof typeof INTERNAL_REVIEW_GATE
+  >,
+  stages: readonly CandidateStageEvidence[],
+) {
+  const page = CALENDAR_BANK_PAGES[bank];
+  return defineCandidate({
+    ...candidate,
+    officialSources: [
+      { sourceId: page.sourceId, publisher: page.publisher, url: candidate.officialUrl, documentType: "notice", stages, ...PENDING_SOURCE_POLICY },
     ],
     organizerSignals: [
       {
@@ -639,6 +689,397 @@ export const OFFICIAL_OPPORTUNITY_CANDIDATES = Object.freeze([
       "O Edital nº 1 – Câmara dos Deputados, de 2 de outubro de 2026, executado pelo Cebraspe, prevê as provas objetivas e a discursiva em 17 de janeiro de 2027. O produto treina a P1 de Conhecimentos Básicos, comum aos cargos de Analista Legislativo.",
     officialUrl: "https://www.cebraspe.org.br/concursos/CD_26_ANALISTA",
   }),
+  // ── Calendário 2027 (29/11/2026). Datas e etapas conferidas no texto de cada fonte oficial; o que a
+  // fonte não diz fica nulo ("sem data oficial"). Ver docs/PLANO-2027-TRES-FRENTES.md, seção 4.
+  defineCandidate({
+    slug: "receita-federal-auditor-analista-2026",
+    title: "Receita Federal — Auditor-Fiscal e Analista-Tributário",
+    categorySlug: "fiscal-e-controle",
+    careerSlug: "auditor-fiscal",
+    jurisdictionCode: "BR",
+    scope: "federal",
+    cycleYear: 2026,
+    institutionAcronym: "RFB",
+    institutionName: "Secretaria Especial da Receita Federal do Brasil",
+    roleName: "Auditor-Fiscal e Analista-Tributário",
+    officialNoticeNumber: null,
+    lifecycleStatus: "authorized",
+    statusAsOf: "2026-11-29",
+    noticePublishedAt: null,
+    registrationStartsAt: null,
+    registrationEndsAt: null,
+    examDate: null,
+    summary:
+      "Concurso autorizado pela Portaria MGI nº 5.505, de 3/7/2026: 30 vagas de Auditor-Fiscal e 116 de Analista-Tributário. A Receita contrata a FGV; segundo o Ministério da Fazenda, o edital deve sair até o início de janeiro de 2027.",
+    officialUrl:
+      "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-avanca-na-contratacao-da-fgv-para-organizacao-do-concurso-da-carreira-tributaria-e-aduaneira",
+    officialSources: [
+      {
+        sourceId: "ministerio-fazenda",
+        publisher: "Ministério da Fazenda",
+        url: "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-avanca-na-contratacao-da-fgv-para-organizacao-do-concurso-da-carreira-tributaria-e-aduaneira",
+        documentType: "official_announcement",
+        stages: [{ stage: "authorized", occurredOn: "2026-07-03" }],
+        ...PENDING_SOURCE_POLICY,
+      },
+    ],
+    organizerSignals: [],
+    ...INTERNAL_REVIEW_GATE,
+  }),
+  defineCandidate({
+    slug: "agu-carreiras-juridicas-2026",
+    title: "AGU — Advogado da União, Procurador da Fazenda Nacional, Procurador Federal e Procurador do Banco Central",
+    categorySlug: "procuradorias",
+    careerSlug: "procurador",
+    jurisdictionCode: "BR",
+    scope: "federal",
+    cycleYear: 2026,
+    institutionAcronym: "AGU",
+    institutionName: "Advocacia-Geral da União",
+    roleName: "Carreiras jurídicas da AGU",
+    officialNoticeNumber: null,
+    lifecycleStatus: "authorized",
+    statusAsOf: "2026-11-29",
+    noticePublishedAt: null,
+    registrationStartsAt: null,
+    registrationEndsAt: null,
+    examDate: null,
+    summary:
+      "O MGI liberou o concurso da AGU para 170 cargos das carreiras jurídicas (notícia oficial de 2/7/2026). Banca ainda não definida; sem data oficial de edital.",
+    officialUrl:
+      "https://www.gov.br/agu/pt-br/comunicacao/noticias/mgi-libera-concurso-da-agu-para-170-cargos-em-carreiras-juridicas",
+    officialSources: [
+      {
+        sourceId: "agu",
+        publisher: "Advocacia-Geral da União",
+        url: "https://www.gov.br/agu/pt-br/comunicacao/noticias/mgi-libera-concurso-da-agu-para-170-cargos-em-carreiras-juridicas",
+        documentType: "authorization",
+        stages: [{ stage: "authorized", occurredOn: "2026-07-02" }],
+        ...PENDING_SOURCE_POLICY,
+      },
+    ],
+    organizerSignals: [],
+    ...INTERNAL_REVIEW_GATE,
+  }),
+  defineCandidate({
+    slug: "trt3-servidores-2027",
+    title: "TRT-3 (MG) — concurso de servidores para 2027",
+    categorySlug: "trabalhistas",
+    careerSlug: "analista",
+    jurisdictionCode: "MG",
+    scope: "regional",
+    cycleYear: 2027,
+    institutionAcronym: "TRT-3",
+    institutionName: "Tribunal Regional do Trabalho da 3ª Região",
+    roleName: "Servidores (cargos a definir no edital)",
+    officialNoticeNumber: null,
+    lifecycleStatus: "authorized",
+    statusAsOf: "2026-11-29",
+    noticePublishedAt: null,
+    registrationStartsAt: null,
+    registrationEndsAt: null,
+    examDate: null,
+    summary:
+      "O Órgão Especial do TRT-MG autorizou concurso público para 2027 (notícia oficial de 15/10/2026). Cargos e banca ainda não definidos.",
+    officialUrl:
+      "https://portal.trt3.jus.br/internet/conheca-o-trt/comunicacao/noticias-institucionais/orgao-especial-autoriza-concurso-publico-do-trt-mg-para-2027",
+    officialSources: [
+      {
+        sourceId: "trt3",
+        publisher: "Tribunal Regional do Trabalho da 3ª Região",
+        url: "https://portal.trt3.jus.br/internet/conheca-o-trt/comunicacao/noticias-institucionais/orgao-especial-autoriza-concurso-publico-do-trt-mg-para-2027",
+        documentType: "authorization",
+        stages: [{ stage: "authorized", occurredOn: "2026-10-15" }],
+        ...PENDING_SOURCE_POLICY,
+      },
+    ],
+    organizerSignals: [],
+    ...INTERNAL_REVIEW_GATE,
+  }),
+  defineCandidate({
+    slug: "pcrj-delegado-2026",
+    title: "Polícia Civil do RJ — Delegado de Polícia de 3ª Classe",
+    categorySlug: "carreiras-policiais",
+    careerSlug: "delegado",
+    jurisdictionCode: "RJ",
+    scope: "state",
+    cycleYear: 2026,
+    institutionAcronym: "PC-RJ",
+    institutionName: "Secretaria de Estado de Polícia Civil do Rio de Janeiro",
+    roleName: "Delegado de Polícia de 3ª Classe",
+    officialNoticeNumber: null,
+    lifecycleStatus: "organizer_selected",
+    statusAsOf: "2026-11-29",
+    noticePublishedAt: null,
+    registrationStartsAt: null,
+    registrationEndsAt: null,
+    examDate: null,
+    summary:
+      "Banca contratada: Contrato nº 39/2026 com a Fundação Cesgranrio, assinado em 8/6/2026 e vigente até 26/6/2027 (PNCP), para a 1ª fase do concurso de Delegado. Sem data oficial de edital.",
+    officialUrl: "https://pncp.gov.br/api/pncp/v1/orgaos/42498600000171/contratos/2026/2751",
+    officialSources: [
+      {
+        sourceId: "pncp",
+        publisher: "Portal Nacional de Contratações Públicas",
+        url: "https://pncp.gov.br/api/pncp/v1/orgaos/42498600000171/contratos/2026/2751",
+        documentType: "organizer_contract",
+        stages: [{ stage: "organizer_selected", occurredOn: "2026-06-08" }],
+        ...PENDING_SOURCE_POLICY,
+      },
+    ],
+    organizerSignals: [
+      {
+        organizationName: "Fundação Cesgranrio",
+        responsibleType: "external_organizer",
+        role: "primary_responsible",
+        quizBankSlug: null,
+        status: "pending_review",
+        sourceUrl: "https://pncp.gov.br/api/pncp/v1/orgaos/42498600000171/contratos/2026/2751",
+      },
+    ],
+    ...INTERNAL_REVIEW_GATE,
+  }),
+  defineCandidate({
+    slug: "pcrj-perito-2026",
+    title: "Polícia Civil do RJ — Perito Criminal, Perito Legista e Piloto Policial",
+    categorySlug: "carreiras-policiais",
+    careerSlug: "policia-civil",
+    jurisdictionCode: "RJ",
+    scope: "state",
+    cycleYear: 2026,
+    institutionAcronym: "PC-RJ",
+    institutionName: "Secretaria de Estado de Polícia Civil do Rio de Janeiro",
+    roleName: "Perito Criminal, Perito Legista e Piloto Policial",
+    officialNoticeNumber: null,
+    lifecycleStatus: "organizer_selected",
+    statusAsOf: "2026-11-29",
+    noticePublishedAt: null,
+    registrationStartsAt: null,
+    registrationEndsAt: null,
+    examDate: null,
+    summary:
+      "Banca contratada: Contrato nº 92/2026 com a FGV, assinado em 19/10/2026 (PNCP), para a 1ª fase do concurso. Sem data oficial de edital.",
+    officialUrl: "https://pncp.gov.br/api/pncp/v1/orgaos/42498600000171/contratos/2026/5025",
+    officialSources: [
+      {
+        sourceId: "pncp",
+        publisher: "Portal Nacional de Contratações Públicas",
+        url: "https://pncp.gov.br/api/pncp/v1/orgaos/42498600000171/contratos/2026/5025",
+        documentType: "organizer_contract",
+        stages: [{ stage: "organizer_selected", occurredOn: "2026-10-19" }],
+        ...PENDING_SOURCE_POLICY,
+      },
+    ],
+    organizerSignals: [
+      {
+        organizationName: "Fundação Getulio Vargas",
+        responsibleType: "external_organizer",
+        role: "primary_responsible",
+        quizBankSlug: "fgv",
+        status: "pending_review",
+        sourceUrl: "https://pncp.gov.br/api/pncp/v1/orgaos/42498600000171/contratos/2026/5025",
+      },
+    ],
+    ...INTERNAL_REVIEW_GATE,
+  }),
+  defineCandidate({
+    slug: "pcpa-area-fim-2026",
+    title: "Polícia Civil do Pará — cargos da área-fim",
+    categorySlug: "carreiras-policiais",
+    careerSlug: "policia-civil",
+    jurisdictionCode: "PA",
+    scope: "state",
+    cycleYear: 2026,
+    institutionAcronym: "PC-PA",
+    institutionName: "Polícia Civil do Estado do Pará",
+    roleName: "Cargos efetivos da área-fim",
+    officialNoticeNumber: null,
+    lifecycleStatus: "commission_formed",
+    statusAsOf: "2026-11-29",
+    noticePublishedAt: null,
+    registrationStartsAt: null,
+    registrationEndsAt: null,
+    examDate: null,
+    summary:
+      "Comissão organizadora do concurso instituída por portaria publicada no Diário Oficial do Pará nº 36.720, de 5/8/2026. Banca e número de vagas sem fonte oficial ainda.",
+    officialUrl: "https://www.ioepa.com.br/arquivos/2026/2026.08.05.DOE.pdf",
+    officialSources: [
+      {
+        sourceId: "doe-para",
+        publisher: "Diário Oficial do Estado do Pará",
+        url: "https://www.ioepa.com.br/arquivos/2026/2026.08.05.DOE.pdf",
+        documentType: "official_announcement",
+        stages: [{ stage: "commission_formed", occurredOn: "2026-08-05" }],
+        ...PENDING_SOURCE_POLICY,
+      },
+    ],
+    organizerSignals: [],
+    ...INTERNAL_REVIEW_GATE,
+  }),
+  defineCandidate({
+    slug: "mprj-promotor-xl",
+    title: "MPRJ — XL Concurso para Promotor de Justiça Substituto",
+    categorySlug: "carreiras-juridicas",
+    careerSlug: "promotor-justica",
+    jurisdictionCode: "RJ",
+    scope: "state",
+    cycleYear: 2026,
+    institutionAcronym: "MPRJ",
+    institutionName: "Ministério Público do Estado do Rio de Janeiro",
+    roleName: "Promotor de Justiça Substituto (XL concurso)",
+    officialNoticeNumber: null,
+    lifecycleStatus: "pre_notice",
+    statusAsOf: "2026-11-29",
+    noticePublishedAt: null,
+    registrationStartsAt: null,
+    registrationEndsAt: null,
+    examDate: null,
+    summary:
+      "Regulamento do XL Concurso aprovado pela Deliberação CSMP nº 87, de 22/10/2026. Edital a ser publicado; banca e datas sem fonte oficial.",
+    officialUrl:
+      "https://www.mprj.mp.br/documents/20184/1616250/deliberacaocsmpn87_regulamentodoxlconcursodacarreiradomprj.pdf",
+    officialSources: [
+      {
+        sourceId: "mprj",
+        publisher: "Ministério Público do Estado do Rio de Janeiro",
+        url: "https://www.mprj.mp.br/documents/20184/1616250/deliberacaocsmpn87_regulamentodoxlconcursodacarreiradomprj.pdf",
+        documentType: "official_announcement",
+        stages: [{ stage: "pre_notice", occurredOn: "2026-10-22" }],
+        ...PENDING_SOURCE_POLICY,
+      },
+    ],
+    organizerSignals: [],
+    ...INTERNAL_REVIEW_GATE,
+  }),
+  defineCandidate({
+    slug: "dpern-defensor-2026",
+    title: "DPE-RN — Defensor Público Substituto",
+    categorySlug: "carreiras-juridicas",
+    careerSlug: "defensor-publico",
+    jurisdictionCode: "RN",
+    scope: "state",
+    cycleYear: 2026,
+    institutionAcronym: "DPE-RN",
+    institutionName: "Defensoria Pública do Estado do Rio Grande do Norte",
+    roleName: "Defensor Público Substituto",
+    officialNoticeNumber: null,
+    lifecycleStatus: "organizer_selected",
+    statusAsOf: "2026-11-29",
+    noticePublishedAt: null,
+    registrationStartsAt: null,
+    registrationEndsAt: null,
+    examDate: null,
+    summary:
+      "Banca contratada: dispensa de licitação com o Cebraspe para o concurso de Defensor Público Substituto, publicada no DOE da DPE-RN nº 16.216, de 15/8/2026. Sem data oficial de edital.",
+    officialUrl:
+      "https://www.defensoria.rn.def.br/media/dpe_doe/DOE_16.216_-_15_DE_AGOSTO_DE_2026_-_S%C3%81BADO.pdf",
+    officialSources: [
+      {
+        sourceId: "dpe-rn",
+        publisher: "Defensoria Pública do Estado do Rio Grande do Norte",
+        url: "https://www.defensoria.rn.def.br/media/dpe_doe/DOE_16.216_-_15_DE_AGOSTO_DE_2026_-_S%C3%81BADO.pdf",
+        documentType: "organizer_contract",
+        stages: [{ stage: "organizer_selected", occurredOn: "2026-08-15" }],
+        ...PENDING_SOURCE_POLICY,
+      },
+    ],
+    organizerSignals: [
+      {
+        organizationName: "Cebraspe",
+        responsibleType: "external_organizer",
+        role: "primary_responsible",
+        quizBankSlug: "cebraspe",
+        status: "pending_review",
+        sourceUrl:
+          "https://www.defensoria.rn.def.br/media/dpe_doe/DOE_16.216_-_15_DE_AGOSTO_DE_2026_-_S%C3%81BADO.pdf",
+      },
+    ],
+    ...INTERNAL_REVIEW_GATE,
+  }),
+  calendarNoticeCandidate("cebraspe", {
+    slug: "pcpe-agente-escrivao-delegado-2026",
+    title: "Polícia Civil de Pernambuco — Agente, Escrivão e Delegado",
+    categorySlug: "carreiras-policiais",
+    careerSlug: "policia-civil",
+    jurisdictionCode: "PE",
+    scope: "state",
+    cycleYear: 2026,
+    institutionAcronym: "PC-PE",
+    institutionName: "Polícia Civil de Pernambuco",
+    roleName: "Agente, Escrivão e Delegado de Polícia",
+    officialNoticeNumber: "1/2026",
+    lifecycleStatus: "registration_open",
+    statusAsOf: "2026-11-29",
+    noticePublishedAt: "2026-10-02",
+    registrationStartsAt: "2026-10-15",
+    registrationEndsAt: "2026-12-16",
+    examDate: null,
+    summary: "1.315 vagas. Edital nº 1 de 2/10/2026; inscrições de 15/10 a 16/12/2026 no Cebraspe.",
+    officialUrl: "https://www.cebraspe.org.br/concursos/PC_PE_26",
+  }, [{ stage: "notice_published", occurredOn: "2026-10-02" }, { stage: "registration_open", occurredOn: "2026-10-15" }]),
+  calendarNoticeCandidate("fcc", {
+    slug: "trt4-servidores-2026",
+    title: "TRT-4 (RS) — Analista e Técnico Judiciário",
+    categorySlug: "trabalhistas",
+    careerSlug: "analista",
+    jurisdictionCode: "RS",
+    scope: "regional",
+    cycleYear: 2026,
+    institutionAcronym: "TRT-4",
+    institutionName: "Tribunal Regional do Trabalho da 4ª Região",
+    roleName: "Analista Judiciário e Técnico Judiciário",
+    officialNoticeNumber: "01/2026",
+    lifecycleStatus: "notice_published",
+    statusAsOf: "2026-11-29",
+    noticePublishedAt: "2026-10-22",
+    registrationStartsAt: null,
+    registrationEndsAt: null,
+    examDate: null,
+    summary: "Edital nº 01/2026 de abertura publicado no DOU de 22/10/2026, com a FCC.",
+    officialUrl: "https://www.concursosfcc.com.br/concursos/trt4r125/index.html",
+  }, [{ stage: "notice_published", occurredOn: "2026-10-22" }]),
+  calendarNoticeCandidate("fcc", {
+    slug: "trt8-servidores-2026",
+    title: "TRT-8 (PA/AP) — Analista e Técnico Judiciário",
+    categorySlug: "trabalhistas",
+    careerSlug: "analista",
+    jurisdictionCode: "PA",
+    scope: "regional",
+    cycleYear: 2026,
+    institutionAcronym: "TRT-8",
+    institutionName: "Tribunal Regional do Trabalho da 8ª Região",
+    roleName: "Analista Judiciário e Técnico Judiciário",
+    officialNoticeNumber: "01/2026",
+    lifecycleStatus: "notice_published",
+    statusAsOf: "2026-11-29",
+    noticePublishedAt: "2026-10-02",
+    registrationStartsAt: null,
+    registrationEndsAt: null,
+    examDate: null,
+    summary: "Edital nº 01/2026 de abertura publicado no DOU de 2/10/2026, com a FCC.",
+    officialUrl: "https://www.concursosfcc.com.br/concursos/trt8r126/index.html",
+  }, [{ stage: "notice_published", occurredOn: "2026-10-02" }]),
+  calendarNoticeCandidate("fgv", {
+    slug: "tjpb-analista-2026",
+    title: "TJPB — Analista Judiciário",
+    categorySlug: "tribunais",
+    careerSlug: "analista",
+    jurisdictionCode: "PB",
+    scope: "state",
+    cycleYear: 2026,
+    institutionAcronym: "TJPB",
+    institutionName: "Tribunal de Justiça do Estado da Paraíba",
+    roleName: "Analista Judiciário",
+    officialNoticeNumber: "01/2026",
+    lifecycleStatus: "notice_published",
+    statusAsOf: "2026-11-29",
+    noticePublishedAt: "2026-10-20",
+    registrationStartsAt: null,
+    registrationEndsAt: null,
+    examDate: null,
+    summary: "Edital de 20/10/2026 (retificado em 12/11/2026), com a FGV.",
+    officialUrl: "https://conhecimento.fgv.br/concursos/tjpb26",
+  }, [{ stage: "notice_published", occurredOn: "2026-10-20" }]),
 ] satisfies readonly InternalOpportunityCandidate[]);
 
 export function getOfficialOpportunityCandidate(slug: string) {

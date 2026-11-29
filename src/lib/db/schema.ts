@@ -1925,6 +1925,72 @@ export const opportunitySourceDocuments = pgTable(
   ],
 );
 
+/** Calendário 2027 (29/11/2026): cada etapa com data e documento oficial (drizzle/0059). */
+export const opportunityStageEvents = pgTable(
+  "opportunity_stage_events",
+  {
+    id: idColumn(),
+    opportunityId: bigint("opportunity_id", { mode: "number" })
+      .notNull()
+      .references(() => contestOpportunities.id, { onDelete: "restrict" }),
+    stage: text("stage").notNull(),
+    /** Data da etapa dita pela fonte oficial; nula = "sem data oficial". */
+    occurredOn: date("occurred_on"),
+    sourceDocumentId: bigint("source_document_id", { mode: "number" })
+      .notNull()
+      .references(() => opportunitySourceDocuments.id, { onDelete: "restrict" }),
+    detectedBy: text("detected_by").notNull(),
+    status: text("status").notNull().default("pending_review"),
+    proposalReference: text("proposal_reference"),
+    reviewedAt: timestamp("reviewed_at", { withTimezone: true }),
+    reviewReference: text("review_reference"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("opportunity_stage_events_identity_uidx").on(table.opportunityId, table.stage, table.sourceDocumentId),
+    index("opportunity_stage_events_opportunity_idx").on(table.opportunityId, table.status),
+  ],
+);
+
+/** Concurso seguido pelo aluno (aviso de pré-edital/edital por e-mail, com descadastro). */
+export const opportunityFollows = pgTable(
+  "opportunity_follows",
+  {
+    id: idColumn(),
+    userId: bigint("user_id", { mode: "number" })
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    opportunityId: bigint("opportunity_id", { mode: "number" })
+      .notNull()
+      .references(() => contestOpportunities.id, { onDelete: "cascade" }),
+    unsubscribeToken: text("unsubscribe_token").notNull().unique(),
+    unsubscribedAt: timestamp("unsubscribed_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (table) => [uniqueIndex("opportunity_follows_user_opportunity_uidx").on(table.userId, table.opportunityId)],
+);
+
+/** No máximo 1 e-mail por concurso seguido por etapa (índice único follow + etapa). */
+export const opportunityStageAlerts = pgTable(
+  "opportunity_stage_alerts",
+  {
+    id: idColumn(),
+    followId: bigint("follow_id", { mode: "number" })
+      .notNull()
+      .references(() => opportunityFollows.id, { onDelete: "cascade" }),
+    stage: text("stage").notNull(),
+    stageEventId: bigint("stage_event_id", { mode: "number" })
+      .notNull()
+      .references(() => opportunityStageEvents.id, { onDelete: "restrict" }),
+    status: text("status").notNull().default("pending"),
+    providerMessageId: text("provider_message_id"),
+    lastError: text("last_error"),
+    sentAt: timestamp("sent_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (table) => [uniqueIndex("opportunity_stage_alerts_follow_stage_uidx").on(table.followId, table.stage)],
+);
+
 export const opportunityDocumentSnapshots = pgTable(
   "opportunity_document_snapshots",
   {

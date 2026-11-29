@@ -59,7 +59,8 @@ const inlineHeadingPrefix = (name: string) => /^([A-ZÀ-ÖØ-Þ][A-ZÀ-ÖØ-Þ ,
 // Caixa mista ("Direito Administrativo: Conceito…", TCE-SP): só vale prefixo idêntico a um título já cadastrado;
 // o rótulo de bloco "Conhecimentos Específicos:" antes da disciplina não é título.
 const knownMixedCasePrefix = (name: string) => {
-  const match = /^([^:]{3,80}): \S/u.exec(name);
+  // "Direito Administrativo: (...) 6. Licitações" é citação abreviada (PCPR), não título.
+  const match = /^([^:]{3,80}): (?!\(\.\.\.\))\S/u.exec(name);
   return match && PROGRAMME_SECTION_HEADINGS.some((heading) => headingKey(heading) === headingKey(match[1])) ? match[1] : null;
 };
 export const programmeLiteralHeadingName = (line: string) => {

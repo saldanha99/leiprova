@@ -61,6 +61,16 @@ grant select, insert, update on contest_orders, contest_purchases, contest_billi
 grant select, insert, update on purchase_delivery_outbox to :app_user;
 grant select, insert on purchase_delivery_events to :app_user;
 
+-- Calendário 2027 (29/11/2026): etapas só são lidas pelo app; o Guardião (editorial-automation)
+-- propõe etapas pendentes. A revisão (reviewed) roda com o papel dono, pelo caminho auditado.
+grant select on opportunity_stage_events to :app_user;
+grant insert (opportunity_id, stage, occurred_on, source_document_id, detected_by, proposal_reference)
+  on opportunity_stage_events to :app_user;
+-- Revisão automática autorizada (owner_standing_authorization, 12/10/2026) da etapa proposta.
+grant update (status, reviewed_at, review_reference) on opportunity_stage_events to :app_user;
+-- Concursos seguidos e avisos por e-mail (1 por concurso por etapa; descadastro por token).
+grant select, insert, update on opportunity_follows, opportunity_stage_alerts to :app_user;
+
 -- O formulário administrativo registra apenas a decisão humana da proposta exata.
 -- Evidências e identidade do vínculo continuam imutáveis pelo papel do aplicativo.
 grant select on contest_product_question_bindings to :app_user;
@@ -761,7 +771,10 @@ grant usage on
   opportunity_document_snapshots_id_seq,
   opportunity_organizer_assignments_id_seq,
   opportunity_requirements_id_seq,
-  opportunity_analysis_snapshots_id_seq
+  opportunity_analysis_snapshots_id_seq,
+  opportunity_stage_events_id_seq,
+  opportunity_follows_id_seq,
+  opportunity_stage_alerts_id_seq
 to :app_user;
 
 -- Fontes complementares: somente leitura aprovada e fresca pela RLS.
