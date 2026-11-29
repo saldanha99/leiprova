@@ -6,6 +6,7 @@ import {
   BadgeCheck,
   BookOpenCheck,
   BrainCircuit,
+  CalendarClock,
   Check,
   CheckCircle2,
   ChevronDown,
@@ -13,7 +14,10 @@ import {
   Crosshair,
   DatabaseZap,
   FileCheck2,
+  FileText,
   Fingerprint,
+  Flag,
+  GraduationCap,
   Layers3,
   LibraryBig,
   LockKeyhole,
@@ -30,9 +34,17 @@ import { BrandMark } from "@/components/brand/BrandMark";
 import { howItWorksCta, primaryCtaHref } from "@/lib/funnel";
 import { LandingHeader } from "@/components/landing/LandingHeader";
 import { LiteralLab } from "@/components/landing/LiteralLab";
+import { EditalFilter } from "@/components/landing/EditalFilter";
 import { PricingPlans } from "@/components/landing/PricingPlans";
 import { JsonLd } from "@/components/seo/json-ld";
 import { isMasterCommerceOpen } from "@/lib/commerce/master-gate";
+import { buildContestShowcase } from "@/lib/commerce/contest-showcase";
+import type { PreparationMode } from "@/lib/commerce/preparation-mode";
+import { listReleasedContestProducts } from "@/lib/commerce/store";
+import { isDatabaseConfigured } from "@/lib/db/client";
+import { listContestCalendarOpportunities } from "@/lib/db/contest-opportunities";
+import { saoPauloCalendarDate } from "@/lib/opportunities/catalog-policy";
+import { contestCategories } from "@/lib/opportunities/categories";
 import { isContactEnabled } from "@/lib/launch";
 import { getAnnualDiscountPercentage } from "@/lib/plans";
 import {
@@ -108,6 +120,50 @@ const METHOD_STEPS = [
   },
 ] as const;
 
+/** "Escolha seu ponto de partida": a fase do concurso decide o caminho (estrutura de 29/11/2026). */
+const START_PATHS = [
+  {
+    icon: FileCheck2,
+    title: "O edital já saiu",
+    description: "Treine a lei seca do programa publicado, no recorte do seu cargo e da sua banca.",
+    href: "/concursos#catalogo-planejado",
+    cta: "Achar minha preparação",
+  },
+  {
+    icon: CalendarClock,
+    title: "O edital ainda não saiu",
+    description: "Comece um ano antes: treino pelo último edital do mesmo cargo e aviso quando sair o pré-edital.",
+    href: "/concursos/calendario",
+    cta: "Ver próximos concursos",
+  },
+  {
+    icon: Flag,
+    title: "Estou na reta final",
+    description: "Simulados e revisão dos artigos que você mais erra, até o dia da prova.",
+    href: "/demo",
+    cta: "Ver como funciona",
+  },
+  {
+    icon: GraduationCap,
+    title: "Vou fazer a OAB",
+    description: "Treino de literalidade para o Exame de Ordem, com as edições anteriores da FGV como referência.",
+    href: "/concursos#catalogo-planejado",
+    cta: "Ver a preparação OAB",
+  },
+] as const;
+
+/** "O que você encontra aqui": produtos atuais e os que estão em preparação (sem link). */
+const PRODUCTS = [
+  { icon: BookOpenCheck, title: "Questões por edital", description: "Múltipla escolha sobre a literalidade, no programa do seu edital, com fonte e artigo em cada item.", href: "/demo", status: "Disponível" },
+  { icon: ScanSearch, title: "Raio-X da banca", description: "Onde cada banca concentra as cobranças e onde estão os seus erros, lado a lado.", href: "#raio-x", status: "Disponível" },
+  { icon: LibraryBig, title: "Lei por artigo", description: "Leitura da lei seca com fonte oficial, versão identificada e o treino logo depois.", href: "/leis", status: "Disponível" },
+  { icon: Layers3, title: "Mapas e simulados", description: "Mapas por intervalo de artigos e simulados montados pelo programa da edição.", href: "/demo", status: "Disponível" },
+  { icon: CalendarClock, title: "Próximos concursos 2027", description: "Etapas de cada concurso com data e fonte oficial: autorização, banca, pré-edital, edital e prova.", href: "/concursos/calendario", status: "Novo" },
+  { icon: FileText, title: "Material direcionado por edital", description: "Metas semanais, resumo por tema com os artigos que mais caem na banca, questões comentadas e simulado.", href: null, status: "Em preparação" },
+  { icon: Flag, title: "Retas finais por edital", description: "Revisão concentrada nas semanas antes da prova, com o que mais pesa no seu edital.", href: null, status: "Em preparação" },
+  { icon: BadgeCheck, title: "Assinatura Master", description: "Todas as preparações liberadas durante a assinatura, para quem mira mais de um concurso.", href: "#planos", status: "Disponível" },
+] as const;
+
 const TRUST_ITEMS = [
   {
     icon: Fingerprint,
@@ -151,6 +207,16 @@ const FAQS = [
       "Sim, desde que as leis da sua carreira estejam disponíveis no acervo. Você personaliza disciplinas, banca e intensidade do roteiro em vez de receber uma trilha genérica.",
   },
   {
+    question: "Como sei quando sai o edital do meu concurso?",
+    answer:
+      "O calendário de próximos concursos mostra a etapa de cada concurso (autorização, banca contratada, pré-edital, edital, inscrições e prova) com a data e o link da fonte oficial. Sem fonte oficial, a data aparece como \"sem data oficial\": nada é estimado.",
+  },
+  {
+    question: "Posso começar antes do edital?",
+    answer:
+      "Sim. Enquanto o edital novo não sai, a preparação usa o programa oficial do último concurso do mesmo órgão e cargo, informado na página. Quando o novo edital é publicado, o programa é conferido e atualizado.",
+  },
+  {
     question: "Consigo estudar pelo celular?",
     answer:
       "Sim. A proposta é manter o mesmo progresso entre notebook, tablet e celular, com sessões curtas para aproveitar intervalos e revisões mais longas quando houver tempo.",
@@ -170,7 +236,7 @@ const homeStructuredData = {
       inLanguage: "pt-BR",
       isPartOf: { "@id": WEBSITE_ID },
       about: { "@id": ORGANIZATION_ID },
-      dateModified: "2026-08-24",
+      dateModified: "2026-11-29",
     },
     {
       "@type": "FAQPage",
@@ -205,6 +271,14 @@ export default async function Home() {
   const contactOpen = isContactEnabled();
   const annualDiscountPercentage = getAnnualDiscountPercentage();
   const primaryHref = primaryCtaHref(commerceOpen, true);
+  // Mesmos cards do catálogo (/concursos), para o filtro "uma preparação para cada edital".
+  const referenceDate = new Date();
+  const [opportunities, released] = isDatabaseConfigured()
+    ? await Promise.all([listContestCalendarOpportunities(referenceDate), listReleasedContestProducts()])
+    : [[], []];
+  const editalCards = buildContestShowcase(opportunities, released.map((item) => item.slug), saoPauloCalendarDate(referenceDate),
+    Object.fromEntries(released.map((item) => [item.slug, item.preparationMode as PreparationMode])));
+  const categories = contestCategories.map((category) => ({ slug: category.slug, name: category.name }));
 
   return (
     <div className="els-ui" id="inicio" lang="pt-BR">
@@ -221,26 +295,26 @@ export default async function Home() {
             <div>
               <span className="els-eyebrow">
                 <Sparkles aria-hidden="true" size={15} />
-                Treino de lei seca que conversa com a sua memória
+                Preparação pela lei seca do seu edital
               </span>
               <h1 className="els-h1" id="hero-title">
-                <span>Pare de só reconhecer.</span>
+                <span>O seu edital decide.</span>
                 <span>
-                  Comece a <mark className="els-mark">lembrar.</mark>
+                  A lei seca <mark className="els-mark">fica na memória.</mark>
                 </span>
               </h1>
               <p className="els-lead">
-                A Edital Lei Seca transforma artigos, prazos e exceções em rodadas de múltipla escolha que
-                revelam onde a sua atenção falhou — e trazem o ponto de volta antes que você esqueça.
+                Escolha o concurso e treine os artigos que o programa cobra, do jeito que a banca pergunta. Para os
+                concursos de 2027, comece antes do edital e receba o aviso quando ele sair.
               </p>
 
               <div className="els-actions">
-                <Link className="button button--amber button--large" href={primaryHref}>
-                  {commerceOpen ? "Quero treinar a lei" : "Ver planos e preço"}
+                <Link className="button button--amber button--large" href="/concursos#catalogo-planejado">
+                  Encontrar minha preparação
                   <ArrowCta />
                 </Link>
-                <Link className="button button--glass button--large" href={howItWorksCta.href}>
-                  {howItWorksCta.label}
+                <Link className="button button--glass button--large" href="/concursos/calendario">
+                  Próximos concursos 2027
                 </Link>
               </div>
 
@@ -287,10 +361,114 @@ export default async function Home() {
           </div>
         </section>
 
+        <section className="els-section" data-theme="light" id="caminhos" aria-labelledby="paths-title">
+          <div className="els-container">
+            <div className="els-head--center">
+              <span className="els-kicker">Escolha seu ponto de partida</span>
+              <h2 className="els-h2" id="paths-title">
+                Cada fase do concurso <em>pede um caminho.</em>
+              </h2>
+              <p className="els-sub">
+                Edital publicado, edital por vir, reta final ou OAB: comece pelo que corresponde ao seu momento.
+              </p>
+            </div>
+            <div className="els-grid els-grid--4">
+              {START_PATHS.map((path) => {
+                const Icon = path.icon;
+                return (
+                  <Link className="els-card els-card--link" href={path.href} key={path.title}>
+                    <span className="els-icon-box">
+                      <Icon aria-hidden="true" size={20} />
+                    </span>
+                    <h3>{path.title}</h3>
+                    <p>{path.description}</p>
+                    <span className="els-card__cta">
+                      {path.cta} <ArrowRight aria-hidden="true" size={16} />
+                    </span>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        <section className="els-section" id="laboratorio" aria-labelledby="lab-title">
+          <div className="els-container">
+            <span className="els-kicker">A lei seca como a banca pergunta</span>
+            <h2 className="els-h2" id="lab-title">
+              A pegadinha aparece. <em>Você enxerga.</em>
+            </h2>
+            <p className="els-sub">
+              Teste uma demonstração real da interação: escolha a palavra que completa a redação e veja por
+              que o distrator parecia correto.
+            </p>
+            <LiteralLab />
+          </div>
+        </section>
+
+        <section className="els-section" data-theme="light" id="produtos" aria-labelledby="products-title">
+          <div className="els-container">
+            <div className="els-head--center">
+              <span className="els-kicker">O que você encontra aqui</span>
+              <h2 className="els-h2" id="products-title">
+                Tudo o que a preparação pede, <em>ligado ao edital.</em>
+              </h2>
+              <p className="els-sub">
+                Os recursos conversam entre si: o que você erra no treino volta na revisão, no mapa e no simulado.
+              </p>
+            </div>
+            <div className="els-grid els-grid--4">
+              {PRODUCTS.map((product) => {
+                const Icon = product.icon;
+                const body = (
+                  <>
+                    <span className="els-product__top">
+                      <span className="els-icon-box">
+                        <Icon aria-hidden="true" size={20} />
+                      </span>
+                      <span className={product.href ? "els-pill" : "els-pill els-pill--muted"}>{product.status}</span>
+                    </span>
+                    <h3>{product.title}</h3>
+                    <p>{product.description}</p>
+                    {product.href ? (
+                      <span className="els-card__cta">
+                        Ver por dentro <ArrowRight aria-hidden="true" size={16} />
+                      </span>
+                    ) : null}
+                  </>
+                );
+                return product.href ? (
+                  <Link className="els-card els-card--link" href={product.href} key={product.title}>
+                    {body}
+                  </Link>
+                ) : (
+                  <article className="els-card" key={product.title}>
+                    {body}
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        <section className="els-section" id="editais" aria-labelledby="editais-title">
+          <div className="els-container">
+            <span className="els-kicker">Uma preparação para cada edital</span>
+            <h2 className="els-h2" id="editais-title">
+              O programa do seu concurso, <em>não uma trilha genérica.</em>
+            </h2>
+            <p className="els-sub">
+              Filtre pela sua carreira. Onde o edital novo ainda não saiu, o treino usa o último edital do mesmo cargo
+              e é atualizado quando o novo for publicado.
+            </p>
+            <EditalFilter cards={editalCards} categories={categories} />
+          </div>
+        </section>
+
         <section className="els-section" data-theme="light" id="metodo" aria-labelledby="method-title">
           <div className="els-container">
             <div className="els-head--center">
-              <span className="els-kicker">Um ciclo que faz sentido</span>
+              <span className="els-kicker">Um ciclo de três passos, todo dia</span>
               <h2 className="els-h2" id="method-title">
                 Ler é o começo. <em>Recuperar é o que fixa.</em>
               </h2>
@@ -322,20 +500,6 @@ export default async function Home() {
                 <ArrowCta />
               </Link>
             </div>
-          </div>
-        </section>
-
-        <section className="els-section" id="laboratorio" aria-labelledby="lab-title">
-          <div className="els-container">
-            <span className="els-kicker">Laboratório de literalidade</span>
-            <h2 className="els-h2" id="lab-title">
-              A pegadinha aparece. <em>Você enxerga.</em>
-            </h2>
-            <p className="els-sub">
-              Teste uma demonstração real da interação: escolha a palavra que completa a redação e veja por
-              que o distrator parecia correto.
-            </p>
-            <LiteralLab />
           </div>
         </section>
 
@@ -415,7 +579,7 @@ export default async function Home() {
           </div>
         </section>
 
-        <section className="els-section" aria-labelledby="xray-title">
+        <section className="els-section" id="raio-x" aria-labelledby="xray-title">
           <div className="els-container els-split">
             <div>
               <span className="els-kicker">Raio-X de estudo</span>

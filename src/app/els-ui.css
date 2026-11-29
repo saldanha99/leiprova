@@ -1376,3 +1376,132 @@ body:has(.els-ui) {
   min-height: 44px;
   align-items: center;
 }
+
+/* Home por edital (29/11/2026): caminhos, produtos e filtro por carreira */
+
+.els-card--link {
+  display: flex;
+  flex-direction: column;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 160ms ease, transform 160ms ease;
+}
+
+.els-card--link:hover,
+.els-card--link:focus-visible {
+  border-color: oklch(0.84 0.15 78 / 0.55);
+  transform: translateY(-2px);
+}
+
+.els-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 16px;
+  color: var(--els-amber-ink);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.els-product__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.els-pill--muted {
+  opacity: 0.7;
+}
+
+.els-filter__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.els-filter__chips button {
+  min-height: 40px;
+  padding: 8px 14px;
+  border: 1px solid var(--els-line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--els-fg-2);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.els-filter__chips button[aria-pressed="true"] {
+  border-color: oklch(0.84 0.15 78 / 0.55);
+  background: oklch(0.84 0.15 78 / 0.14);
+  color: var(--els-amber-ink);
+}
+
+.els-filter__grid {
+  display: grid;
+  gap: 12px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.els-edital {
+  display: grid;
+  gap: 6px;
+  height: 100%;
+  padding: 18px;
+  border: 1px solid var(--els-line);
+  border-radius: var(--els-radius-lg);
+  background: var(--els-surface);
+  color: inherit;
+  text-decoration: none;
+}
+
+.els-edital:hover,
+.els-edital:focus-visible {
+  border-color: oklch(0.84 0.15 78 / 0.55);
+}
+
+.els-edital__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.els-edital__top strong {
+  color: var(--els-fg);
+  font-size: 1.1rem;
+}
+
+.els-edital__role {
+  color: var(--els-fg-2);
+  font-weight: 700;
+}
+
+.els-edital__meta,
+.els-filter__empty {
+  color: var(--els-fg-3);
+  font-size: 13.5px;
+}
+
+@media (min-width: 640px) {
+  .els-grid--4,
+  .els-filter__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .els-grid--4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .els-filter__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
