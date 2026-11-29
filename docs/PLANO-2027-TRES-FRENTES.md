@@ -262,3 +262,14 @@ Resumos sem revisão humana: aguardam o Revisor. Venda avulsa só depois do pilo
 0 falsos positivos em 212 descobertas reais de 30 dias depois da correção do caso PC-MA.
 Pendência de fonte: o front do PNCP (`/app/`) derrubava conexões em 29/11; os contratos da PC-RJ usam o registro
 da API pública do PNCP. O site do MPRJ não responde ao IP da VPS (a aprovação rodou de fora, pelo túnel).
+
+## 9. Material direcionado PC-RJ Delegado na Assinatura Master (29/11/2026, e545a62)
+- Revisor: v1 bloqueada (8 pontos), v2 aprovada com 0 bloqueios; ajustes finais de capa, ligaduras e Q51 (STF HC 104.339).
+- Produção: `https://editaleiseca.com.br/materiais/pcrj-delegado`. Assinante Master (`validMasterSubscription`) abre o
+  material e baixa o PDF (`/materiais/pcrj-delegado/pdf`, arquivo em `private/`, fora de `/public`); quem não assina vê
+  o convite, sem conteúdo nem download. Sem venda avulsa e sem preço novo. Card da home: "No Master · PC-RJ Delegado".
+- Teste em produção com usuário e assinatura sintéticos (apagados ao fim): Master 200 + PDF 200; sem assinatura e
+  anônimo: convite e PDF 303.
+- Volta: `sh /opt/leiprova/backups/release-material-20261129/rollback.sh` (imagens `:pre-material-20261129`, commit
+  e89035b). Backup: `leiprova-20261129T050801Z.dump` (sha256 5d24fa0d…91b7fad6). Sem migration nesta release.
+- Pipeline do material (para os próximos concursos): `src/lib/materials/quality.ts` + `tests/edital-material-quality.test.ts`.
