@@ -1361,6 +1361,13 @@ Continuação local: [importação de rascunhos das assinaturas](IMPORTACAO-RASC
 com migration 0030 para ampliar locks do catálogo. Validada apenas no banco sintético;
 sem aplicação na VPS ou aprovação/publicação das 160 questões do lote.
 
+**Calendário 2027 e home por edital (29/11/2026, e89035b):** deploy sem seed com backup validado
+(`leiprova-20261129T041842Z.dump`, `pg_restore --list` + SHA-256), migration 0059 e 12 concursos 2027 aprovados pelo
+caminho auditado (`OPPORTUNITY_APPROVAL_ONLY_SLUGS`, referência `owner-decision-2026-11-29:calendario-2027`). Volta:
+`sh /opt/leiprova/backups/release-calendario-20261129/rollback.sh`. Detalhes em `PLANO-2027-TRES-FRENTES.md`, seção 8.
+Staging de prévias: `https://staging-editaleiseca.179-236-255-4.sslip.io` (contêiner `leiprova-staging`, banco
+`leiprova_staging` anonimizado, papel próprio; desligar pela seção 5 do plano).
+
 ## Onde o projeto vive
 
 | Ambiente | Endereço | Observação |

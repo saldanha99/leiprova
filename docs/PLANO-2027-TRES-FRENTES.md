@@ -230,3 +230,35 @@ permite o plano de metas). Decisão do Vinícius.
 ## 7. Pendência encontrada nesta rodada
 - `tests/fgv-historical-lote2.test.ts` (PCPR Delegado, "título numerado com dois-pontos") já falhava na `main` antes
   desta branch: 1 falha em 2.626 testes. Não é desta mudança; fica para correção própria.
+
+## 8. Status em 29/11/2026 (decisões do Vinícius: "faça tudo com sua recomendação")
+
+**Produção (commit e89035b, deploy às ~04:30 UTC):**
+- Home nova + menu (Preparações · Concursos 2027 · Produtos · Assinatura · Método). Todos os 41 links da home
+  respondem 200. Itens "em preparação" (Material direcionado, Retas finais) sem botão de compra, com a nota
+  "vai fazer parte da Assinatura Master". Nenhum preço novo.
+- Migration 0059 (`opportunity_stage_events`, `opportunity_follows`, `opportunity_stage_alerts`) e grants.
+- `/concursos/2027` com filtros por carreira e etapa: **15 concursos**, dos quais **12 carregados nesta rodada
+  com etapa e data oficiais** (13 etapas com data e link: Receita, AGU, TRT-3, PC-RJ Delegado, PC-RJ Perito,
+  PC-PA, MPRJ XL, DPE-RN, PC-PE (edital e inscrições), TRT-4, TRT-8, TJPB); mais Câmara, PC-BA e PC-MA que já
+  existiam (sem evento de etapa: "sem data oficial").
+- Fora da carga: TRF-3 (a fonte não traz a data de publicação do edital), CGU (sem data oficial da prova, exigida
+  na etapa "inscrições encerradas"), DPE-PB e DPE-AM servidores (sem par categoria/carreira adequado), TJMG cartórios
+  (suspenso). MPSP e TJSP Escrevente seguem sem fonte oficial.
+- Aviso por e-mail: "Avisar quando sair o edital" (só com conta), 1 e-mail por concurso por etapa, descadastro por
+  token com confirmação. Roda na automação editorial a cada 6 h: descoberta oficial do Guardião → etapa proposta →
+  revisão autorizada (pré-edital avança a etapa; edital fica para completar datas) → aviso.
+- Vigia `leiprova-editais-novos.sh`: linhas `CALENDARIO_PRE_EDITAL` / `CALENDARIO_EDITAL`.
+- Volta: `/opt/leiprova/backups/release-calendario-20261129/rollback.sh` (imagens `:pre-calendario-20261129`,
+  commit anterior fe42287). Backup do banco: `/opt/leiprova/backups/leiprova-20261129T041842Z.dump`
+  (sha256 e8cb8cae…d9b937). As tabelas novas são aditivas.
+
+**Staging (só staging):** piloto do Material direcionado PC-RJ Delegado em
+`/materiais/piloto/pcrj-delegado` (4 semanas, 13 temas, 52 questões comentadas, simulado de 30 com gabarito
+comentado). PDF para revisão: `OpenBot/Shared/edital-lei-seca/piloto-pcrj-delegado/piloto-pcrj-delegado-4-semanas.pdf`.
+Resumos sem revisão humana: aguardam o Revisor. Venda avulsa só depois do piloto aprovado e da proposta de preço.
+
+**Testes:** e2e no staging com descoberta sintética (proposta → revisão → 1 aviso; 2ª rodada 0 envios);
+0 falsos positivos em 212 descobertas reais de 30 dias depois da correção do caso PC-MA.
+Pendência de fonte: o front do PNCP (`/app/`) derrubava conexões em 29/11; os contratos da PC-RJ usam o registro
+da API pública do PNCP. O site do MPRJ não responde ao IP da VPS (a aprovação rodou de fora, pelo túnel).
