@@ -124,6 +124,50 @@ export const OFFICIAL_OPPORTUNITY_SOURCE_POLICIES = [
     allowedHosts: ["cebraspe.org.br", "www.cebraspe.org.br", "cdn.cebraspe.org.br", "apis.cebraspe.org.br"],
     allowedPathPrefixes: ["/concursos/"],
   },
+  // Calendário 2027 (29/11/2026): atos e notícias oficiais de órgãos e diários, só o caminho exato
+  // de cada publicação. Conferidos no texto da própria fonte antes da carga.
+  {
+    id: "ministerio-fazenda",
+    publisher: "Ministério da Fazenda",
+    allowedHosts: ["www.gov.br"],
+    allowedPathPrefixes: ["/fazenda/pt-br/assuntos/noticias/"],
+  },
+  {
+    id: "agu",
+    publisher: "Advocacia-Geral da União",
+    allowedHosts: ["www.gov.br"],
+    allowedPathPrefixes: ["/agu/pt-br/comunicacao/noticias/"],
+  },
+  {
+    id: "trt3",
+    publisher: "Tribunal Regional do Trabalho da 3ª Região",
+    allowedHosts: ["portal.trt3.jus.br"],
+    allowedPathPrefixes: ["/internet/conheca-o-trt/comunicacao/noticias-institucionais/"],
+  },
+  {
+    id: "pncp",
+    publisher: "Portal Nacional de Contratações Públicas",
+    allowedHosts: ["pncp.gov.br"],
+    allowedPathPrefixes: ["/app/contratos/"],
+  },
+  {
+    id: "doe-para",
+    publisher: "Diário Oficial do Estado do Pará",
+    allowedHosts: ["www.ioepa.com.br"],
+    allowedPathPrefixes: ["/arquivos/"],
+  },
+  {
+    id: "mprj",
+    publisher: "Ministério Público do Estado do Rio de Janeiro",
+    allowedHosts: ["www.mprj.mp.br"],
+    allowedPathPrefixes: ["/documents/"],
+  },
+  {
+    id: "dpe-rn",
+    publisher: "Defensoria Pública do Estado do Rio Grande do Norte",
+    allowedHosts: ["www.defensoria.rn.def.br"],
+    allowedPathPrefixes: ["/media/dpe_doe/"],
+  },
 ] as const;
 
 export type OfficialOpportunitySourcePolicy =

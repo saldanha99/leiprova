@@ -12,10 +12,13 @@ const STAGES_REQUIRING_NOTICE_DATE = new Set([
 ]);
 
 const STAGES_REQUIRING_PRIMARY = new Set([
+  "organizer_selected",
   "notice_published",
   "registration_open",
   "registration_closed",
 ]);
+
+const PRE_NOTICE_STAGES = new Set(["authorized", "commission_formed", "organizer_selected", "pre_notice"]);
 
 export type OpportunityApprovalValidation = Readonly<{
   candidateSlug: string;
@@ -76,9 +79,12 @@ function validateCandidateDates(candidate: InternalOpportunityCandidate, todayIs
   const examDate = validateOptionalDate(candidate, "examDate", candidate.examDate);
 
   requireCondition(candidate, statusAsOf <= todayIso, "statusAsOf não pode estar no futuro.");
+  // Antes do edital, o ciclo pode ser o ano seguinte ("concurso para 2027" autorizado em 2026).
+  const statusYear = Number(statusAsOf.slice(0, 4));
   requireCondition(
     candidate,
-    Number(statusAsOf.slice(0, 4)) === candidate.cycleYear,
+    statusYear === candidate.cycleYear ||
+      (candidate.cycleYear === statusYear + 1 && PRE_NOTICE_STAGES.has(candidate.lifecycleStatus)),
     "statusAsOf precisa pertencer ao ciclo informado.",
   );
 
@@ -161,6 +167,8 @@ function validateCandidateDates(candidate: InternalOpportunityCandidate, todayIs
   }
 }
 
+const statusAsOfOf = (candidate: InternalOpportunityCandidate) => candidate.statusAsOf;
+
 export function validateOfficialOpportunityCandidateForApproval(
   candidate: InternalOpportunityCandidate,
   todayIso: string,
@@ -182,6 +190,15 @@ export function validateOfficialOpportunityCandidateForApproval(
   requireCondition(candidate, candidate.officialSources.length > 0, "ao menos uma fonte é obrigatória.");
 
   validateCandidateDates(candidate, todayIso);
+
+  for (const source of candidate.officialSources) {
+    for (const evidence of source.stages ?? []) {
+      if (evidence.occurredOn) {
+        const occurredOn = parseIsoDate(candidate, "stages.occurredOn", evidence.occurredOn);
+        requireCondition(candidate, occurredOn <= statusAsOfOf(candidate), "a data da etapa não pode ser posterior ao statusAsOf.");
+      }
+    }
+  }
 
   const sourceUrls = candidate.officialSources.map((source) => {
     requireCondition(

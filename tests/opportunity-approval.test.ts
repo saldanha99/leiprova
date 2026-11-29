@@ -31,10 +31,30 @@ describe("aprovação explícita das oportunidades oficiais", () => {
   });
 
   it("valida o edital da Câmara (Analista Legislativo) de 25/11 com prova futura", () => {
-    const result = validateOfficialOpportunityApprovalBatch(OFFICIAL_OPPORTUNITY_CANDIDATES.slice(15), "2026-11-25");
+    const result = validateOfficialOpportunityApprovalBatch(OFFICIAL_OPPORTUNITY_CANDIDATES.slice(15, 16), "2026-11-25");
 
     expect(result).toHaveLength(1);
     expect(result.every((candidate) => candidate.catalogEligible)).toBe(true);
+  });
+
+  it("valida o lote do calendário 2027 de 29/11 (etapas com data da fonte e ciclo seguinte antes do edital)", () => {
+    const batch = OFFICIAL_OPPORTUNITY_CANDIDATES.slice(16);
+    const result = validateOfficialOpportunityApprovalBatch(batch, "2026-11-29");
+
+    expect(result).toHaveLength(12);
+    expect(result.every((candidate) => candidate.catalogEligible)).toBe(true);
+    for (const candidate of batch) {
+      expect(candidate.officialSources.flatMap((source) => source.stages ?? []).length).toBeGreaterThan(0);
+    }
+    expect(batch.find((candidate) => candidate.slug === "trt3-servidores-2027")?.cycleYear).toBe(2027);
+  });
+
+  it("recusa ciclo seguinte depois do edital e etapa com data posterior à conferência", () => {
+    const notice = OFFICIAL_OPPORTUNITY_CANDIDATES.find((candidate) => candidate.slug === "tjpb-analista-2026")!;
+    expect(() => validateOfficialOpportunityApprovalBatch([{ ...notice, cycleYear: 2027 }], "2026-11-29")).toThrow(/ciclo/);
+    const authorized = OFFICIAL_OPPORTUNITY_CANDIDATES.find((candidate) => candidate.slug === "agu-carreiras-juridicas-2026")!;
+    const late = { ...authorized, officialSources: authorized.officialSources.map((source) => ({ ...source, stages: [{ stage: "authorized" as const, occurredOn: "2026-12-01" as const }] })) };
+    expect(() => validateOfficialOpportunityApprovalBatch([late], "2026-11-29")).toThrow(/data da etapa/);
   });
 
   it("valida os nove editais ativos de 28/09 com provas futuras", () => {

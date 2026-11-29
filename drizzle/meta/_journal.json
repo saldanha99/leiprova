@@ -414,6 +414,13 @@
       "when": 1792281600000,
       "tag": "0058_camara_updated_text_capture",
       "breakpoints": true
+    },
+    {
+      "idx": 59,
+      "version": "7",
+      "when": 1792368000000,
+      "tag": "0059_opportunity_stage_events",
+      "breakpoints": true
     }
   ]
 }

@@ -156,8 +156,11 @@ function assertSameMaterialFields(
 // OPPORTUNITY_APPROVAL_ONLY_SLUG: aprova um único candidato (Câmara, 25/11/2026) sem reabrir os já revisados,
 // cujos campos de fase seguiram a vida real depois da aprovação original.
 const ONLY_SLUG = process.env.OPPORTUNITY_APPROVAL_ONLY_SLUG?.trim();
-const CANDIDATES = ONLY_SLUG ? OFFICIAL_OPPORTUNITY_CANDIDATES.filter((candidate) => candidate.slug === ONLY_SLUG) : OFFICIAL_OPPORTUNITY_CANDIDATES;
-if (ONLY_SLUG && CANDIDATES.length !== 1) throw new Error("OPPORTUNITY_APPROVAL_ONLY_SLUG não corresponde a um candidato oficial.");
+// OPPORTUNITY_APPROVAL_ONLY_SLUGS (29/11/2026): lote do calendário 2027, separado por vírgula.
+const ONLY_SLUGS = (process.env.OPPORTUNITY_APPROVAL_ONLY_SLUGS ?? "").split(",").map((slug) => slug.trim()).filter(Boolean);
+const SELECTED = ONLY_SLUG ? [ONLY_SLUG] : ONLY_SLUGS;
+const CANDIDATES = SELECTED.length ? OFFICIAL_OPPORTUNITY_CANDIDATES.filter((candidate) => SELECTED.includes(candidate.slug)) : OFFICIAL_OPPORTUNITY_CANDIDATES;
+if (SELECTED.length && CANDIDATES.length !== SELECTED.length) throw new Error("OPPORTUNITY_APPROVAL_ONLY_SLUG(S) não corresponde a candidatos oficiais.");
 
 async function checkAllSources() {
   const uniqueSources = [
@@ -861,6 +864,20 @@ async function main() {
           const canonicalUrl = parseOfficialOpportunitySourceUrl(source.url, source.sourceId).url;
           sourceDocumentIds.set(canonicalUrl, persisted.id);
           changed ||= persisted.changed;
+          // Etapas que o documento comprova (calendário 2027): revisadas no mesmo caminho auditado.
+          for (const evidence of source.stages ?? []) {
+            const inserted = await transaction`
+              insert into opportunity_stage_events (
+                opportunity_id, stage, occurred_on, source_document_id, detected_by, status, reviewed_at, review_reference
+              ) values (
+                ${opportunity.id}, ${evidence.stage}, ${evidence.occurredOn}, ${persisted.id}, 'official_candidate',
+                'reviewed', ${approvedAt}, ${reviewerIdentity.approvalReference}
+              )
+              on conflict (opportunity_id, stage, source_document_id) do nothing
+              returning id
+            `;
+            changed ||= inserted.length > 0;
+          }
           await transaction`
             insert into audit_logs (actor_user_id, action, entity_type, entity_id, metadata)
             values (
