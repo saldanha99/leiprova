@@ -17,7 +17,8 @@ Pedido do Vinícius: otimizar CPU e memória da VPS (Lei Prova + Wise Wolf + Eve
 - `scripts/propose-product-bindings.ts`: autoria buscada só para os requisitos do produto, pelo índice parcial
   `audit_logs_agent_prepared_requirement_idx` (migration 0060; em produção criado antes com `CONCURRENTLY`).
   Mesmo resultado conferido em 3 produtos; ~1,0 s → ~0,22 s por produto.
-- Postgres sem reinício (`ALTER SYSTEM` + reload): `work_mem=16MB`, `random_page_cost=1.1` (disco SSD).
+- Postgres sem reinício (`ALTER SYSTEM` + reload): `work_mem=16MB`. `random_page_cost=1.1` foi testado e revertido
+  no mesmo dia: a seleção do lote de preparação (`product_content`) piorou e a página passou dos 300 s.
 
 Como a fórmula do fingerprint mudou, 01/12 ainda tem uma última passada completa; o ganho da preparação aparece a
 partir da virada de 02/12 (00:47 UTC).
@@ -26,7 +27,7 @@ partir da virada de 02/12 (00:47 UTC).
 - Código: `git revert <commit>` e rebuild de `editorial-automation` e `opportunity-approver` (alvo `migrator`);
   imagens anteriores marcadas como `leiprova-<serviço>:pre-perf-20261201`.
 - Índice: `DROP INDEX CONCURRENTLY audit_logs_agent_prepared_requirement_idx;` (inofensivo manter).
-- Parâmetros: `ALTER SYSTEM RESET work_mem; ALTER SYSTEM RESET random_page_cost; SELECT pg_reload_conf();`
+- Parâmetro: `ALTER SYSTEM RESET work_mem; SELECT pg_reload_conf();`
 
 ## Propostas (não aplicadas)
 - **Reinício do leiprova-db** (derruba conexões por alguns segundos, inclusive venda e entrega): no `command:` do
