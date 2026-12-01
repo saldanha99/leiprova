@@ -55,7 +55,8 @@ async function main() {
       if(!command.apply) return {mode:"preview",fingerprint:command.fingerprint,sourceVerificationSucceeded:verified,wouldSuspend:!verified,databaseWrites:0,humanReview:false};
       const now=new Date();
       if(verified) {
-        await tx.update(schema.legalVersions).set({verifiedAt:now}).where(sql`id=${source.versionId} and status='current'`);
+        // Texto idêntico à captura nova: verified_at fica como está (regravá-lo a cada hora invalidava o
+        // fingerprint da preparação na virada do dia, 01/12/2026). A checagem fica em lastSeenAt e na auditoria.
         await tx.update(schema.legalSourceSnapshots).set({lastSeenAt:now}).where(sql`id=${source.monitorId} and status='approved'`);
         await tx.update(schema.legalTextSnapshots).set({lastSeenAt:now}).where(sql`id=${source.textId} and status='approved'`);
       } else {

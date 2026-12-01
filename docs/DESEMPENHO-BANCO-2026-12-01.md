@@ -33,6 +33,10 @@ partir da virada de 02/12 (00:47 UTC).
 - **Reinício do leiprova-db** (derruba conexões por alguns segundos, inclusive venda e entrega): no `command:` do
   serviço `db`, `shared_buffers=768MB`, `effective_cache_size=2GB`, `shared_preload_libraries=pg_stat_statements`
   e depois `CREATE EXTENSION pg_stat_statements;`. Fazer de madrugada, com backup antes.
-- **Cadeia de liberação**: o ciclo leva ~16 min e roda a cada 10 min (sempre ocupado), subindo um contêiner
-  `docker compose run` por produto. Espaçar para 30 min ou propor todos os produtos num único processo.
-- **Monitor do CP**: só atualizar `verified_at` quando a data mudar ou parar de regravar a cada hora.
+
+## Aplicado depois (autorizado pelo Chefe de Gabinete, 01/12/2026)
+- Cadeia de liberação: cron de `*/10` para `*/30` (`deploy/editorial-release-chain.cron` e `/etc/cron.d/leiprova-release-chain`).
+  O worker de tempo real continua disparando a cadeia na hora quando há liberação. Desfazer: voltar a `*/10` nos dois.
+- Monitor do CP: a verificação bem-sucedida (texto idêntico à captura) não regrava mais `legal_versions.verified_at`;
+  a checagem fica em `last_seen_at` dos snapshots e na auditoria `editorial.legal_cp.source_verified`.
+  Desfazer: `git revert` do commit e rebuild de `opportunity-approver`.
