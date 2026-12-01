@@ -421,6 +421,13 @@
       "when": 1792368000000,
       "tag": "0059_opportunity_stage_events",
       "breakpoints": true
+    },
+    {
+      "idx": 60,
+      "version": "7",
+      "when": 1792454400000,
+      "tag": "0060_audit_agent_prepared_requirement_idx",
+      "breakpoints": true
     }
   ]
 }

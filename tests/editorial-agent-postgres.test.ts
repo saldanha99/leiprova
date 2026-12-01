@@ -593,6 +593,9 @@ describe.skipIf(!url)('ponte editorial — PostgreSQL isolado',()=>{
     const digest=async()=>((await db!.execute<{hash:string}>(AGENT_PREPARATION_CORPUS_HASH_SQL))[0]).hash;
     const firstHash=await digest();
     expect((await db!.execute<{id:number}>(mappingPreparationBatchQuery(firstHash,100))).some(row=>row.id===f.requirement.id)).toBe(false);
+    // Nova conferência da mesma fonte (só verified_at) não refaz a busca de todo o corpus.
+    await db!.update(schema.legalVersions).set({verifiedAt:new Date(Date.now()+86_400_000)}).where(eq(schema.legalVersions.id,f.version.id));
+    expect(await digest()).toBe(firstHash);
     // Mesmo sem alterar updated_at, o corpo oficial diferente invalida o cache.
     await db!.update(schema.legalArticles).set({literalText:f.article.literalText+' Informação sintética adicional.'}).where(eq(schema.legalArticles.id,f.article.id));
     const changedHash=await digest();expect(changedHash).not.toBe(firstHash);

@@ -91,14 +91,6 @@ async function main() {
     const rows = await db.transaction(async (transaction) => {
       await transaction.execute(sql`set transaction read only`);
       return transaction.execute<AuthoredQuestion>(sql`
-        with authored as (
-          select split_part(audit.entity_id, ':', 2)::bigint as requirement_id,
-            jsonb_array_elements_text(audit.metadata->'importedQuestionPublicIds') as question_public_id
-          from audit_logs audit
-          -- Autoria do requisito ("author:<id>") e de artigo fino ("author-thin:<id>:<artigo>"): o requisito é o 2º campo.
-          where audit.action = 'automation.agent.prepared'
-            and (audit.entity_id ~ '^author:[0-9]{1,18}$' or audit.entity_id ~ ${THIN_ARTICLE_JOB_KEY_SQL_PATTERN})
-        )
         select distinct requirement.id::int as "requirementId",
           requirement.requirement_text as "requirementText",
           requirement.source_locator as "requirementLocator",
@@ -115,7 +107,16 @@ async function main() {
         from contest_store_products product
         join contest_opportunities opportunity on opportunity.id = product.opportunity_id
         join opportunity_requirements requirement on requirement.opportunity_id = opportunity.id
-        join authored on authored.requirement_id = requirement.id
+        -- Autoria do requisito ("author:<id>") e de artigo fino ("author-thin:<id>:<artigo>"): o requisito é o 2º campo.
+        -- Busca só os requisitos deste produto pelo índice parcial audit_logs_agent_prepared_requirement_idx
+        -- (0060); antes cada produto lia a audit_logs inteira, 85 vezes por ciclo da cadeia (01/12/2026).
+        cross join lateral (
+          select jsonb_array_elements_text(audit.metadata->'importedQuestionPublicIds') as question_public_id
+          from audit_logs audit
+          where audit.action = 'automation.agent.prepared'
+            and split_part(audit.entity_id, ':', 2) = requirement.id::text
+            and (audit.entity_id ~ '^author:[0-9]{1,18}$' or audit.entity_id ~ ${THIN_ARTICLE_JOB_KEY_SQL_PATTERN})
+        ) authored
         join questions question on question.public_id = authored.question_public_id
         join legal_articles article on article.id = question.legal_article_id
         join legal_versions version on version.id = article.legal_version_id and version.status = 'current'

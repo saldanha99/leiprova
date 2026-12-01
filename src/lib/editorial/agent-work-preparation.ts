@@ -30,11 +30,13 @@ export function preparationBatchSize(input = AGENT_PREPARATION_BATCH_SIZE) {
 }
 
 /** Normative fingerprint once per round, including text edits without timestamps,
- * activation/revocation, legal rights and date-bound eligibility. No body is returned. */
+ * activation/revocation, legal rights and date-bound eligibility. No body is returned.
+ * verified_at stays out: the hourly CP source monitor re-stamps it with the same checksum,
+ * and its date flip forced a full ~7.6k-requirement retrieval every day with no new work (01/12/2026). */
 export const AGENT_PREPARATION_CORPUS_HASH_SQL = sql`
   select encode(sha256(convert_to(coalesce(jsonb_agg(jsonb_build_array(a.id,a.legal_version_id,a.article_ref,
     encode(sha256(convert_to(a.literal_text,'UTF8')),'hex'),a.editorial_status,a.source_rights,
-    v.status,v.checksum_sha256,v.source_url,v.valid_from,v.valid_until,v.verified_at::date,
+    v.status,v.checksum_sha256,v.source_url,v.valid_from,v.valid_until,
     l.id,l.title,l.short_title,l.act_type,l.act_number,l.act_year,l.jurisdiction,l.is_active) order by a.id)::text,'[]'),'UTF8')),'hex') hash
   from legal_articles a join legal_versions v on v.id=a.legal_version_id join legal_acts l on l.id=v.legal_act_id
   where a.editorial_status='reviewed' and a.source_rights='official_text' and v.status='current' and l.is_active
