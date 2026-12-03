@@ -17,6 +17,7 @@ Esta pasta **não entra no build nem na imagem Docker** da aplicação (veja `.d
 | 05 | Processo do Trabalho (69 p.) | `guias/05 - ...` | `geradores/processo_do_trabalho/` |
 | 06 | Direitos Fundamentais (81 p.) | `guias/06 - ...` | `geradores/direitos_fundamentais/` |
 | 07 | Ética Profissional (101 p.) | `guias/07 - ...` | `geradores/etica_profissional/` |
+| 08 | Recursos no Processo Penal (70 p.) | `guias/08 - ...` | `geradores/recursos_processo_penal/` |
 
 `geradores/lib.py`, `art.py`, `build.py` e `build_poder_legislativo.py` na raiz são o modelo original
 (nºs 02 e 03 na primeira edição).
