@@ -11,7 +11,7 @@ opener("III", "Capítulo III", "Recurso em<br/>sentido estrito",
 
 # ---------------------------------------------------------------------
 H1("Cabimento: o rol do art. 581", "c3-rol", kicker="Capítulo III · CPP, art. 581")
-H2("Um rol taxativo", "c3-rol-a", "altissima")
+H2("Um rol taxativo", "c3-rol-a", "alta")
 P("O RESE só cabe nas hipóteses previstas em lei. O rol do art. 581 é <b>taxativo</b>, embora a jurisprudência admita "
   "<b>interpretação extensiva</b> (por exemplo, a decisão que não recebe o <b>aditamento</b> da denúncia equivale à que não recebe a denúncia).")
 table([["Inciso", "Cabe RESE da decisão que...", "Incidência"],
@@ -78,7 +78,7 @@ conceito("Não cabe RESE da decisão que <b>recebe</b> a denúncia nem da que <b
 
 # ---------------------------------------------------------------------
 H1("Prazos e procedimento", "c3-proc", kicker="Capítulo III · CPP, arts. 583, 586 a 588")
-H2("Os prazos do RESE", "c3-proc-a", "altissima")
+H2("Os prazos do RESE", "c3-proc-a", "alta")
 table([["Ato", "Prazo", "Base"],
        ["Interposição", "<b>5 dias</b>", "Art. 586"],
        ["Interposição contra a inclusão ou exclusão de jurado da <b>lista geral</b>", "<b>20 dias</b>, da publicação definitiva da lista", "Art. 586, par. único"],
@@ -103,7 +103,7 @@ conceito("RESE: <b>5 dias</b> para interpor (20 na lista de jurados) e <b>2 dias
 
 # ---------------------------------------------------------------------
 H1("Retratação e efeitos", "c3-efe", kicker="Capítulo III · CPP, arts. 584 e 589")
-H2("O juízo de retratação", "c3-efe-a", "altissima")
+H2("O juízo de retratação", "c3-efe-a", "alta")
 P("Com a resposta do recorrido, o juiz, em <b>2 dias</b>, <b>reformará ou sustentará</b> o seu despacho (art. 589). É o efeito "
   "<b>regressivo</b> (ou iterativo).")
 B("Se o juiz <b>mantém</b> a decisão, o recurso sobe ao tribunal.")
@@ -137,7 +137,7 @@ conceito("O juiz pode se <b>retratar</b> no RESE; se reformar, a outra parte rec
 
 # ---------------------------------------------------------------------
 H1("As súmulas da rejeição da denúncia", "c3-sum", kicker="Capítulo III · Súmulas 707 e 709 do STF")
-H2("Contrarrazões do denunciado e efeito do acórdão", "c3-sum-a", "altissima")
+H2("Contrarrazões do denunciado e efeito do acórdão", "c3-sum-a", "alta")
 B("<b>Súmula 707 do STF</b>: constitui <b>nulidade</b> a falta de intimação do denunciado para oferecer <b>contrarrazões</b> ao recurso "
   "interposto da rejeição da denúncia, <b>não a suprindo</b> a nomeação de defensor dativo.")
 B("<b>Súmula 709 do STF</b>: salvo quando nula a decisão de primeiro grau, o acórdão que provê o recurso contra a rejeição da denúncia "

@@ -34,6 +34,9 @@ table([["Decisão", "Recurso", "Por quê"],
        ["Extinção da punibilidade (prescrição)", "<b>RESE</b>", "Art. 581, VIII"],
        ["Sentença que condena e nega o sursis", "<b>Apelação</b>", "Art. 593, § 4º"]],
       [0.5, 0.2, 0.3])
+callout("fgv", ["<b>O tema que mais caiu:</b> a rejeição da denúncia ou da queixa no <b>Juizado</b> apareceu em <b>3 das 10 últimas provas</b> "
+                "(40º, 44º e 46º). A resposta foi sempre a <b>apelação</b>, em <b>10 dias</b>, com as razões (Lei 9.099, art. 82). As alternativas "
+                "erradas: RESE, recurso inominado e carta testemunhável."])
 callout("mem", ["No júri: <b>pronúncia</b> → <b>RESE</b>. Tudo que <b>encerra</b> o caso na 1ª fase (<b>impronúncia</b> e <b>absolvição sumária</b>) → "
                 "<b>apelação</b>. Macete: \"pronúncia é a única que segue para o plenário, e é a única de RESE\"."])
 ill("Qual recurso? Comece pela pergunta certa", 128, steps([

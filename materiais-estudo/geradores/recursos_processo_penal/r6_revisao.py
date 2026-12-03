@@ -11,7 +11,7 @@ opener("VI", "Capítulo VI", "Revisão<br/>criminal",
 
 # ---------------------------------------------------------------------
 H1("Natureza e cabimento", "c6-nat", kicker="Capítulo VI · CPP, arts. 621 a 631")
-H2("Uma ação só a favor do réu", "c6-nat-a", "altissima")
+H2("Uma ação só a favor do réu", "c6-nat-a", "alta")
 P("A coisa julgada penal é protegida, mas <b>cede diante do erro judiciário</b> contra o condenado. Por isso, a revisão criminal só existe "
   "<b>pro reo</b>: não há revisão contra o réu absolvido, ainda que surjam provas novas e fortes contra ele.")
 callout("ana", [
@@ -33,7 +33,7 @@ conceito("Revisão criminal é <b>ação autônoma</b>, só <b>a favor do réu</
 
 # ---------------------------------------------------------------------
 H1("As hipóteses do art. 621", "c6-hip", kicker="Capítulo VI · CPP, art. 621, I a III")
-H2("As três portas da revisão", "c6-hip-a", "altissima")
+H2("As três portas da revisão", "c6-hip-a", "alta")
 table([["Inciso", "Cabe revisão quando a condenação...", "Exemplo"],
        ["<b>I</b>", "For <b>contrária ao texto expresso da lei penal</b> ou à <b>evidência dos autos</b>", "Condenação por fato que a lei não define como crime; condenação sem nenhuma prova"],
        ["<b>II</b>", "Se fundar em <b>depoimentos, exames ou documentos comprovadamente falsos</b>", "A testemunha-chave é condenada por falso testemunho"],
@@ -52,7 +52,7 @@ conceito("Cabe revisão quando a condenação contraria a <b>lei</b> ou a <b>evi
 
 # ---------------------------------------------------------------------
 H1("Legitimidade, prazo e competência", "c6-leg", kicker="Capítulo VI · CPP, arts. 622 a 624")
-H2("Quem pode pedir e quando", "c6-leg-a", "altissima")
+H2("Quem pode pedir e quando", "c6-leg-a", "alta")
 B("<b>Legitimidade</b> (art. 623): o <b>próprio réu</b> ou procurador legalmente habilitado; se o réu <b>morreu</b>, o <b>cônjuge, ascendente, "
   "descendente ou irmão</b> (o CADI).")
 B("<b>Prazo</b>: nenhum. A revisão pode ser requerida <b>a qualquer tempo</b>, antes ou depois da extinção da pena (art. 622).")

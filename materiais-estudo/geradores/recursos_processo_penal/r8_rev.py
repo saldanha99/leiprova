@@ -12,7 +12,7 @@ H1("Os 15 pontos que mais caem", "c8-top", kicker="Capítulo VIII · Revisão de
 top = [
     ("Apelação × RESE", "Sentença que julga o mérito: apelação. Decisão listada no art. 581: RESE. Se cabe apelação, não se usa RESE, nem para parte da sentença."),
     ("Primeira fase do júri", "Pronúncia e desclassificação: RESE. Impronúncia e absolvição sumária: apelação (art. 416)."),
-    ("Rejeição da denúncia", "RESE no rito comum; apelação no Juizado. O recebimento é irrecorrível: HC. Súmulas 707 (contrarrazões) e 709 (acórdão recebe)."),
+    ("Rejeição da denúncia", "RESE no rito comum; apelação no Juizado (caiu em 3 das 10 últimas provas). O recebimento é irrecorrível: HC. Súmulas 707 (contrarrazões) e 709 (acórdão recebe)."),
     ("Apelação no júri", "Só nas alíneas a a d. Erro do juiz o tribunal corrige; veredicto contrário à prova gera novo júri, uma única vez."),
     ("Prazos da apelação", "5 dias + 8 de razões (3 em contravenção); Juizado, 10 dias com razões; ofendido não habilitado, 15 dias após o MP."),
     ("Prazos do RESE", "5 dias + 2 de razões; lista de jurados, 20 dias; retratação em 2 dias. Reformada a decisão, a outra parte recorre por simples petição."),

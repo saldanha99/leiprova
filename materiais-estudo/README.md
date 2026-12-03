@@ -17,7 +17,7 @@ Esta pasta **não entra no build nem na imagem Docker** da aplicação (veja `.d
 | 05 | Processo do Trabalho (69 p.) | `guias/05 - ...` | `geradores/processo_do_trabalho/` |
 | 06 | Direitos Fundamentais (81 p.) | `guias/06 - ...` | `geradores/direitos_fundamentais/` |
 | 07 | Ética Profissional (101 p.) | `guias/07 - ...` | `geradores/etica_profissional/` |
-| 08 | Recursos no Processo Penal (70 p.) | `guias/08 - ...` | `geradores/recursos_processo_penal/` |
+| 08 | Recursos no Processo Penal (71 p.) | `guias/08 - ...` | `geradores/recursos_processo_penal/` |
 
 `geradores/lib.py`, `art.py`, `build.py` e `build_poder_legislativo.py` na raiz são o modelo original
 (nºs 02 e 03 na primeira edição).
@@ -83,7 +83,9 @@ python qa.py saida.pdf 1 16 folha.png          # folha de contato das páginas 1
   7. **conceito para fechar**.
 - Cada capítulo termina com flashcards (carta de baralho com verso clicável). O último capítulo é
   sempre uma revisão de véspera: pontos que mais caem, números e conceitos.
-- Na abertura de cada guia, confira o peso da matéria na prova e o mapa de estudo do usuário.
+- Na abertura de cada guia, confira o peso da matéria na prova e o mapa de estudo do usuário. O peso deve
+  vir de uma **contagem real das 10 últimas provas** (lendo as questões, por exemplo no acervo do JurisWay),
+  dizendo quais Exames entraram. Não apresente estimativa como se fosse levantamento. O nº 08 tem o modelo.
 - Revise com folhas de contato (`qa.py`). As armadilhas conhecidas são:
   - cabeçalhos de tabela e grade sobrepostos: alargar a coluna ou encurtar o texto;
   - títulos longos em `flow_fn` e `steps`: usar títulos curtos.

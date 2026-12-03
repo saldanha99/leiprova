@@ -36,34 +36,45 @@ callout("key", ["Aviso honesto: os casos práticos são fictícios, criados para
                 "simplificada. Este guia é material de estudo e não substitui a leitura do CPP (arts. 574 a 667) e da LEP (art. 197)."])
 
 # ---------------------------------------------------------------------
-H1("O peso do tema na prova", "peso", kicker="Introdução · Conferência do seu mapa")
-P("Processo Penal tem cerca de <b>6 questões</b> na 1ª fase, e <b>recursos e ações autônomas</b> aparecem em praticamente toda prova, "
-  "com 1 ou 2 delas. Na 2ª fase de Penal, a apelação e o RESE são as peças mais pedidas, então estudar bem agora rende duas vezes.")
-table([["Tema", "Peso real", "Comentário"],
-       ["Apelação (inclusive no júri)", '<font color="#7A1E2A"><b>ALTÍSSIMA</b></font>', "Cabimento, prazos de 5 e 8 dias, júri (art. 593, III), efeitos, reformatio in pejus."],
-       ["Recurso em sentido estrito", '<font color="#7A1E2A"><b>ALTÍSSIMA</b></font>', "O rol do art. 581, a pronúncia, a rejeição da denúncia e o juízo de retratação."],
-       ["Habeas corpus", '<font color="#7A1E2A"><b>ALTA</b></font>', "Cabimento do art. 648, legitimidade ampla, súmulas que vedam o HC, HC de ofício."],
-       ["Revisão criminal", '<font color="#7A1E2A"><b>ALTA</b></font>', "Só a favor do réu, a qualquer tempo, hipóteses do art. 621, competência."],
-       ["Teoria geral (princípios e efeitos)", '<font color="#7A1E2A"><b>ALTA</b></font>', "Fungibilidade, non reformatio in pejus, efeito extensivo, prazos e intimação."],
-       ["Agravo em execução", '<font color="#A9874F"><b>MÉDIA</b></font>', "Prazo de 5 dias (Súmula 700), rito do RESE, sem efeito suspensivo."],
-       ["Embargos (declaração e infringentes)", '<font color="#A9874F"><b>MÉDIA</b></font>', "Prazos de 2 e 10 dias; infringentes só da defesa, em acórdão não unânime."]],
-      [0.33, 0.17, 0.5])
+H1("O peso do tema na prova", "peso", kicker="Introdução · Levantamento das 10 últimas provas")
+P("Para medir o peso de cada tema, foram lidas as questões de Processo Penal das <b>10 últimas provas</b> da 1ª fase, do <b>38º ao 47º "
+  "Exame</b> (julho de 2023 a setembro de 2026). A prova é <b>a mesma no Brasil inteiro</b>: o Exame de Ordem é unificado, e só a ordem das "
+  "questões muda entre os tipos de caderno.")
+B("Processo Penal teve <b>6 questões em todas as 10 provas</b> (numeração 63 a 68 no caderno tipo 1): 60 questões no total.")
+B("Recursos e ações autônomas foram o ponto central de <b>10 dessas 60 questões</b>, e apareceram em <b>9 das 10 provas</b>. Conte com "
+  "<b>1 questão</b> por prova, às vezes 2.")
+table([["Tema", "Questões", "Onde caiu", "Peso"],
+       ["<b>Apelação</b>", "<b>5</b> (+3 limítrofes)", "40º, 41º, 43º, 44º, 46º", '<font color="#7A1E2A"><b>ALTÍSSIMA</b></font>'],
+       ["<b>Habeas corpus</b>", "<b>2</b> (+1 limítrofe)", "39º (recurso ordinário), 42º (HC de ofício)", '<font color="#7A1E2A"><b>ALTA</b></font>'],
+       ["<b>Teoria geral</b>", "<b>1</b>", "42º (efeito extensivo)", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["<b>Agravo em execução</b>", "<b>1</b>", "45º (indulto negado pelo juiz da execução)", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["<b>Embargos infringentes</b>", "<b>1</b>", "47º (acórdão com voto vencido)", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["<b>Revisão criminal</b>", "<b>0</b> (+2 limítrofes)", "41º e 45º, como alternativa", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["<b>RESE</b>", "<b>0</b> (+1 limítrofe)", "47º (quebra da fiança); é alternativa nas questões de apelação", '<font color="#A9874F"><b>MÉDIA</b></font>']],
+      [0.24, 0.2, 0.38, 0.18])
+callout("fgv", [
+    "<b>O padrão mais forte do levantamento:</b> a decisão que <b>rejeita a denúncia ou a queixa no Juizado</b> (JECrim) caiu em <b>3 das 10 "
+    "provas</b> (40º, 44º e 46º). Nas três, a resposta é a <b>apelação</b> (Lei 9.099, art. 82), e o RESE aparece como alternativa errada.",
+    "- O RESE quase não foi o ponto central, mas aparece como <b>pegadinha</b>: a FGV cobra justamente a fronteira entre apelação e RESE.",
+    "- A revisão criminal aparece como <b>alternativa</b>: no 41º, a lei mais benéfica após o trânsito vai ao <b>juiz da execução</b> (Súmula 611), "
+    "e não à revisão."])
 callout("corr", [
-    "Seu mapa está certo. Dois ajustes:",
-    "- <b>Revisão criminal e habeas corpus não são recursos</b>: são <b>ações autônomas de impugnação</b>. O CPP os coloca no título dos "
-    "recursos, mas a doutrina e a FGV os tratam como ações. Isso explica, por exemplo, por que a revisão cabe depois do trânsito em julgado.",
-    "- A <b>teoria geral</b> não estava na sua lista, mas é dela que vêm muitas questões: fungibilidade, proibição da reforma para pior e "
-    "efeito extensivo. Está no Capítulo I.",
-    "O peso vem da análise de provas recentes feita por cursos preparatórios, não de estatística oficial da FGV."])
-ill("Onde estão as questões de recursos", 160, bars_fn([
-    ("Apelação", 1.0, OX, "quase toda prova"),
-    ("Recurso em sentido estrito", 0.9, OX, "quase toda prova"),
-    ("Habeas corpus", 0.75, OX, "frequente"),
-    ("Revisão criminal", 0.65, OX, "frequente"),
-    ("Teoria geral", 0.65, OX, "frequente"),
-    ("Agravo em execução", 0.45, GOLD_D, "reveza"),
-    ("Embargos", 0.4, GOLD_D, "reveza")], total=1.0),
-    caption="Estimativa a partir das provas recentes.")
+    "Seu mapa está certo no essencial. O levantamento muda só um ponto e acrescenta outro:",
+    "- <b>O RESE desce para média</b>: nenhuma questão das 10 provas teve o RESE como resposta central. Estude a lista do art. 581 para "
+    "<b>não confundir</b> com a apelação, que é o que a FGV cobra.",
+    "- <b>Revisão criminal e habeas corpus não são recursos</b>: são <b>ações autônomas de impugnação</b>. Por isso a revisão cabe depois do "
+    "trânsito em julgado.",
+    "Os números vêm da leitura das questões (enunciado e alternativas) no acervo público das provas. A classificação por tema é deste guia, e "
+    "não da FGV. \"Limítrofe\" é a questão em que o recurso aparece, mas o ponto central é outro (fiança, nulidade, correlação)."])
+ill("Questões de recursos nas 10 últimas provas (38º a 47º)", 160, bars_fn([
+    ("Apelação", 5 / 5, OX, "5 questões"),
+    ("Habeas corpus", 2 / 5, OX, "2 questões"),
+    ("Teoria geral", 1 / 5, GOLD_D, "1 questão"),
+    ("Agravo em execução", 1 / 5, GOLD_D, "1 questão"),
+    ("Embargos", 1 / 5, GOLD_D, "1 questão"),
+    ("Revisão criminal", 0.04, GOLD_D, "só como alternativa"),
+    ("Recurso em sentido estrito", 0.04, GOLD_D, "só como alternativa")], total=1.0),
+    caption="Contagem das questões cujo ponto central é o recurso ou a ação. Fonte: provas do 38º ao 47º Exame.")
 
 # ---------------------------------------------------------------------
 H1("O mapa dos recursos", "mapa", kicker="Introdução · Qual instrumento para qual decisão")
