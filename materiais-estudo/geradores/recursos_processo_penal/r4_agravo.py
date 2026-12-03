@@ -22,6 +22,13 @@ table([["Decisão do juiz da execução", "Recurso"],
        ["Aplica <b>lei nova mais benéfica</b> depois do trânsito em julgado", "<b>Agravo em execução</b>"],
        ["Autoriza ou nega <b>saída temporária</b>", "<b>Agravo em execução</b>"]],
       [0.72, 0.28])
+callout("pal", [
+    "- <b>Progressão</b>: passar para um regime mais leve (do fechado ao semiaberto). <b>Regressão</b>: voltar a um regime mais grave.",
+    "- <b>Livramento condicional</b>: sair antes do fim da pena, cumprindo condições.",
+    "- <b>Remição</b>: desconto na pena por trabalho ou estudo (1 dia de pena a cada 3 dias de trabalho ou 12 horas de estudo).",
+    "- <b>Detração</b>: descontar da pena o tempo que a pessoa já ficou presa antes da condenação.",
+    "- <b>Falta grave</b>: infração séria do preso, como fugir, que traz perdas na execução.",
+    "- <b>Indulto</b>: perdão coletivo dado por decreto do Presidente. <b>Comutação</b>: redução parcial da pena pelo mesmo decreto."])
 callout("ana", [
     "Pense no <b>processo como uma corrida</b> e na execução como o <b>pódio e a premiação</b>.",
     "- <b>\"Durante a corrida\"</b>, as reclamações vão por RESE ou apelação.",

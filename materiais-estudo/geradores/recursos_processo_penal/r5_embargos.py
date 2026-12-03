@@ -26,10 +26,18 @@ table([["", "Rito comum (CPP)", "Juizado (Lei 9.099)"],
        ["<b>Efeito no prazo dos outros recursos</b>", "Interrompe (aplicação do CPC por analogia)", "<b>Interrompe</b> (art. 83, § 2º)"],
        ["<b>Quem julga</b>", "O próprio juiz ou órgão que decidiu", "O próprio juiz ou turma"]],
       [0.3, 0.37, 0.33])
+callout("pal", [
+    "- <b>Ambiguidade</b>: uma frase que permite dois sentidos. <b>Obscuridade</b>: texto que não dá para entender. <b>Contradição</b>: a "
+    "decisão diz uma coisa e depois o contrário. <b>Omissão</b>: deixou de decidir algo que foi pedido.",
+    "- <b>Interromper o prazo</b>: o prazo dos outros recursos <b>volta a zero</b> e recomeça inteiro depois do julgamento dos embargos. "
+    "(Suspender seria só pausar e continuar de onde parou.)"])
 B("<b>Efeito infringente</b>: excepcionalmente, corrigir a omissão ou a contradição muda o resultado. Nesse caso, a parte contrária deve "
   "ser ouvida antes.")
 B("<b>Prequestionamento</b>: os embargos servem para obrigar o tribunal a se manifestar sobre a lei federal ou a Constituição, requisito "
   "do recurso especial e do extraordinário. Embargos com esse propósito não são protelatórios (Súmula 98 do STJ).")
+callout("pal", ["<b>Prequestionamento</b>: o STJ e o STF só analisam um artigo de lei se o tribunal de baixo tiver <b>falado sobre ele</b> no "
+                "acórdão. Se o tribunal ficou em silêncio, os embargos de declaração servem para obrigá-lo a se manifestar. "
+                "<b>Protelatório</b> é o recurso usado só para ganhar tempo."])
 callout("caso", ["<b>Caso fictício.</b> A sentença condena Otávio, mas não diz qual é o regime inicial de cumprimento da pena. A defesa opõe "
                  "<b>embargos de declaração</b> por <b>omissão</b>, em <b>2 dias</b>. O prazo da apelação fica interrompido e recomeça do zero "
                  "depois do julgamento dos embargos."])
@@ -41,6 +49,11 @@ H1("Embargos infringentes e de nulidade", "c5-inf", kicker="Capítulo V · CPP, 
 H2("Os requisitos", "c5-inf-a", "altissima")
 P("Quando não for unânime a decisão de segunda instância, <b>desfavorável ao réu</b>, admitem-se embargos infringentes e de nulidade, no "
   "prazo de <b>10 dias</b>. Se o desacordo for parcial, os embargos ficam <b>restritos à matéria da divergência</b>.")
+callout("pal", [
+    "Na apelação, o caso é julgado por <b>três</b> desembargadores. Se o placar fica <b>2 a 1</b> contra o réu, a decisão é <b>não unânime</b>, "
+    "e o voto que perdeu é o <b>voto vencido</b>.",
+    "Os embargos infringentes pedem, em resumo: <b>\"façam valer o voto que perdeu\"</b>. O caso é julgado de novo por um grupo maior de "
+    "desembargadores, mas só no ponto em que houve divergência."])
 ill("Os quatro requisitos dos infringentes", 128, steps([
     ("Acórdão", "de 2º grau"),
     ("Não unânime", "há voto vencido"),

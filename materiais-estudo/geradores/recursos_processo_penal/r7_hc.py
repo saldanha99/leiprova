@@ -25,6 +25,8 @@ table([["Espécie", "Quando", "Resultado"],
        ["<b>Liberatório</b> (repressivo)", "A prisão ilegal <b>já ocorreu</b>", "<b>Alvará de soltura</b>"],
        ["<b>Coletivo</b>", "Um grupo de pessoas na mesma situação", "Ordem para todo o grupo"]],
       [0.28, 0.4, 0.32])
+callout("pal", ["<b>Salvo-conduto</b>: documento que garante que a pessoa <b>não será presa</b> por aquele motivo. <b>Alvará de soltura</b>: a "
+                "ordem para soltar quem já está preso. <b>Coação</b>: qualquer prisão ou ameaça de prisão contra alguém."])
 callout("stf", [
     "<b>HC 143.641 (2018): o HC coletivo das mães e gestantes.</b> Um coletivo de advogados impetrou HC em favor de <b>todas</b> as mulheres "
     "presas preventivamente que fossem gestantes ou mães de crianças de até 12 anos.",
@@ -54,6 +56,11 @@ H2("O trancamento da ação penal", "c7-cab-b", "alta")
 B("O HC pode <b>trancar</b> o inquérito ou a ação penal, mas só excepcionalmente: quando, <b>sem exame aprofundado de provas</b>, ficar "
   "evidente a <b>atipicidade</b> do fato, a <b>extinção da punibilidade</b> ou a <b>ausência de indícios</b> de autoria ou de prova da materialidade.")
 B("O HC não admite <b>dilação probatória</b>: a prova tem de vir <b>pré-constituída</b>, com a petição.")
+callout("pal", [
+    "- <b>Justa causa</b>: um mínimo de provas que justifique processar alguém.",
+    "- <b>Trancar</b> a ação penal: encerrar o inquérito ou o processo por meio do HC.",
+    "- <b>Dilação probatória</b>: produzir provas durante a ação (ouvir testemunhas, fazer perícia). O HC não tem essa fase.",
+    "- <b>Prova pré-constituída</b>: documentos já prontos, juntados ao pedido. Exemplo: a certidão que mostra que o crime já prescreveu."])
 callout("caso", ["<b>Caso fictício.</b> Sílvio está preso preventivamente há mais de um ano, sem que a instrução tenha começado, por demora "
                  "causada só pelo Judiciário. A defesa impetra <b>HC</b> alegando <b>excesso de prazo</b> (art. 648, II). Se, em vez disso, ele "
                  "quisesse provar com testemunhas que não estava no local do crime, o HC <b>não</b> seria a via, porque exige prova pré-constituída."])
@@ -74,7 +81,8 @@ table([["Não cabe HC...", "Fonte"],
 B("A lógica é sempre a mesma: sem <b>risco à liberdade de locomoção</b>, não há HC. A multa não pode ser convertida em prisão; a perda de "
   "cargo não prende ninguém; a pena extinta não ameaça mais.")
 callout("stf", [
-    "<b>Súmula 691 do STF e a sua mitigação.</b> Pela súmula, o STF não conhece de HC contra a decisão do relator que nega a liminar em "
+    "<b>Súmula 691 do STF e a sua mitigação.</b> <b>Liminar</b> é uma decisão rápida e provisória, dada no começo; o <b>relator</b> é o ministro "
+    "responsável pelo processo. Pela súmula, o STF não conhece de HC contra a decisão do relator que nega a liminar em "
     "outro HC no tribunal superior: seria \"pular\" uma instância.",
     "O próprio STF, porém, <b>afasta a súmula</b> em casos de <b>flagrante ilegalidade</b> ou decisão teratológica, e concede a ordem."])
 H2("Punição disciplinar militar", "c7-nao-b", "alta")
@@ -129,6 +137,10 @@ table([["Decisão", "Recurso", "Prazo"],
       [0.45, 0.4, 0.15])
 B("O recurso ordinário constitucional só cabe da decisão <b>denegatória</b>: concedida a ordem, a acusação usa recurso especial ou "
   "extraordinário. O prazo do recurso ordinário em HC é de <b>5 dias</b> (Súmula 319 do STF).")
+callout("caso", ["<b>Caso fictício, ligando as pontas.</b> O juiz <b>concede</b> o HC de Ana e manda soltá-la. Duas coisas podem acontecer ao mesmo "
+                 "tempo: o juiz envia a decisão ao Tribunal de Justiça por <b>recurso de ofício</b> (art. 574, I), porque a lei manda; e o MP, se "
+                 "discordar, interpõe <b>RESE</b> em 5 dias (art. 581, X). Se o juiz tivesse <b>negado</b> o HC, não haveria recurso de ofício: a "
+                 "defesa interporia RESE ou impetraria novo HC no tribunal."])
 ill("O caminho do HC até o STF", 128, steps([
     ("Delegado", "coator"),
     ("Juiz", "julga o HC"),

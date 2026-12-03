@@ -25,6 +25,11 @@ table([["Requisito", "O que significa"],
        ["<b>Hipótese do art. 621</b>", "Uma das três situações da lei"],
        ["<b>A favor do réu</b>", "Não existe revisão pro societate"]],
       [0.3, 0.7])
+callout("pal", [
+    "- <b>Pro reo</b>: a favor do réu. <b>Pro societate</b>: a favor da sociedade, isto é, contra o réu.",
+    "- <b>Coisa julgada</b>: a decisão que não pode mais ser mudada por recurso.",
+    "- <b>Absolvição imprópria</b>: o juiz reconhece que o réu, por doença mental, não entendia o que fazia. Ele é \"absolvido\", mas recebe "
+    "<b>medida de segurança</b> (internação ou tratamento). Como sofre uma sanção, pode pedir revisão."])
 callout("fgv", ["A FGV costuma dizer que \"o MP pode propor revisão criminal para condenar réu absolvido diante de prova nova\". <b>Errado.</b> "
                 "A revisão é exclusivamente pro reo. E, mesmo depois da extinção da pena, a revisão continua cabível (art. 622), porque "
                 "o condenado tem interesse em limpar o nome e afastar os efeitos secundários."])
@@ -41,7 +46,8 @@ table([["Inciso", "Cabe revisão quando a condenação...", "Exemplo"],
       [0.12, 0.48, 0.4])
 B("\"Contrária à evidência dos autos\" é a condenação que <b>não tem apoio</b> em nenhuma prova, e não a que escolheu uma das versões "
   "possíveis. Revisão não é uma segunda apelação.")
-B("A prova nova costuma ser produzida antes, numa <b>justificação criminal</b> (produção antecipada de prova), para instruir a revisão.")
+B("A prova nova costuma ser produzida antes, numa <b>justificação criminal</b> (produção antecipada de prova), para instruir a revisão. "
+  "Exemplo: a testemunha que mentiu no processo é ouvida de novo perante o juiz e confessa a mentira; esse depoimento acompanha o pedido.")
 callout("caso", ["<b>Caso fictício.</b> Rafael foi condenado por estupro com base no reconhecimento da vítima. Anos depois, um exame de DNA "
                  "aponta outro autor. A defesa ajuíza <b>revisão criminal</b> com base no art. 621, <b>III</b> (prova nova de inocência). Pouco "
                  "importa que Rafael já tenha cumprido a pena."])

@@ -14,6 +14,13 @@ H1("Cabimento: o rol do art. 581", "c3-rol", kicker="Capítulo III · CPP, art. 
 H2("Um rol taxativo", "c3-rol-a", "alta")
 P("O RESE só cabe nas hipóteses previstas em lei. O rol do art. 581 é <b>taxativo</b>, embora a jurisprudência admita "
   "<b>interpretação extensiva</b> (por exemplo, a decisão que não recebe o <b>aditamento</b> da denúncia equivale à que não recebe a denúncia).")
+callout("pal", [
+    "- <b>Decisão interlocutória</b>: tomada no meio do processo, sem encerrá-lo.",
+    "- <b>Rol taxativo</b>: lista fechada. Se a decisão não está no art. 581, não cabe RESE.",
+    "- <b>Interpretação extensiva</b>: aplicar a palavra da lei a um caso equivalente. <b>Aditamento</b> é o acréscimo que o MP faz à "
+    "denúncia já apresentada (um novo réu, um novo fato). Rejeitar o aditamento é, na prática, rejeitar uma denúncia.",
+    "- <b>Fiança</b>: valor pago para responder em liberdade. <b>Relaxar o flagrante</b>: soltar porque a prisão em flagrante foi ilegal. "
+    "<b>Liberdade provisória</b>: soltar quem foi preso legalmente, porque não precisa ficar preso."])
 table([["Inciso", "Cabe RESE da decisão que...", "Incidência"],
        ["<b>I</b>", "<b>Não receber</b> a denúncia ou a queixa", '<font color="#7A1E2A"><b>altíssima</b></font>'],
        ["<b>II</b>", "Concluir pela <b>incompetência</b> do juízo", "alta"],
@@ -64,6 +71,12 @@ table([["Decisão", "Recurso ou meio", "Por quê"],
 callout("fgv", ["A FGV costuma escrever: \"contra a decisão que recebeu a denúncia, cabe recurso em sentido estrito\". <b>Errado.</b> A decisão "
                 "que <b>recebe</b> a denúncia é irrecorrível; se não houver justa causa, impetra-se <b>habeas corpus</b> para trancar a ação penal."])
 H2("A desclassificação no júri", "c3-nao-b", "alta")
+callout("pal", [
+    "O júri tem <b>duas fases</b>. Na 1ª, um juiz sozinho decide se o caso vai ou não aos jurados. As quatro saídas possíveis:",
+    "- <b>Pronúncia</b>: \"há provas suficientes, o réu vai a julgamento pelos jurados\".",
+    "- <b>Impronúncia</b>: \"não há provas suficientes, o réu não vai a julgamento\". O processo acaba, mas pode recomeçar se surgir prova nova.",
+    "- <b>Absolvição sumária</b>: \"está provado que o réu é inocente, absolvo já\".",
+    "- <b>Desclassificação</b>: \"não é crime doloso contra a vida\" (por exemplo, foi lesão corporal seguida de morte), e o caso vai para um juiz comum."])
 B("Na 1ª fase do júri, se o juiz entende que o crime <b>não é doloso contra a vida</b> e remete o processo ao juiz singular (art. 419), "
   "a decisão é de <b>desclassificação</b>, e o recurso é o <b>RESE</b> (art. 581, II: decisão que conclui pela incompetência).")
 ill("As quatro saídas da primeira fase do júri", 128, grid_fn(
@@ -96,6 +109,8 @@ H2("Nos próprios autos ou por instrumento", "c3-proc-b", "media")
 B("O RESE sobe <b>nos próprios autos</b> quando o processo não precisa continuar em 1º grau: recursos de ofício, não recebimento da denúncia, "
   "procedência de exceções, pronúncia, extinção da punibilidade, habeas corpus e quando não prejudicar o andamento (art. 583).")
 B("Nos demais casos, sobe por <b>instrumento</b> (traslado de peças), para que o processo siga em 1º grau.")
+callout("pal", ["<b>Subir nos próprios autos</b>: o processo inteiro vai ao tribunal. <b>Subir por instrumento</b>: tiram-se <b>cópias</b> das peças "
+                "importantes, que formam um caderno separado e vão ao tribunal, enquanto o processo original fica com o juiz e continua andando."])
 callout("low", ["Na pronúncia, o recurso sobe em traslado se, havendo mais de um réu, algum deles se conformar com a decisão ou nem todos "
                 "tiverem sido intimados (art. 583, par. único). Detalhe pouco cobrado."])
 conceito("RESE: <b>5 dias</b> para interpor (20 na lista de jurados) e <b>2 dias</b> para as razões. Depois das contrarrazões, o juiz tem "
@@ -127,7 +142,8 @@ callout("upd", [
     "<b>Lei 15.358/2026 (Marco Legal do Combate ao Crime Organizado), de 24/03/2026.</b> Incluiu o <b>§ 4º no art. 584</b>: no RESE do "
     "<b>inciso V</b> do art. 581 (fiança, preventiva, liberdade provisória e relaxamento do flagrante), sem prejuízo da retratação, o "
     "recorrente pode pedir ao <b>tribunal</b>, até o julgamento, efeito <b>suspensivo</b> ou <b>ativo</b> ao recurso, demonstrando a relevância "
-    "dos fundamentos, a probabilidade do direito e o risco de dano grave ou de difícil reparação.",
+    "dos fundamentos, a probabilidade do direito e o risco de dano grave ou de difícil reparação. <b>Efeito suspensivo</b> congela a "
+    "decisão recorrida; <b>efeito ativo</b> é o tribunal já conceder, provisoriamente, o que o recorrente pediu.",
     "A lei é anterior ao edital do 48º Exame (21/09/2026), por isso <b>pode ser cobrada</b>. Na prática: o MP, inconformado com o "
     "relaxamento do flagrante, pode pedir ao tribunal que dê efeito ativo ao RESE para restabelecer a prisão."])
 callout("corr", ["Antes dessa lei, o MP costumava impetrar <b>mandado de segurança</b> para dar efeito suspensivo ao seu recurso, e o STJ "

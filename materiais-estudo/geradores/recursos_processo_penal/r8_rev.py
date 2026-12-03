@@ -17,7 +17,7 @@ top = [
     ("Prazos da apelação", "5 dias + 8 de razões (3 em contravenção); Juizado, 10 dias com razões; ofendido não habilitado, 15 dias após o MP."),
     ("Prazos do RESE", "5 dias + 2 de razões; lista de jurados, 20 dias; retratação em 2 dias. Reformada a decisão, a outra parte recorre por simples petição."),
     ("Fungibilidade", "Recurso errado aproveitado sem má-fé, sem erro grosseiro e no prazo do correto (art. 579; STJ, Tema 1.219)."),
-    ("Reformatio in pejus", "Em recurso só da defesa, nem pior direto nem indireto (após anulação). Nem a multa sobe (RHC 194.952)."),
+    ("Reformatio in pejus", "Em recurso só da defesa, nem pior direto nem indireto (após anulação). Nem a multa sobe (RHC 194.952). Novo júri com os mesmos fatos: teto da pena anterior."),
     ("Efeito extensivo", "A decisão do recurso de um réu aproveita aos corréus se não for de caráter exclusivamente pessoal (art. 580)."),
     ("Prazos e intimação", "Dias corridos, contados da intimação (Súmula 710); sexta-feira, conta da segunda (Súmula 310); recesso de 20/12 a 20/1, salvo réu preso."),
     ("Agravo em execução", "Toda decisão do juiz da execução; 5 dias (Súmula 700); rito do RESE; sem efeito suspensivo."),

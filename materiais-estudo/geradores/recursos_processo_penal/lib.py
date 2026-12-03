@@ -46,6 +46,7 @@ KIND = {
     "caso": ("#24272E", "#ECE9E2", "CASO PRÁTICO"),
     "stf": ("#2F4858", "#E4EAEE", "O STF JÁ DECIDIU"),
     "cor": ("#5E4B7A", "#ECE8F2", "CORRENTES DE ENTENDIMENTO"),
+    "pal": ("#1F6F78", "#E2EFEF", "EM PALAVRAS SIMPLES"),
 }
 
 ss = {}

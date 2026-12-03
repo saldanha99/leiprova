@@ -17,6 +17,11 @@ table([["Inciso", "Cabe apelação contra", "Exemplo"],
        ["<b>II</b>", "Decisões <b>definitivas, ou com força de definitivas</b>, do juiz singular, nos casos em que <b>não cabe RESE</b>", "Decisão que julga o pedido de restituição de coisa apreendida ou de levantamento do sequestro"],
        ["<b>III</b>", "Decisões do <b>Tribunal do Júri</b>, nas hipóteses das alíneas \"a\" a \"d\"", "Condenação pelo júri com pena errada"]],
       [0.12, 0.5, 0.38])
+callout("pal", [
+    "- <b>Juiz singular</b>: um juiz só, decidindo sozinho (e não o júri nem um tribunal).",
+    "- <b>Sentença definitiva</b>: a que <b>resolve o caso</b>, condenando ou absolvendo.",
+    "- <b>Decisão com força de definitiva</b>: não diz se o réu é culpado, mas <b>encerra de vez</b> uma questão. Exemplo: o juiz nega "
+    "devolver ao dono o carro apreendido. Não está na lista do RESE, então o recurso é a apelação."])
 callout("ana", [
     "Pense na apelação como a <b>porta principal</b> do tribunal e no RESE como uma <b>porta lateral com lista de convidados</b>.",
     "- <b>\"A lista na porta lateral\"</b> é o <b>art. 581</b>: só entra por ali quem está nominalmente listado.",
@@ -63,6 +68,15 @@ table([["Alínea", "Hipótese", "O que o tribunal faz"],
        ["<b>c</b>", "<b>Erro ou injustiça</b> na aplicação da pena ou da medida de segurança", "<b>Retifica</b> a pena ele mesmo (§ 2º)"],
        ["<b>d</b>", "Decisão dos jurados <b>manifestamente contrária à prova dos autos</b>", "Manda a <b>novo júri</b>; não pode julgar no lugar dos jurados (§ 3º)"]],
       [0.1, 0.45, 0.45])
+callout("pal", [
+    "<b>Soberania dos veredictos</b>: o que os jurados decidiram sobre os fatos (o <b>veredicto</b>) não pode ser trocado pelo tribunal. O "
+    "tribunal pode, no máximo, mandar fazer <b>outro júri</b>.",
+    "<b>Apelação vinculada</b>: só cabe nas quatro situações da lei, e o tribunal só examina os motivos que o recorrente indicou ao recorrer.",
+    "As quatro alíneas, uma por exemplo:",
+    "- <b>a)</b> O réu ficou sem defensor durante parte do plenário: houve <b>nulidade</b>, e o tribunal manda fazer <b>novo júri</b>.",
+    "- <b>b)</b> Os jurados absolveram, mas o juiz-presidente escreveu uma sentença condenando: o tribunal <b>corrige</b> a sentença.",
+    "- <b>c)</b> O juiz-presidente errou a conta da pena: o tribunal <b>refaz a conta</b>.",
+    "- <b>d)</b> Os jurados condenaram sem <b>nenhuma</b> prova que apoiasse a condenação: o tribunal manda a <b>novo júri</b>."])
 B("Pela alínea \"d\", só se admite <b>uma</b> apelação: não cabe segunda apelação <b>pelo mesmo motivo</b> (art. 593, § 3º), seja qual for a "
   "parte que recorreu na primeira vez.")
 B("Nas alíneas \"b\" e \"c\", o problema é do <b>juiz</b>, não dos jurados; por isso o tribunal corrige diretamente. Nas alíneas \"a\" e \"d\", "
@@ -71,6 +85,9 @@ callout("fgv", ["Pegadinha clássica: \"o tribunal, ao dar provimento à apelaç
                 "<b>Errado</b>: ele só pode mandar o réu a <b>novo júri</b>. E \"decisão manifestamente contrária\" é a que não encontra "
                 "<b>nenhum</b> apoio nas provas; se os jurados escolheram uma das versões possíveis, a decisão é mantida."])
 H2("O quesito genérico e a clemência", "c2-juri-b", "alta")
+callout("pal", ["<b>Quesitos</b> são as perguntas que os jurados respondem com sim ou não. O <b>quesito genérico</b> é a pergunta \"O jurado absolve "
+                "o acusado?\", feita mesmo depois de reconhecidos o crime e a autoria. <b>Clemência</b> é o perdão por compaixão: o jurado "
+                "reconhece o crime, mas absolve porque acha justo perdoar."])
 callout("stf", [
     "<b>STF, Tema 1.087 (2024): a acusação pode apelar da absolvição pelo quesito genérico?</b> Desde 2008, os jurados respondem se "
     "\"absolvem o acusado\" sem dizer por quê, e podem absolver até por clemência. A defesa sustentava que essa absolvição não "
@@ -81,7 +98,8 @@ callout("stf", [
 H2("Execução imediata da condenação pelo júri", "c2-juri-c", "alta")
 callout("stf", [
     "<b>STF, Tema 1.068 (2024): o condenado pelo júri pode ser preso antes de julgada a apelação?</b> O art. 492, I, \"e\", do CPP, com "
-    "a redação do Pacote Anticrime, autorizava a execução imediata só para penas de <b>15 anos ou mais</b>.",
+    "a redação do Pacote Anticrime, autorizava a execução imediata só para penas de <b>15 anos ou mais</b>. <b>Execução imediata</b> é começar a "
+    "cumprir a pena logo, sem esperar o fim dos recursos.",
     "O STF fixou que a <b>soberania dos veredictos</b> autoriza a <b>imediata execução</b> da condenação imposta pelos jurados, "
     "<b>independentemente do total da pena</b>. Na prática, a apelação contra a condenação do júri não impede o início do cumprimento "
     "da pena."])
@@ -127,6 +145,9 @@ B("<b>MP, querelante, réu e defensor</b> (art. 577).")
 B("<b>Ofendido</b>, cônjuge, ascendente, descendente ou irmão, ainda que não habilitado como assistente, nos crimes de competência do júri "
   "ou do juiz singular, se o MP <b>não</b> apelar no prazo: é a apelação <b>supletiva</b> (subsidiária) do art. 598.")
 B("Não existe <b>apelação adesiva</b> no processo penal: cada parte recorre no seu prazo.")
+callout("pal", ["<b>Supletiva</b> (ou subsidiária) quer dizer <b>substituta</b>: a vítima entra no lugar do MP que ficou parado. <b>Assistente de "
+                "acusação</b> é a vítima que, com advogado, pediu para atuar no processo ao lado do MP. <b>Não habilitado</b> é quem não fez "
+                "esse pedido: por isso ganha mais tempo, 15 dias, para descobrir que o MP não apelou."])
 callout("caso", ["<b>Caso fictício.</b> Henrique é absolvido da acusação de lesão corporal grave. O MP não apela. A vítima, que nunca se "
                  "habilitou como assistente, pode apelar em <b>15 dias</b>, contados do dia em que terminou o prazo do MP (Súmula 448 do STF). "
                  "Se ela já fosse assistente habilitada, o prazo seria de <b>5 dias</b>."])
@@ -147,6 +168,12 @@ B("O efeito devolutivo é amplo na apelação comum (o tribunal revê fatos e di
 H2("O julgamento no tribunal", "c2-efe-b", "media")
 B("O tribunal pode dar ao fato definição jurídica diversa (<b>emendatio libelli</b>), respeitada a proibição da reforma para pior. Mas "
   "<b>não pode</b> aplicar a <b>mutatio libelli</b> (art. 384) em segunda instância (Súmula 453 do STF): fato novo exige nova instrução.")
+callout("pal", [
+    "- <b>Emendatio libelli</b> (emendar a acusação): os <b>fatos</b> narrados na denúncia continuam os mesmos; só se corrige o <b>nome do "
+    "crime</b>. Exemplo: a denúncia narra que o réu enganou a vítima para receber dinheiro, mas chama isso de furto; o certo é estelionato. "
+    "O tribunal pode corrigir, desde que, em recurso só da defesa, a pena não piore.",
+    "- <b>Mutatio libelli</b> (mudar a acusação): durante o processo aparece um <b>fato novo</b>, que a denúncia não narrava. Exige que o "
+    "MP adite a denúncia e que a defesa possa produzir provas, o que só se faz no 1º grau."])
 B("Em caso de <b>empate</b> no julgamento colegiado, prevalece a decisão <b>mais favorável ao réu</b> (art. 615, § 1º, com a Lei 14.836/2024).")
 callout("stf", [
     "<b>STJ: preliminar e mérito são votados separadamente.</b> Num julgamento de apelação, um desembargador vencido na preliminar de "

@@ -5,7 +5,7 @@ opener("§", "Introdução", "Antes de abrir<br/>o dossiê",
         "penal, ele é a principal ferramenta da defesa contra uma condenação ou uma prisão injusta.",
         "Ao lado dos recursos, estão duas ações autônomas que a FGV adora: a revisão criminal, que desfaz a condenação já transitada "
         "em julgado, e o habeas corpus, que protege a liberdade de locomoção a qualquer tempo."],
-       [("Como usar este guia", "como-usar"), ("O peso do tema na prova", "peso"), ("O mapa dos recursos", "mapa")],
+       [("Como usar este guia", "como-usar"), ("Pequeno dicionário do recurso", "dic"), ("O peso do tema na prova", "peso"), ("O mapa dos recursos", "mapa")],
        "doc", "Introdução", "intro")
 
 H1("Como usar este guia", "como-usar", kicker="Introdução")
@@ -17,7 +17,8 @@ P("Cada tema segue a mesma ordem: a <b>ideia simples</b>, a <b>comparação do c
 callout("fim", ["É o <b>conceito para fechar</b>: uma ou duas frases que resumem o tema inteiro, para você ler de novo na véspera "
                 "e levar para a prova."])
 H3("As caixas do guia")
-desc = {"ana": "a comparação do cotidiano, com cada personagem entre aspas.",
+desc = {"pal": "os termos jurídicos traduzidos para o português do dia a dia, com exemplo.",
+        "ana": "a comparação do cotidiano, com cada personagem entre aspas.",
         "caso": "um caso fictício, no formato das questões da FGV.",
         "stf": "o julgado narrado: o conflito e o que o tribunal decidiu.",
         "fgv": "como o tema aparece na prova e a pegadinha mais comum.",
@@ -26,7 +27,7 @@ desc = {"ana": "a comparação do cotidiano, com cada personagem entre aspas.",
         "upd": "mudança recente na lei ou na jurisprudência.",
         "mem": "macetes, siglas e números para decorar.",
         "low": "conteúdo que a OAB quase não cobra, explicado de forma curta."}
-for k in ["ana", "caso", "stf", "fgv", "corr", "cor", "upd", "mem", "low"]:
+for k in ["pal", "ana", "caso", "stf", "fgv", "corr", "cor", "upd", "mem", "low"]:
     edge, bg, label = KIND[k]
     B('<font name="UI-SB" size="7.6" color="%s">%s</font>  —  %s' % (edge, sp(label), desc[k]))
 H3("A parte interativa")
@@ -34,6 +35,29 @@ B("O <b>sumário</b> e os itens de cada abertura de capítulo são clicáveis. O
 B("Cada capítulo termina com <b>flashcards</b> em forma de carta de baralho. Toque na carta para ver o verso, no fim do guia.")
 callout("key", ["Aviso honesto: os casos práticos são fictícios, criados para ensinar. Os julgados são reais e estão contados de forma "
                 "simplificada. Este guia é material de estudo e não substitui a leitura do CPP (arts. 574 a 667) e da LEP (art. 197)."])
+
+# ---------------------------------------------------------------------
+H1("Pequeno dicionário do recurso", "dic", kicker="Introdução · Para quem está vendo o processo penal pela primeira vez")
+P("Recursos têm vocabulário próprio, e muita questão erra o candidato só porque ele não entendeu uma palavra. Leia esta página "
+  "antes de começar e volte a ela sempre que um termo travar a leitura.", "lead")
+table([["Termo", "O que quer dizer", "Exemplo"],
+       ["<b>Sentença</b>", "A decisão do juiz que <b>resolve o caso</b>: condena ou absolve", "\"Condeno Pedro a 4 anos\""],
+       ["<b>Decisão interlocutória</b>", "Decisão <b>no meio do caminho</b>, que não encerra o processo", "Receber a denúncia; decretar uma prisão"],
+       ["<b>Acórdão</b>", "Decisão de um <b>tribunal</b>, tomada por vários julgadores (desembargadores ou ministros)", "\"Por 2 votos a 1, a turma mantém a condenação\""],
+       ["<b>Trânsito em julgado</b>", "Quando <b>não cabe mais nenhum recurso</b>: a decisão \"fecha\" e vira definitiva", "Passou o prazo e ninguém recorreu"],
+       ["<b>Preclusão</b>", "Perder a chance de fazer um ato porque o <b>momento passou</b>", "Apelar no 6º dia de um prazo de 5"],
+       ["<b>Interpor</b> / <b>razões</b>", "Interpor é <b>apresentar</b> o recurso; razões são o <b>texto com os argumentos</b>", "\"Apelo\" (interposição) e, depois, a petição explicando por quê"],
+       ["<b>Contrarrazões</b>", "A <b>resposta</b> da outra parte aos argumentos do recurso", "O MP responde à apelação da defesa"],
+       ["<b>Juízo a quo</b> / <b>ad quem</b>", "<b>A quo</b>: o juiz que decidiu. <b>Ad quem</b>: o tribunal que vai julgar o recurso", "Juiz da 1ª Vara Criminal → Tribunal de Justiça"],
+       ["<b>Conhecer</b> / <b>prover</b>", "Conhecer é <b>aceitar analisar</b> o recurso; prover é <b>dar razão</b> a quem recorreu", "\"Conheço do recurso e nego provimento\""],
+       ["<b>De ofício</b>", "Por <b>iniciativa do próprio juiz</b>, sem que ninguém tenha pedido", "O juiz manda soltar o preso ao ver a ilegalidade"],
+       ["<b>Pro reo</b> / <b>pro societate</b>", "A favor do <b>réu</b> / a favor da <b>acusação</b>", "A revisão criminal só existe pro reo"],
+       ["<b>Denúncia</b> / <b>queixa</b>", "A peça que <b>começa a ação penal</b>: denúncia, feita pelo MP; queixa, pela vítima (ação privada)", "Denúncia por roubo; queixa por calúnia"],
+       ["<b>Sucumbência</b>", "Ter <b>perdido</b> algo na decisão. É o que dá interesse para recorrer", "O réu condenado sucumbiu"],
+       ["<b>Impetrar</b> / <b>paciente</b>", "Impetrar é <b>pedir</b> o habeas corpus; paciente é a pessoa <b>presa ou ameaçada</b>", "A mãe impetra HC em favor do filho preso"]],
+      [0.22, 0.48, 0.30])
+callout("pal", ["Ao longo do guia, a caixa <b>EM PALAVRAS SIMPLES</b> repete essa tradução no ponto em que o termo aparece, sempre com um "
+                "exemplo. Se a regra técnica parecer difícil, leia primeiro essa caixa e só depois volte à regra."])
 
 # ---------------------------------------------------------------------
 H1("O peso do tema na prova", "peso", kicker="Introdução · Levantamento das 10 últimas provas")
