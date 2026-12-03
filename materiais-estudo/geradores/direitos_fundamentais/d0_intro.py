@@ -43,40 +43,40 @@ callout("key", ["Aviso honesto: os casos marcados como fictícios foram criados 
                 "contados de forma simplificada. Este guia é material de estudo e não substitui a leitura do art. 5º."])
 
 # ---------------------------------------------------------------------
-H1("O peso de cada tema na prova", "peso", kicker="Introdução · Conferência do seu mapa")
-P("Direito Constitucional tem, em média, <b>6 questões</b> na 1ª fase, e os <b>direitos fundamentais</b> costumam responder por "
-  "<b>1 a 2</b> delas em toda prova. Os temas que você listou estão certos e são, de fato, os mais cobrados. O quadro confere o "
-  "peso de cada um e acrescenta o que faltou.")
-table([["Tema", "Peso real", "Comentário"],
-       ["Remédios constitucionais (HC, MS, MI, HD, ação popular)", '<font color="#7A1E2A"><b>ALTÍSSIMA</b></font>', "O campeão. A FGV dá um caso e pergunta qual remédio cabe, quem pode propor e se precisa de advogado."],
-       ["Nacionalidade", '<font color="#7A1E2A"><b>ALTA</b></font>', "Natos, naturalizados, cargos privativos e perda. A EC 131/2023 mudou a perda."],
-       ["Inviolabilidade do domicílio e sigilos", '<font color="#7A1E2A"><b>ALTA</b></font>', "Dia × noite, flagrante, CPI e interceptação telefônica."],
-       ["Igualdade", '<font color="#7A1E2A"><b>ALTA</b></font>', "Ações afirmativas, concursos (idade, altura, tatuagem) e discriminação."],
-       ["Liberdades (expressão, religião, reunião, associação)", '<font color="#7A1E2A"><b>ALTA</b></font>', "Faltou no seu mapa. Reunião e associação caem muito, pela letra do art. 5º."],
-       ["Liberdade profissional", '<font color="#A9874F"><b>MÉDIA</b></font>', "Exame da OAB, jornalista, músico e anuidade de conselho."],
-       ["Saúde e direitos sociais", '<font color="#A9874F"><b>MÉDIA</b></font>', "Responsabilidade dos entes e medicamentos (Temas 6, 793 e 1.234)."],
-       ["Garantias penais e processuais", '<font color="#A9874F"><b>MÉDIA</b></font>', "Faltou no seu mapa. Júri, presunção de inocência, prisão civil, provas ilícitas."],
-       ["Teoria geral (eficácia, tratados, dimensões)", '<font color="#A9874F"><b>MÉDIA</b></font>', "Tratados de direitos humanos (§ 3º) e eficácia horizontal."]],
-      [0.4, 0.17, 0.43])
+H1("O peso de cada tema na prova", "peso", kicker="Introdução · Levantamento das 10 últimas provas")
+P("Para medir o peso de cada tema, foram lidas as <b>60 questões</b> de Direito Constitucional das <b>10 últimas provas</b> da 1ª fase, "
+  "do <b>38º ao 47º Exame</b> (julho de 2023 a setembro de 2026). A prova é a mesma no Brasil inteiro, e Constitucional tem <b>6 questões</b> "
+  "em toda prova.")
+B("<b>Direitos fundamentais</b> foram o tema central de <b>16 das 60</b> questões e apareceram nas <b>10 provas</b>: conte com 1 ou 2 por prova. "
+  "É o maior bloco de Constitucional, à frente de controle de constitucionalidade (10) e organização do Estado (9).")
+table([["Tema", "Questões", "Onde caiu", "Peso"],
+       ["Remédios constitucionais", "<b>3</b>", "39º (MI), 43º (ação popular), 46º (habeas data)", '<font color="#7A1E2A"><b>ALTA</b></font>'],
+       ["Saúde e direitos sociais", "<b>3</b>", "38º (educação), 40º (SUS), 44º (saúde)", '<font color="#7A1E2A"><b>ALTA</b></font>'],
+       ["Nacionalidade", "<b>2</b>", "45º (perda), 47º (extradição de naturalizado)", '<font color="#A9874F"><b>MÉDIA A ALTA</b></font>'],
+       ["Propriedade (requisição e desapropriação)", "<b>2</b>", "44º e 47º", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["Garantias (comunicação da prisão, direito adquirido)", "<b>2</b>", "38º e 41º", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["Domicílio e sigilos", "<b>1</b>", "43º (bombeiros sem consentimento)", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["Igualdade", "<b>1</b>", "45º (cotas na pós-graduação)", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["Liberdades (petição)", "<b>1</b>", "41º (taxa para o direito de petição)", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["Liberdade profissional", "<b>1</b>", "42º (músico e conselho)", '<font color="#A9874F"><b>MÉDIA</b></font>']],
+      [0.33, 0.12, 0.37, 0.18])
 callout("corr", [
-    "Seu mapa está certo, com três ajustes:",
-    "- <b>Faltaram as liberdades</b> do art. 5º (expressão, religião, reunião e associação) e as <b>garantias penais e processuais</b> "
-    "(júri, presunção de inocência, prisão civil). Estão nos Capítulos III e V.",
-    "- <b>\"Saúde\"</b> é cobrada dentro dos <b>direitos sociais</b> (art. 6º) e, quase sempre, pela jurisprudência do STF sobre "
-    "medicamentos. Ela aparece menos que os outros temas da lista.",
-    "- <b>\"Domicílio\"</b> anda junto com os <b>sigilos</b> (correspondência, dados, comunicações telefônicas) e com os limites "
-    "da <b>CPI</b>. Os três ficam no Capítulo IV.",
-    "Os <b>direitos políticos</b> (arts. 14 a 16) também estão no Título II, mas formam um tema próprio e ficaram de fora deste guia.",
-    "O peso vem da análise de provas recentes feita por cursos preparatórios, não de estatística oficial da FGV."])
-ill("Onde estão as questões de direitos fundamentais", 160, bars_fn([
-    ("Remédios constitucionais", 1.0, OX, "quase toda prova"),
-    ("Nacionalidade", 0.75, OX, "frequente"),
-    ("Domicílio e sigilos", 0.7, OX, "frequente"),
-    ("Igualdade e liberdades", 0.7, OX, "frequente"),
-    ("Saúde e direitos sociais", 0.45, GOLD_D, "reveza"),
-    ("Liberdade profissional", 0.4, GOLD_D, "reveza"),
-    ("Garantias e teoria geral", 0.45, HX("#8B8F97"), "reveza")], total=1.0),
-    caption="Estimativa a partir das provas recentes. Os três últimos grupos disputam a mesma vaga.")
+    "O levantamento confirma os <b>remédios</b> no topo, mas muda o resto:",
+    "- <b>Saúde e direitos sociais</b> empatou com os remédios e sobe para <b>alta</b>.",
+    "- <b>Domicílio, igualdade e liberdades</b> caíram uma vez cada nas 10 provas e descem para <b>média</b>. Continuam no guia, porque "
+    "a FGV gira entre eles.",
+    "- <b>Propriedade</b> (requisição administrativa e desapropriação, art. 5º, XXIV e XXV) caiu 2 vezes e <b>não tem capítulo</b> neste guia. "
+    "Leia os dois incisos na Constituição.",
+    "Os números vêm da leitura de cada questão (enunciado e alternativas) no acervo público das provas. A classificação por tema é deste guia, e não da FGV: uma questão que mistura dois temas foi contada só no tema central."])
+ill("Questões de direitos fundamentais nas 10 últimas provas (38º a 47º)", 168, bars_fn([
+    ("Remédios constitucionais", 1.0, OX, "3 questões"),
+    ("Saúde e direitos sociais", 1.0, OX, "3 questões"),
+    ("Nacionalidade", 2 / 3, GOLD_D, "2 questões"),
+    ("Propriedade", 2 / 3, GOLD_D, "2 questões"),
+    ("Garantias", 2 / 3, GOLD_D, "2 questões"),
+    ("Domicílio, igualdade, liberdades", 1 / 3, HX("#8B8F97"), "1 questão cada"),
+    ("Liberdade profissional", 1 / 3, HX("#8B8F97"), "1 questão")], total=1.0),
+    caption="Contagem das 60 questões de Constitucional do 38º ao 47º Exame; 16 foram de direitos fundamentais.")
 
 # ---------------------------------------------------------------------
 H1("O mapa do Título II", "mapa", kicker="Introdução · Onde está cada direito")

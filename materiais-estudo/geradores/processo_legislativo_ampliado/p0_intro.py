@@ -37,6 +37,15 @@ table([["Etiqueta", "O que significa", "Como estudar"],
        ['<font color="#A9874F"><b>INCIDÊNCIA MÉDIA</b></font>', "Cai de vez em quando.", "Entenda a ideia e a regra principal."],
        ['<font color="#8A8E96"><b>INCIDÊNCIA BAIXA</b></font>', "Quase não cai na 1ª fase.", "Leia uma vez e siga em frente."]],
       [0.26, 0.34, 0.40])
+callout("fgv", [
+    "<b>O que caiu nas 10 últimas provas (38º a 47º Exame).</b> A prova é a mesma no Brasil inteiro e tem 6 questões de Constitucional. "
+    "Das 60 questões dessas provas, <b>8</b> foram de processo legislativo, em <b>6 das 10</b> provas:",
+    "- <b>Iniciativa reservada</b>: 3 vezes (44º, 46º e 47º). Emenda que aumenta despesa em projeto do Presidente, projeto do Prefeito, "
+    "criação de varas pelo Tribunal.",
+    "- <b>PEC e controle preventivo</b>: 2 vezes (40º e 41º). Só o parlamentar impetra mandado de segurança contra PEC que fere cláusula pétrea.",
+    "- <b>Veto</b> (não há veto em PEC), <b>medida provisória</b> em matéria vedada e <b>urgência ou lei delegada</b>: 1 vez cada (42º, 47º e 40º).",
+    "Os números vêm da leitura das 60 questões de Constitucional do 38º ao 47º Exame no acervo público das provas. A classificação "
+    "por tema é deste guia, e não da FGV."])
 H3("As outras caixas")
 desc = {"key": "o ponto central do tema, a frase que você precisa levar para a prova.",
         "ex": "uma situação rápida que mostra a regra funcionando.",

@@ -12,7 +12,7 @@ opener("VI", "Capítulo VI", "Honorários<br/>advocatícios",
 
 # ---------------------------------------------------------------------
 H1("As três espécies", "c6-esp", kicker="Capítulo VI · EAOAB, art. 22")
-H2("Convencionados, arbitrados e de sucumbência", "c6-esp-a", "altissima")
+H2("Convencionados, arbitrados e de sucumbência", "c6-esp-a", "alta")
 P("A prestação de serviço profissional assegura ao advogado o direito aos honorários <b>convencionados</b>, aos fixados por "
   "<b>arbitramento judicial</b> e aos de <b>sucumbência</b> (art. 22).")
 table([["Espécie", "Quem paga", "Como nasce"],
@@ -40,14 +40,14 @@ conceito("Há três espécies: <b>contratuais</b> e <b>arbitrados</b>, pagos pel
 
 # ---------------------------------------------------------------------
 H1("O contrato e o pagamento", "c6-contr", kicker="Capítulo VI · EAOAB, art. 22, §§ 3º e 4º; CED, arts. 48 a 50")
-H2("Os três terços", "c6-contr-a", "altissima")
+H2("Os três terços", "c6-contr-a", "alta")
 P("Salvo estipulação em contrário, <b>1/3</b> dos honorários é devido no <b>início</b> do serviço, outro terço até a <b>decisão de primeira "
   "instância</b> e o restante no <b>final</b> (art. 22, § 3º).")
 ill("Quando se paga, se o contrato não disser nada", 118, steps([
     ("1/3 no início", "ao começar o serviço"),
     ("1/3 na sentença", "até a decisão de 1ª instância"),
     ("1/3 no final", "ao terminar o serviço")]))
-H2("O contrato juntado aos autos", "c6-contr-b", "altissima")
+H2("O contrato juntado aos autos", "c6-contr-b", "alta")
 P("Se o advogado juntar aos autos o seu <b>contrato de honorários</b> antes de expedir-se o mandado de levantamento ou o precatório, o juiz "
   "deve determinar que os honorários lhe sejam <b>pagos diretamente</b>, por dedução da quantia a ser recebida pelo cliente, salvo se este "
   "provar que já os pagou (art. 22, § 4º).")
@@ -64,7 +64,7 @@ B("É vedada a <b>diminuição</b> dos honorários contratados porque o litígio
   "extrajudicial (CED, art. 48, § 5º).")
 B("A <b>compensação</b> de créditos do cliente com os honorários só é admitida se o contrato a autorizar ou se houver autorização especial "
   "do cliente (CED, art. 48, § 2º).")
-H2("A cláusula quota litis", "c6-contr-d", "altissima")
+H2("A cláusula quota litis", "c6-contr-d", "alta")
 P("É o contrato em que o advogado recebe um <b>percentual do resultado</b> da causa (\"se ganharmos, fico com 30%\"). É permitido, com "
   "limites (CED, art. 50):")
 N(["Os honorários devem ser representados por <b>dinheiro</b> (pecúnia).",
@@ -78,7 +78,7 @@ conceito("Sem cláusula, paga-se em <b>três terços</b>: início, sentença e f
 
 # ---------------------------------------------------------------------
 H1("A sucumbência", "c6-suc", kicker="Capítulo VI · EAOAB, arts. 23 e 24")
-H2("Pertence ao advogado", "c6-suc-a", "altissima")
+H2("Pertence ao advogado", "c6-suc-a", "alta")
 P("Os honorários incluídos na condenação, por arbitramento ou sucumbência, <b>pertencem ao advogado</b>, que tem <b>direito autônomo</b> "
   "para executar a sentença nessa parte e pode pedir que o precatório seja expedido <b>em seu favor</b> (art. 23).")
 B("A execução dos honorários pode ser feita <b>nos mesmos autos</b> da ação, se o advogado preferir (art. 24, § 1º).")
@@ -97,7 +97,7 @@ conceito("A sucumbência é do <b>advogado</b>, não do cliente: ele a executa s
 
 # ---------------------------------------------------------------------
 H1("O acordo feito sem o advogado", "c6-acordo", kicker="Capítulo VI · EAOAB, art. 24, § 4º")
-H2("O acordo não prejudica os honorários", "c6-acordo-a", "altissima")
+H2("O acordo não prejudica os honorários", "c6-acordo-a", "alta")
 P("O acordo feito pelo cliente com a parte contrária, <b>salvo aquiescência do advogado</b>, não lhe prejudica os honorários, quer os "
   "<b>convencionados</b>, quer os concedidos por <b>sentença</b> (art. 24, § 4º).")
 callout("ana", [
@@ -115,11 +115,11 @@ conceito("O cliente pode fazer acordo sozinho com a parte contrária, mas, sem a
 
 # ---------------------------------------------------------------------
 H1("Como cobrar", "c6-cobr", kicker="Capítulo VI · EAOAB, arts. 24, 25 e 26; CED, arts. 52 a 54")
-H2("Título executivo e crédito privilegiado", "c6-cobr-a", "altissima")
+H2("Título executivo e crédito privilegiado", "c6-cobr-a", "alta")
 P("O ato judicial que fixar ou arbitrar honorários e o <b>contrato escrito</b> que os estipular são <b>títulos executivos</b> e constituem "
   "<b>crédito privilegiado</b> na falência, na concordata, na <b>recuperação judicial e extrajudicial</b>, no concurso de credores, na "
   "insolvência civil e na liquidação extrajudicial (art. 24, redação da Lei 15.472/2026).")
-H2("O que o advogado pode e não pode usar", "c6-cobr-b", "altissima")
+H2("O que o advogado pode e não pode usar", "c6-cobr-b", "alta")
 ill("Instrumentos de cobrança", 168, grid_fn(
     ["PODE?", "OBSERVAÇÃO"],
     [("Duplicata ou título mercantil", [False, "vedado (CED, art. 52)"]),
@@ -131,7 +131,7 @@ ill("Instrumentos de cobrança", 168, grid_fn(
 B("Para promover o <b>arbitramento ou a cobrança judicial</b> de honorários, o advogado deve <b>renunciar previamente</b> ao mandato que "
   "recebeu do cliente em débito (CED, art. 54).")
 B("O substabelecido <b>com reserva</b> de poderes não pode cobrar honorários sem a intervenção de quem lhe substabeleceu (EAOAB, art. 26).")
-H2("Prescrição: 5 anos", "c6-cobr-c", "altissima")
+H2("Prescrição: 5 anos", "c6-cobr-c", "alta")
 P("Prescreve em <b>5 anos</b> a ação de cobrança de honorários, contado o prazo (art. 25):")
 N(["Do <b>vencimento do contrato</b>, se houver.",
    "Do <b>trânsito em julgado</b> da decisão que os fixar.",

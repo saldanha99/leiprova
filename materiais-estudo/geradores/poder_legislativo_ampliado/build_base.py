@@ -275,6 +275,15 @@ table([["Etiqueta", "O que significa", "Como estudar"],
        ['<font color="#A9874F"><b>INCIDÊNCIA MÉDIA</b></font>', "Cai de vez em quando.", "Entenda a ideia e a regra principal."],
        ['<font color="#8A8E96"><b>INCIDÊNCIA BAIXA</b></font>', "Quase não cai na 1ª fase.", "Leia uma vez e siga em frente."]],
       [0.26, 0.34, 0.40])
+callout("fgv", [
+    "<b>O que caiu nas 10 últimas provas (38º a 47º Exame).</b> A prova é a mesma no Brasil inteiro e tem 6 questões de Constitucional. "
+    "Das 60 questões dessas provas, <b>4</b> foram de Poder Legislativo, em <b>4 das 10</b> provas (o processo legislativo, guia nº 02, teve outras 8):",
+    "- <b>Imunidades do deputado estadual</b> (38º) e <b>subsídio do deputado estadual</b>, limitado a 75% do federal (42º).",
+    "- <b>Comissão que convoca Ministro de Estado</b> (43º).",
+    "- <b>Tribunal de Contas</b>: a decisão que imputa débito é título executivo (46º).",
+    "Ou seja: o tema reveza com outros na prova. Priorize imunidades, comissões e Tribunal de Contas.",
+    "Os números vêm da leitura das 60 questões de Constitucional do 38º ao 47º Exame no acervo público das provas. A classificação "
+    "por tema é deste guia, e não da FGV."])
 H3("As caixas de leitura")
 desc = {"key": "o conceito que você precisa entender primeiro.",
         "ex": "uma situação concreta que mostra a regra funcionando.",

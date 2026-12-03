@@ -44,39 +44,46 @@ callout("key", ["Aviso honesto: os casos práticos e os nomes dos advogados são
                 "Estatuto e do Código de Ética."])
 
 # ---------------------------------------------------------------------
-H1("O peso de cada tema na prova", "peso", kicker="Introdução · Conferência do seu mapa")
-P("São <b>8 questões</b> de Ética em toda prova, e a distribuição se repete bastante. O quadro confere os temas que você listou e "
-  "mostra onde estão os pontos.")
-table([["Tema", "Peso real", "Comentário"],
-       ["Honorários", '<font color="#7A1E2A"><b>ALTÍSSIMA</b></font>', "Quase toda prova. Contrato, sucumbência, acordo sem o advogado, quota litis, prescrição."],
-       ["Prerrogativas (direitos do advogado)", '<font color="#7A1E2A"><b>ALTÍSSIMA</b></font>', "Busca no escritório, acesso aos autos e ao preso, prisão em flagrante, advogada gestante."],
-       ["Infrações e sanções disciplinares", '<font color="#7A1E2A"><b>ALTA</b></font>', "Qual sanção cabe: censura, suspensão ou exclusão. Prescrição e reabilitação."],
-       ["Inscrição, incompatibilidade e impedimento", '<font color="#7A1E2A"><b>ALTA</b></font>', "Quem pode advogar, contra quem, e quando a inscrição é cancelada ou licenciada."],
-       ["Sociedade de advogados e advogado empregado", '<font color="#7A1E2A"><b>ALTA</b></font>', "Unipessoal, sócios, responsabilidade, conflito de interesses, jornada."],
-       ["Publicidade, sigilo e deveres éticos", '<font color="#7A1E2A"><b>ALTA</b></font>', "Provimento 205/2021, captação de clientela, sigilo, pro bono."],
-       ["Atividade e mandato", '<font color="#A9874F"><b>MÉDIA</b></font>', "Atos privativos, procuração, renúncia (10 dias), urgência (15 dias)."],
-       ["Processo disciplinar", '<font color="#A9874F"><b>MÉDIA</b></font>', "Competência, sigilo, suspensão preventiva, recursos e prazos de 15 dias."],
-       ["Organização da OAB e eleições", '<font color="#A9874F"><b>MÉDIA</b></font>', "Órgãos, natureza jurídica (ADI 3026), eleições, quinto constitucional."]],
-      [0.37, 0.17, 0.46])
+H1("O peso de cada tema na prova", "peso", kicker="Introdução · Levantamento das 10 últimas provas")
+P("Para medir o peso de cada tema, foram lidas as <b>80 questões</b> de Ética das <b>10 últimas provas</b> da 1ª fase, do <b>38º ao "
+  "47º Exame</b> (julho de 2023 a setembro de 2026). A prova é a mesma no Brasil inteiro, e são <b>8 questões</b> de Ética em toda prova "
+  "(as de número 1 a 8).")
+table([["Tema", "Questões", "Provas", "Peso"],
+       ["Inscrição, incompatibilidade e impedimento", "<b>16</b>", "10 de 10", '<font color="#7A1E2A"><b>ALTÍSSIMA</b></font>'],
+       ["Publicidade, sigilo e deveres éticos", "<b>15</b>", "9 de 10", '<font color="#7A1E2A"><b>ALTÍSSIMA</b></font>'],
+       ["Prerrogativas (direitos do advogado)", "<b>12</b>", "9 de 10", '<font color="#7A1E2A"><b>ALTÍSSIMA</b></font>'],
+       ["Sociedade de advogados e advogado empregado", "<b>10</b>", "8 de 10", '<font color="#7A1E2A"><b>ALTA</b></font>'],
+       ["Atividade e mandato (atos privativos, procuração, urgência)", "<b>7</b>", "6 de 10", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["Honorários", "<b>6</b>", "6 de 10", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["Infrações e sanções (inclui reabilitação)", "<b>6</b>", "6 de 10", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["Processo disciplinar (inclui suspensão preventiva)", "<b>6</b>", "5 de 10", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["Organização da OAB, eleições e quinto", "<b>2</b>", "2 de 10", '<font color="#8A8E96"><b>BAIXA</b></font>']],
+      [0.5, 0.13, 0.15, 0.22])
+callout("fgv", [
+    "<b>Os assuntos que mais se repetiram:</b>",
+    "- <b>Incompatibilidade e impedimento de quem assume cargo</b> (deputado, prefeito, procurador-geral, tabelião, policial, diretor de "
+    "estatal): 8 vezes. É o tema número um da matéria.",
+    "- <b>Advogada gestante, lactante ou que deu à luz</b>: 4 vezes (38º, 40º, 45º e 46º).",
+    "- <b>Colaboração premiada contra o próprio cliente</b> e <b>dever de depor como testemunha</b>: 5 vezes, somando as duas.",
+    "- <b>Publicidade conjunta com outra profissão</b> (médico, contador, consultor, construtor): 4 vezes.",
+    "- <b>Suspensão preventiva</b> no processo disciplinar: 2 vezes (38º e 44º)."])
 callout("corr", [
-    "Seu mapa está completo. Três observações:",
-    "- O item <b>\"exigibilidade\"</b> da organização da OAB é, na prova, a <b>elegibilidade</b>: os requisitos para ser candidato nas "
-    "eleições da Ordem (art. 63, § 2º). Está no Capítulo VIII.",
-    "- <b>\"Lista constitucional\"</b> é a <b>lista sêxtupla do quinto constitucional</b> (art. 94 da Constituição), que a OAB elabora. "
-    "Também no Capítulo VIII.",
-    "- O <b>advogado empregado</b> mudou bastante com a Lei 14.365/2022 (jornada de 8 horas). Muitos materiais ainda trazem a regra "
-    "antiga de 4 horas; aqui está a regra atual.",
-    "O peso vem da análise de provas recentes feita por cursos preparatórios, não de estatística oficial da FGV."])
-ill("Onde estão as 8 questões de Ética", 168, bars_fn([
-    ("Honorários", 1.0, OX, "quase toda prova"),
-    ("Prerrogativas", 0.95, OX, "quase toda prova"),
-    ("Infrações e sanções", 0.8, OX, "frequente"),
-    ("Inscrição e incompatibilidade", 0.75, OX, "frequente"),
-    ("Sociedade e advogado empregado", 0.7, OX, "frequente"),
-    ("Publicidade, sigilo e deveres", 0.7, OX, "frequente"),
-    ("Mandato e processo disciplinar", 0.5, GOLD_D, "reveza"),
-    ("Organização da OAB", 0.45, GOLD_D, "reveza")], total=1.0),
-    caption="Estimativa a partir das provas recentes. Os dois últimos grupos disputam as vagas que sobram.")
+    "Aqui o levantamento <b>muda a ordem</b> da estimativa anterior:",
+    "- <b>Honorários</b> não é o campeão: caiu em 6 das 10 provas, uma vez em cada. Passa de altíssima para <b>média</b>.",
+    "- Os campeões são <b>inscrição, incompatibilidade e impedimento</b> (16) e <b>publicidade, sigilo e deveres</b> (15), seguidos das "
+    "<b>prerrogativas</b> (12).",
+    "- Somadas, as questões de <b>disciplina</b> (infrações, sanções e processo disciplinar) chegam a 12. Estude os dois capítulos juntos.",
+    "Os números vêm da leitura de cada questão (enunciado e alternativas) no acervo público das provas. A classificação por tema é deste guia, e não da FGV: uma questão que mistura dois temas foi contada só no tema central."])
+ill("Questões de Ética nas 10 últimas provas (38º a 47º)", 168, bars_fn([
+    ("Inscrição e incompatibilidade", 1.0, OX, "16 questões"),
+    ("Publicidade, sigilo e deveres", 15 / 16, OX, "15 questões"),
+    ("Prerrogativas", 12 / 16, OX, "12 questões"),
+    ("Sociedade e advogado empregado", 10 / 16, OX, "10 questões"),
+    ("Atividade e mandato", 7 / 16, GOLD_D, "7 questões"),
+    ("Honorários", 6 / 16, GOLD_D, "6 questões"),
+    ("Infrações e processo disciplinar", 12 / 16, GOLD_D, "6 + 6 questões"),
+    ("Organização da OAB", 2 / 16, HX("#8B8F97"), "2 questões")], total=1.0),
+    caption="Contagem das 80 questões do 38º ao 47º Exame, pelo tema central de cada uma.")
 
 # ---------------------------------------------------------------------
 H1("As normas da matéria", "mapa", kicker="Introdução · Onde está cada regra")

@@ -44,35 +44,36 @@ callout("key", ["Aviso honesto: leis e julgados mudam. Os casos marcados como fi
                 "substitui a leitura da CLT."])
 
 # ---------------------------------------------------------------------
-H1("O peso de cada tema na prova", "peso", kicker="Introdução · Conferência do seu mapa")
-P("Você acertou o número: <b>Processo do Trabalho tem 5 questões</b> na 1ª fase, separadas das 5 de Direito do Trabalho. "
-  "Também acertou os temas: os seis grupos que você listou cobrem praticamente tudo o que a FGV pergunta. O ajuste está na "
-  "<b>ordem</b>. Nas provas do 35º ao 45º Exame, o assunto que mais apareceu foi <b>recursos</b>, e não audiência.")
-table([["Tema do seu mapa", "Peso real", "Comentário"],
-       ["Recursos (RO, agravos, adesivo, preparo, cabimento, prazos)", '<font color="#7A1E2A"><b>ALTÍSSIMA</b></font>', "O campeão: cerca de 15 questões em 11 provas. Quase toda prova tem uma."],
-       ["Execução e liquidação (cálculos, preclusão, garantia, embargos, Fazenda)", '<font color="#7A1E2A"><b>ALTA</b></font>', "Cerca de 11 questões em 11 provas. Prazos de 48 horas, 5 e 8 dias."],
-       ["Competência e ritos (material, territorial, exceções, sumaríssimo)", '<font color="#7A1E2A"><b>ALTA</b></font>', "Cerca de 10 questões. A FGV adora perguntar se o caso é da Justiça do Trabalho."],
-       ["Audiência e prova (ausência, revelia, confissão, ônus, perícia, testemunha)", '<font color="#7A1E2A"><b>ALTA</b></font>', "Cerca de 9 questões. Arquivamento × revelia é a pegadinha clássica."],
-       ["Atos e despesas (custas, gratuidade, compensação, honorários, má-fé)", '<font color="#A9874F"><b>MÉDIA A ALTA</b></font>', "Cresceu depois da Reforma de 2017 e da ADI 5.766 (gratuidade)."],
-       ["Procedimentos e ações (acordo extrajudicial, MS, ação de cumprimento)", '<font color="#A9874F"><b>MÉDIA</b></font>', "Acordo extrajudicial é o mais cobrado. Inclua o inquérito para falta grave."]],
-      [0.42, 0.19, 0.39])
+H1("O peso de cada tema na prova", "peso", kicker="Introdução · Levantamento das 10 últimas provas")
+P("Para medir o peso de cada tema, foram lidas as <b>50 questões</b> de Processo do Trabalho das <b>10 últimas provas</b> da 1ª fase, "
+  "do <b>38º ao 47º Exame</b> (julho de 2023 a setembro de 2026). A prova é a mesma no Brasil inteiro, e a matéria tem <b>5 questões</b> "
+  "em toda prova, separadas das 5 de Direito do Trabalho.")
+table([["Tema", "Questões", "Provas", "Peso"],
+       ["Recursos (RO, adesivo, agravos, preparo, cabimento)", "<b>10</b>", "8 de 10", '<font color="#7A1E2A"><b>ALTÍSSIMA</b></font>'],
+       ["Atos e despesas (custas, gratuidade, honorários, má-fé, horários, prazos)", "<b>10</b>", "7 de 10", '<font color="#7A1E2A"><b>ALTA</b></font>'],
+       ["Execução e liquidação", "<b>9</b>", "7 de 10", '<font color="#7A1E2A"><b>ALTA</b></font>'],
+       ["Audiência e prova (ausências, ônus, perícia, testemunha)", "<b>9</b>", "7 de 10", '<font color="#7A1E2A"><b>ALTA</b></font>'],
+       ["Competência e ritos", "<b>7</b>", "5 de 10", '<font color="#A9874F"><b>MÉDIA A ALTA</b></font>'],
+       ["Procedimentos (acordo extrajudicial, MS, ação de cumprimento)", "<b>5</b>", "4 de 10", '<font color="#A9874F"><b>MÉDIA</b></font>']],
+      [0.5, 0.13, 0.15, 0.22])
+callout("fgv", [
+    "<b>Os assuntos que mais se repetiram:</b>",
+    "- <b>Recurso adesivo</b>: 4 vezes (39º, 42º, 46º e 47º). Cabe no processo do trabalho, no prazo das contrarrazões, e segue a sorte do principal.",
+    "- <b>Acordo extrajudicial</b>: 3 vezes (38º, 42º e 47º). Petição conjunta, advogados distintos, e o juiz não é obrigado a homologar.",
+    "- <b>Execução contra a Fazenda</b>: 2 vezes (39º e 43º). Sem garantia do juízo e com 30 dias para embargar.",
+    "- <b>Recurso no dissídio coletivo</b>: 2 vezes (38º e 45º). Recurso ordinário ao TST, em 8 dias."])
 callout("corr", [
-    "Seu mapa está certo nos temas. Três ajustes:",
-    "- <b>A ordem de prioridade</b>: recursos em primeiro lugar, execução em segundo, competência e audiência logo depois.",
-    "- <b>\"Atos e despesas\"</b> inclui também os <b>prazos processuais</b> (dias úteis, recesso) e o <b>jus postulandi</b> "
-    "(a parte pode litigar sem advogado, com limites). Os dois estão no Capítulo II.",
-    "- <b>Procedimentos</b>: além dos três que você citou, entram o <b>inquérito para apuração de falta grave</b> e, de forma curta, "
-    "a <b>ação rescisória</b> e o <b>dissídio coletivo</b>.",
-    "O peso vem da contagem de cursos preparatórios sobre as provas recentes, não de estatística oficial da FGV. Use-o para "
-    "decidir a ordem de estudo, não para pular temas."])
-ill("Onde estão as 5 questões, em média", 150, bars_fn([
-    ("Recursos", 1.0, OX, "≈ 15 em 11 provas"),
-    ("Execução e liquidação", 0.73, OX, "≈ 11"),
-    ("Competência e ritos", 0.67, OX, "≈ 10"),
-    ("Audiência e prova", 0.6, GOLD_D, "≈ 9"),
-    ("Despesas e honorários", 0.45, GOLD_D, "frequente"),
-    ("Procedimentos especiais", 0.35, HX("#8B8F97"), "reveza")], total=1.0),
-    caption="Contagem aproximada do 35º ao 45º Exame. As duas últimas linhas são estimativas.")
+    "O levantamento confirma a ordem do guia, com um ajuste: <b>atos e despesas</b> (custas, gratuidade, honorários periciais, má-fé, "
+    "horário dos atos) empatou com recursos e sobe para <b>alta</b>. Competência e ritos fica logo abaixo.",
+    "Os números vêm da leitura de cada questão (enunciado e alternativas) no acervo público das provas. A classificação por tema é deste guia, e não da FGV: uma questão que mistura dois temas foi contada só no tema central."])
+ill("Questões de Processo do Trabalho nas 10 últimas provas (38º a 47º)", 150, bars_fn([
+    ("Recursos", 1.0, OX, "10 questões"),
+    ("Atos e despesas", 1.0, OX, "10 questões"),
+    ("Execução e liquidação", 0.9, OX, "9 questões"),
+    ("Audiência e prova", 0.9, OX, "9 questões"),
+    ("Competência e ritos", 0.7, GOLD_D, "7 questões"),
+    ("Procedimentos especiais", 0.5, GOLD_D, "5 questões")], total=1.0),
+    caption="Contagem das 50 questões do 38º ao 47º Exame, pelo tema central de cada uma.")
 
 # ---------------------------------------------------------------------
 H1("As três ideias que explicam a matéria", "ideias", kicker="Introdução · O espírito do Processo do Trabalho")

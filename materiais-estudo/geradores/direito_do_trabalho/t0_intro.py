@@ -44,39 +44,42 @@ callout("key", ["Aviso honesto: leis e julgados mudam. Os casos marcados como fi
                 "e do TST são reais e estão contados de forma simplificada. Este guia é material de estudo e não substitui a leitura da CLT."])
 
 # ---------------------------------------------------------------------
-H1("O peso de cada tema na prova", "peso", kicker="Introdução · Conferência do seu mapa")
-P("Você acertou o ponto de partida: na 1ª fase, <b>Direito do Trabalho tem 5 questões</b> das 80 (e Processo do Trabalho tem "
-  "outras 5, que são uma disciplina separada). Com tão poucas questões, a FGV não consegue cobrar tudo em toda prova. Ela "
-  "<b>gira</b> entre os assuntos, mas alguns aparecem quase sempre. O quadro abaixo confere o peso que você deu a cada tema.")
-table([["Tema do seu mapa", "Peso real", "Comentário"],
-       ["Jornada e descanso (banco de horas, intervalos, férias, limites)", '<font color="#7A1E2A"><b>ALTÍSSIMA</b></font>', "O campeão da matéria. Quase toda prova tem ao menos uma questão de tempo de trabalho."],
-       ["Rescisão, aviso prévio, justa causa, verbas, quitação e FGTS", '<font color="#7A1E2A"><b>ALTA</b></font>', "Cai muito em forma de caso: \"quais verbas são devidas?\"."],
-       ["Contrato e modalidades (doméstico, temporário, teletrabalho, aprendiz, estagiário)", '<font color="#7A1E2A"><b>ALTA</b></font>', "Inclua aqui o <b>art. 3º</b> (quem é empregado), o <b>intermitente</b> e a <b>terceirização</b>, que faltaram no seu mapa."],
-       ["Proteção e estabilidade (gestante, menor, discriminação, garantias)", '<font color="#7A1E2A"><b>ALTA</b></font>', "Gestante e acidentado são os mais cobrados."],
-       ["Remuneração (equiparação, utilidade, substituição, descontos)", '<font color="#A9874F"><b>MÉDIA A ALTA</b></font>', "Equiparação e parcelas que não são salário caem com frequência."],
-       ["Responsabilidade (grupo econômico, sócio retirante)", '<font color="#A9874F"><b>MÉDIA</b></font>', "Junte aqui a terceirização e a sucessão de empregadores."],
-       ["Direito coletivo (negociação, normas coletivas, vigência)", '<font color="#A9874F"><b>MÉDIA</b></font>', "Negociado sobre o legislado (arts. 611-A e 611-B) é o ponto preferido."],
-       ["Suspensão, interrupção, licenças e acidente", '<font color="#A9874F"><b>MÉDIA</b></font>', "Costuma vir dentro de outra questão (férias, estabilidade, FGTS)."],
-       ["Prescrição (bienal, quinquenal, hipóteses particulares)", '<font color="#A9874F"><b>MÉDIA</b></font>', "Alterna com o Processo do Trabalho; a prescrição intercorrente é mais processual."]],
-      [0.40, 0.19, 0.41])
+H1("O peso de cada tema na prova", "peso", kicker="Introdução · Levantamento das 10 últimas provas")
+P("Para medir o peso de cada tema, foram lidas as <b>50 questões</b> de Direito do Trabalho das <b>10 últimas provas</b> da 1ª fase, "
+  "do <b>38º ao 47º Exame</b> (julho de 2023 a setembro de 2026). A prova é a mesma no Brasil inteiro, e a matéria tem <b>5 questões</b> "
+  "em toda prova. Com tão poucas questões, a FGV <b>gira</b> entre os assuntos.")
+table([["Tema", "Questões", "Provas", "Peso"],
+       ["Jornada e descanso (intervalos, férias, banco de horas, tempo à disposição)", "<b>9</b>", "6 de 10", '<font color="#7A1E2A"><b>ALTÍSSIMA</b></font>'],
+       ["Proteção e estabilidade (gestante, acidentado, menor, discriminação)", "<b>8</b>", "6 de 10", '<font color="#7A1E2A"><b>ALTA</b></font>'],
+       ["Rescisão, verbas, quitação e FGTS", "<b>7</b>", "5 de 10", '<font color="#7A1E2A"><b>ALTA</b></font>'],
+       ["Contrato e modalidades (doméstico, rural, estágio, teletrabalho, temporário)", "<b>6</b>", "5 de 10", '<font color="#7A1E2A"><b>ALTA</b></font>'],
+       ["Remuneração (equiparação, utilidades, substituição, descontos)", "<b>6</b>", "4 de 10", '<font color="#A9874F"><b>MÉDIA A ALTA</b></font>'],
+       ["Suspensão, interrupção e licenças", "<b>6</b>", "4 de 10", '<font color="#A9874F"><b>MÉDIA A ALTA</b></font>'],
+       ["Direito coletivo (negociado × legislado, vigência)", "<b>3</b>", "3 de 10", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["Prescrição", "<b>3</b>", "3 de 10", '<font color="#A9874F"><b>MÉDIA</b></font>'],
+       ["Responsabilidade (grupo econômico, sócio retirante)", "<b>2</b>", "2 de 10", '<font color="#8A8E96"><b>BAIXA A MÉDIA</b></font>']],
+      [0.5, 0.13, 0.15, 0.22])
+callout("fgv", [
+    "<b>Os assuntos que mais se repetiram:</b>",
+    "- <b>Gestante</b>: 3 vezes (estabilidade sem ciência do empregador, estagiária e aprendiz, afastamento da insalubridade).",
+    "- <b>Teletrabalho</b>: 3 vezes (40º, 41º e 45º), duas delas com estagiário ou aprendiz.",
+    "- <b>Equiparação salarial</b>: 2 vezes (46º e 47º), e mais uma no Processo do Trabalho (ônus da prova, 44º).",
+    "- <b>Intervalos</b>: 3 vezes (bancário, jornada até 6 horas, redução por norma coletiva)."])
 callout("corr", [
-    "Seu mapa está bom, com três ajustes:",
-    "- <b>Faltou a terceirização</b>, que a FGV cobra com frequência. Ela entra aqui em dois lugares: no capítulo do contrato (o que "
-    "é lícito) e no da responsabilidade (quem paga a conta).",
-    "- <b>Faltaram três temas que aparecem de vez em quando</b>: a alteração do contrato e a transferência do empregado, os adicionais "
-    "de insalubridade e periculosidade e o dano extrapatrimonial. Eles estão neste guia de forma curta.",
-    "- <b>\"Rescisão do FGTS\"</b> são, na verdade, dois assuntos ligados: a <b>rescisão do contrato</b> e o <b>FGTS</b> (multa de 40% e saque). "
-    "Os dois ficam juntos no Capítulo VI.",
-    "Um aviso sobre o peso: nenhum curso tem a estatística oficial da FGV. O peso acima vem da análise das provas recentes feita "
-    "por cursos preparatórios. Use-o para decidir a ordem de estudo, não para pular temas."])
-ill("Onde estão as 5 questões, em média", 150, bars_fn([
-    ("Jornada e descanso", 1.0, OX, "≈ 1 por prova"),
-    ("Contrato e modalidades", 0.8, OX, "quase sempre"),
-    ("Rescisão e FGTS", 0.8, OX, "quase sempre"),
-    ("Estabilidade e proteção", 0.7, GOLD_D, "frequente"),
-    ("Remuneração", 0.6, GOLD_D, "frequente"),
-    ("Coletivo · prescrição · responsabilidade", 0.6, HX("#8B8F97"), "revezam entre si")], total=1.0),
-    caption="Estimativa a partir das provas recentes. Os três últimos grupos costumam disputar a mesma vaga.")
+    "O levantamento confirma a jornada como campeã. Dois ajustes: <b>proteção e estabilidade</b> sobe para o segundo lugar, e "
+    "<b>suspensão e interrupção</b> (afastamentos, faltas justificadas, serviço militar, processo criminal) apareceu 6 vezes e sobe para "
+    "média a alta. Responsabilidade caiu para o fim da fila.",
+    "Os números vêm da leitura de cada questão (enunciado e alternativas) no acervo público das provas. A classificação por tema é deste guia, e não da FGV: uma questão que mistura dois temas foi contada só no tema central."])
+ill("Questões de Direito do Trabalho nas 10 últimas provas (38º a 47º)", 168, bars_fn([
+    ("Jornada e descanso", 1.0, OX, "9 questões"),
+    ("Proteção e estabilidade", 8 / 9, OX, "8 questões"),
+    ("Rescisão e FGTS", 7 / 9, OX, "7 questões"),
+    ("Contrato e modalidades", 6 / 9, OX, "6 questões"),
+    ("Remuneração", 6 / 9, GOLD_D, "6 questões"),
+    ("Suspensão e interrupção", 6 / 9, GOLD_D, "6 questões"),
+    ("Coletivo e prescrição", 6 / 9, HX("#8B8F97"), "3 + 3 questões"),
+    ("Responsabilidade", 2 / 9, HX("#8B8F97"), "2 questões")], total=1.0),
+    caption="Contagem das 50 questões do 38º ao 47º Exame, pelo tema central de cada uma.")
 
 # ---------------------------------------------------------------------
 H1("O que mudou em 2026 e não cai no 48º Exame", "mudou", kicker="Introdução · Leia antes de tudo")
