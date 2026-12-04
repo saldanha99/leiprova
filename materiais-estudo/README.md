@@ -19,6 +19,7 @@ Esta pasta **não entra no build nem na imagem Docker** da aplicação (veja `.d
 | 07 | Ética Profissional (101 p.) | `guias/07 - ...` | `geradores/etica_profissional/` |
 | 08 | Recursos no Processo Penal (79 p.) | `guias/08 - ...` | `geradores/recursos_processo_penal/` |
 | 09 | Juizados Especiais Criminais (63 p.) | `guias/09 - ...` | `geradores/juizados_especiais_criminais/` |
+| 10 | Direito do Consumidor (70 p.) | `guias/10 - ...` | `geradores/direito_consumidor/` |
 
 `geradores/lib.py`, `art.py`, `build.py` e `build_poder_legislativo.py` na raiz são o modelo original
 (nºs 02 e 03 na primeira edição).
