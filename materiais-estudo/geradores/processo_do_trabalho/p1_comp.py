@@ -20,6 +20,7 @@ callout("ana", [
     "- <b>\"Problemas do coração\"</b> são os conflitos que nascem do trabalho: salário, horas extras, acidente, dano moral no emprego.",
     "- <b>\"Um paciente com a perna quebrada\"</b> é, por exemplo, o servidor estatutário: ele também trabalha, mas a relação dele com "
     "o Estado é administrativa. Vai para outro hospital (a Justiça Comum), ainda que entre pela porta errada."])
+callout("pal", ["<b>Competência</b> é a \"fatia\" de casos que cada ramo da Justiça pode julgar. <b>Competência material</b> é a definida pelo <b>assunto</b>. A Justiça do Trabalho julga as ações oriundas da <b>relação de trabalho</b>. Exemplo: imagine que um advogado processe uma fábrica pedindo indenização pelo acidente que mutilou um operário: é da Justiça do Trabalho (Súmula Vinculante 22)."])
 H2("O que a Justiça do Trabalho julga (art. 114)", "c1-mat-b", "alta")
 table([["Inciso", "Ações", "Observação que cai"],
        ["I", "Ações da <b>relação de trabalho</b>, inclusive contra entes da Administração Pública <b>com empregados celetistas</b>",
@@ -58,6 +59,7 @@ callout("fgv", ["A pegadinha mais comum é trocar <b>trabalhador</b> por <b>serv
                 "o segundo, à Justiça Comum, federal ou estadual, conforme o ente."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["Atenção ao <b>quem</b> do processo. Contra o <b>empregador</b>, pela doença do trabalho: Justiça do Trabalho. Contra o <b>INSS</b>, pedindo o benefício acidentário: <b>Justiça Estadual</b>. Exemplo: o operário acidentado processa a fábrica na Vara do Trabalho e o INSS na Vara Cível."])
 H1("O que não é da Justiça do Trabalho", "c1-nao", kicker="Capítulo I · As exceções fixadas pelo STF")
 P("O STF interpretou o art. 114 de forma restritiva em vários casos. Esta lista é a fonte de muitas questões:")
 table([["Ação", "Justiça", "Fundamento"],
@@ -82,6 +84,7 @@ callout("upd", [
     "sendo da Justiça do Trabalho."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["Ficam <b>fora</b> da Justiça do Trabalho, segundo o STF: os <b>servidores estatutários</b> (concursados com regime próprio), os <b>crimes</b>, ainda que ligados ao trabalho, e a <b>complementação de aposentadoria</b> paga por entidade de previdência privada. Exemplo: o professor concursado do Estado que cobra uma gratificação processa na Justiça comum."])
 H1("Competência territorial", "c1-ter", kicker="Capítulo I · Art. 651 da CLT")
 H2("A regra: onde o trabalho foi prestado", "c1-ter-a", "alta")
 P("A ação trabalhista é proposta no <b>local da prestação dos serviços</b>, ainda que o empregado tenha sido contratado em outro "
@@ -106,6 +109,7 @@ callout("cor", [
     "Na 1ª fase, a FGV costuma cobrar a <b>letra do art. 651</b>."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Competência territorial</b> é a definida pelo <b>lugar</b>: em regra, onde o empregado <b>prestou o serviço</b>, mesmo que tenha sido contratado em outra cidade. Exemplo: contratado em São Paulo para trabalhar em Manaus, o empregado processa em Manaus."])
 H1("Exceções de incompetência, suspeição e impedimento", "c1-exc", kicker="Capítulo I · Arts. 799 a 802 da CLT")
 H2("A exceção de incompetência territorial", "c1-exc-a", "alta")
 P("A Reforma de 2017 criou um procedimento próprio para a exceção de incompetência territorial (art. 800). Ela é apresentada "
@@ -120,6 +124,7 @@ N(["O reclamado apresenta a exceção no prazo de <b>5 dias</b> a contar da noti
 callout("key", ["A incompetência <b>territorial</b> é <b>relativa</b>: só o réu pode alegá-la, por exceção, no prazo de 5 dias; se não "
                 "alegar, a competência se prorroga. A incompetência <b>material</b> é <b>absoluta</b>: pode ser alegada a qualquer tempo, "
                 "em preliminar de contestação, e o juiz deve reconhecê-la de ofício."])
+callout("pal", ["<b>Exceção</b> é a defesa que reclama de um problema <b>do processo</b>, e não do mérito. A de incompetência territorial é apresentada em <b>5 dias</b> da notificação, <b>antes da audiência</b>, e suspende o processo até ser decidida. Exemplo: a loja de Curitiba, processada em Londrina, alega que o empregado sempre trabalhou em Curitiba."])
 H2("A decisão sobre a exceção é recorrível?", "c1-exc-b", "alta")
 P("Em regra, <b>não de imediato</b>. É uma decisão interlocutória, e no processo do trabalho as interlocutórias só são impugnadas no "
   "recurso contra a decisão final (art. 799, § 2º, e art. 893, § 1º). Há, porém, uma exceção importante na Súmula 214 do TST:")
@@ -142,6 +147,7 @@ ill("Os três ritos lado a lado", 168, grid_fn(
      ("Ordinário", ["acima de 40 SM", "3 por parte", "admite", "admite", "todos"]),
      ("Inquérito (falta grave)", ["qualquer", "6 por parte", "admite", "admite", "todos"])], head_h=30),
     caption="O rito sumário é o da Lei 5.584/1970; o sumaríssimo, o dos arts. 852-A a 852-I da CLT.")
+callout("pal", ["<b>Rito</b> é o roteiro do processo, escolhido pelo <b>valor da causa</b>. <b>Sumário</b> (alçada): até <b>2 salários mínimos</b>. <b>Sumaríssimo</b>: até <b>40 salários mínimos</b>, salvo contra a Administração direta, autárquica e fundacional. <b>Ordinário</b>: acima disso. Exemplo: Ana pede R$ 20.000 de horas extras; o rito é sumaríssimo."])
 H2("O rito sumaríssimo", "c1-rito-b", "alta")
 P("É o rito mais cobrado. Vale para causas de <b>até 40 salários mínimos</b> (art. 852-A), com estas regras:")
 B("<b>Não se aplica</b> às causas em que for parte a <b>Administração Pública direta, autárquica e fundacional</b> (art. 852-A, "
@@ -159,6 +165,7 @@ B("<b>Recurso de revista</b> só por contrariedade a <b>súmula do TST</b>, a <b
 callout("fgv", ["Pegadinhas do sumaríssimo: (1) \"a reclamação contra autarquia de até 40 salários mínimos segue o sumaríssimo\": "
                 "<b>errado</b>, a Administração direta, autárquica e fundacional fica fora; (2) \"admite citação por edital\": "
                 "<b>errado</b>; (3) \"cada parte pode levar 3 testemunhas\": <b>errado</b>, são 2."])
+callout("pal", ["No <b>sumaríssimo</b>, o pedido precisa ser <b>certo e com valor</b>; não há citação <b>por edital</b>; a audiência é <b>única</b>; cada parte leva até <b>2 testemunhas</b>. Exemplo: se a empresa mudou de endereço e não é encontrada, o processo não pode seguir no sumaríssimo, e o juiz converte o rito."])
 H2("Os ritos sumário e ordinário", "c1-rito-c", "media")
 B("<b>Sumário (dissídio de alçada)</b>: causas de até <b>2 salários mínimos</b>. Da sentença <b>não cabe recurso</b>, salvo se versar "
   "sobre matéria <b>constitucional</b>, caso em que cabe recurso extraordinário (Lei 5.584/1970, art. 2º, §§ 3º e 4º; Súmula 640 do STF). "

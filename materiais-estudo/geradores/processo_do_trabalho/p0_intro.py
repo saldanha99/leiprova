@@ -5,7 +5,7 @@ opener("§", "Introdução", "Antes de abrir<br/>o dossiê",
         "o que acontece na audiência, quem prova o quê, como recorrer e como transformar a sentença em dinheiro.",
         "É uma matéria de prazos e de regras próprias. A FGV gosta de misturar a regra da CLT com a do CPC para ver se você "
         "sabe qual vale na Justiça do Trabalho."],
-       [("Como usar este guia", "como-usar"), ("O peso de cada tema na prova", "peso"),
+       [("Como usar este guia", "como-usar"), ("Pequeno dicionário do processo", "dic"), ("O peso de cada tema na prova", "peso"),
         ("As três ideias que explicam a matéria", "ideias")],
        "doc", "Introdução", "intro")
 
@@ -26,14 +26,15 @@ N(["<b>O conceito, em palavras simples</b>: o que é e para que serve.",
    "<b>O julgado narrado</b>, na caixa <b>O TST JÁ DECIDIU</b> ou <font name=\"UI-SB\" size=\"7.6\" color=\"#2F4858\">%s</font>." % sp("O STF JÁ DECIDIU"),
    "<b>As correntes</b>, na caixa <font name=\"UI-SB\" size=\"7.6\" color=\"#5E4B7A\">%s</font>, quando há divergência que a prova explora." % sp("CORRENTES DE ENTENDIMENTO")])
 H3("As outras caixas")
-desc = {"key": "o ponto central do tema, a frase que você leva para a prova.",
+desc = {"pal": "os termos jurídicos traduzidos para o português do dia a dia, com exemplo.",
+        "key": "o ponto central do tema, a frase que você leva para a prova.",
         "ex": "uma situação rápida que mostra a regra funcionando.",
         "fgv": "como o tema aparece na prova e a pegadinha mais comum.",
         "corr": "uma correção do seu mapa de estudo ou de um engano comum.",
         "upd": "mudança recente na lei ou na jurisprudência.",
         "mem": "macetes, siglas e números para decorar.",
         "low": "conteúdo que a OAB quase não cobra, explicado de forma curta."}
-for k in ["key", "ex", "fgv", "corr", "upd", "mem", "low"]:
+for k in ["pal", "key", "ex", "fgv", "corr", "upd", "mem", "low"]:
     edge, bg, label = KIND[k]
     B('<font name="UI-SB" size="7.6" color="%s">%s</font>  —  %s' % (edge, sp(label), desc[k]))
 H3("A parte interativa")
@@ -44,6 +45,29 @@ callout("key", ["Aviso honesto: leis e julgados mudam. Os casos marcados como fi
                 "substitui a leitura da CLT."])
 
 # ---------------------------------------------------------------------
+# ---------------------------------------------------------------------
+H1("Pequeno dicionário do processo", "dic", kicker="Introdução · Para quem está vendo o Processo do Trabalho pela primeira vez")
+P("O Processo do Trabalho tem vocabulário próprio, e muita questão derruba o candidato só porque ele não entendeu uma palavra. Leia esta "
+  "página antes de começar e volte a ela sempre que um termo travar a leitura.", "lead")
+table([["Termo", "O que quer dizer", "Exemplo"],
+       ["<b>Reclamação trabalhista</b>", "O nome da <b>ação</b> na Justiça do Trabalho", "Ana entra com reclamação pedindo horas extras"],
+       ["<b>Reclamante</b> / <b>reclamado</b>", "Quem <b>processa</b> / quem <b>é processado</b>", "Ana (reclamante) contra a Loja X (reclamada)"],
+       ["<b>Vara</b>, <b>TRT</b> e <b>TST</b>", "Primeira instância (juiz), segunda (Tribunal Regional) e o tribunal superior em Brasília", "Sentença da Vara, recurso ao TRT"],
+       ["<b>Rito</b>", "O <b>roteiro</b> que o processo segue, conforme o valor da causa", "Até 40 salários mínimos: sumaríssimo"],
+       ["<b>Jus postulandi</b>", "O direito de a parte atuar <b>sem advogado</b>", "Ana vai sozinha à Vara e faz a reclamação verbal"],
+       ["<b>Preposto</b>", "A pessoa que <b>representa a empresa</b> na audiência", "A gerente vai à audiência em nome da loja"],
+       ["<b>Revelia</b> / <b>confissão ficta</b>", "Revelia: o réu <b>não se defende</b>. Confissão ficta: os fatos do autor são <b>presumidos verdadeiros</b>", "A loja falta à audiência e perde as horas extras"],
+       ["<b>Ônus da prova</b>", "O encargo de <b>provar</b> o que se alega", "Ana prova as horas extras; a loja, o pagamento"],
+       ["<b>Sucumbência</b>", "<b>Perder</b> o pedido; quem perde paga honorários ao advogado da outra parte", "Perdeu o pedido de dano moral"],
+       ["<b>Custas</b> / <b>depósito recursal</b>", "Custas: taxa do processo (2%). Depósito: <b>dinheiro que a empresa deposita</b> para poder recorrer", "A loja deposita para apresentar recurso ordinário"],
+       ["<b>Deserção</b>", "O recurso <b>não é julgado</b> porque faltou pagar custas ou depósito", "A loja esqueceu o depósito: recurso deserto"],
+       ["<b>Preclusão</b>", "Perder a chance de fazer algo porque o <b>prazo passou</b>", "Não impugnou os cálculos em 8 dias"],
+       ["<b>Liquidação</b> / <b>execução</b>", "Liquidação: <b>calcular</b> quanto é devido. Execução: <b>cobrar à força</b>", "Conta de R$ 30.000; penhora da conta da loja"],
+       ["<b>Penhora</b>", "<b>Reservar bens</b> do devedor para pagar a dívida", "Bloqueio do dinheiro no banco"],
+       ["<b>Precatório</b> / <b>RPV</b>", "As formas de o <b>poder público</b> pagar condenações: fila anual / pagamento rápido do valor pequeno", "A Prefeitura paga por RPV em 60 dias"]],
+      [0.24, 0.46, 0.30])
+callout("pal", ["Ao longo do guia, a caixa <b>EM PALAVRAS SIMPLES</b> repete essa tradução no ponto em que o termo aparece, sempre com um "
+                "exemplo. Se a regra técnica parecer difícil, leia primeiro essa caixa e só depois volte à regra."])
 H1("O peso de cada tema na prova", "peso", kicker="Introdução · Levantamento das 10 últimas provas")
 P("Para medir o peso de cada tema, foram lidas as <b>50 questões</b> de Processo do Trabalho das <b>10 últimas provas</b> da 1ª fase, "
   "do <b>38º ao 47º Exame</b> (julho de 2023 a setembro de 2026). A prova é a mesma no Brasil inteiro, e a matéria tem <b>5 questões</b> "

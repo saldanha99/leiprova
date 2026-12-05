@@ -37,6 +37,7 @@ conceito("A OAB é <b>serviço público independente</b>, sui generis: não inte
          "presta contas ao <b>TCU</b> e tem imunidade tributária total.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["A OAB presta <b>serviço público</b>, mas é <b>independente</b>: não pertence à Administração Pública, não precisa fazer concurso para contratar e <b>não presta contas ao TCU</b> (STF). Seus bens, rendas e serviços têm <b>imunidade tributária</b>. Exemplo: o TCU não pode auditar as contas da OAB-SP."])
 H1("Os quatro órgãos", "c8-org", kicker="Capítulo VIII · EAOAB, arts. 45 e 51 a 62")
 H2("Quem tem personalidade jurídica", "c8-org-a", "altissima")
 table([["Órgão", "Personalidade jurídica própria?", "O essencial"],
@@ -51,6 +52,7 @@ callout("ana", [
     "- <b>\"As franquias estaduais\"</b> são os <b>Conselhos Seccionais</b>, com CNPJ próprio.",
     "- <b>\"As filiais de bairro\"</b> são as <b>Subseções</b>: funcionam sozinhas, mas sem CNPJ próprio.",
     "- <b>\"O plano de saúde dos funcionários\"</b> é a <b>Caixa de Assistência</b>, com CNPJ próprio."])
+callout("pal", ["Os órgãos da OAB são o <b>Conselho Federal</b>, os <b>Conselhos Seccionais</b> (um por Estado e no DF), as <b>Subseções</b> e as <b>Caixas de Assistência dos Advogados</b>. Têm <b>personalidade jurídica</b> o Conselho Federal, os Seccionais e as Caixas; as <b>Subseções não têm</b>: são partes do Seccional. Exemplo: a Subseção de Campinas não pode ser processada sozinha; processa-se a OAB-SP."])
 H2("Detalhes que caem", "c8-org-b", "alta")
 B("Os <b>ex-presidentes</b> do Conselho Federal são membros honorários vitalícios, <b>só com direito a voz</b> (art. 51). O mesmo vale para "
   "os ex-presidentes das Seccionais (art. 56, § 1º).")
@@ -69,6 +71,7 @@ conceito("São quatro órgãos: <b>Conselho Federal</b>, <b>Conselhos Seccionais
          "Subseção <b>não tem</b> personalidade jurídica própria. Subseção: 15 advogados; Caixa: mais de 1.500 inscritos.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["A <b>Caixa de Assistência</b> cuida da seguridade e do bem-estar dos advogados (convênios, auxílios) e recebe parte das anuidades. O <b>Conselho Federal</b> tem sede em Brasília e representa a advocacia em nível nacional. Exemplo: o advogado doente recebe auxílio da Caixa de Assistência do seu Estado."])
 H1("As eleições", "c8-elei", kicker="Capítulo VIII · EAOAB, arts. 63 a 67")
 H2("Quando e como", "c8-elei-a", "altissima")
 table([["Ponto", "Regra"],
@@ -85,6 +88,7 @@ B("Para registrar candidatura à presidência do Conselho Federal, é preciso o 
   "Salvo o candidato a Presidente, os demais integrantes da chapa devem ser conselheiros federais eleitos.")
 callout("upd", ["<b>Paridade de gênero e cotas raciais.</b> Por decisão do Conselho Federal (2020), as chapas devem ter <b>50% de "
                 "mulheres</b> e <b>30% de pessoas negras</b> (pretas e pardas), regra aplicada desde as eleições de 2021."])
+callout("pal", ["As eleições da OAB acontecem em <b>chapas</b>, com <b>voto obrigatório</b> dos advogados, e os mandatos duram <b>3 anos</b>. Exemplo: o advogado que não vota sem justificativa paga multa à OAB."])
 H2("Extinção do mandato", "c8-elei-b", "media")
 P("O mandato se extingue automaticamente, antes do término, quando (art. 66):")
 N(["Ocorrer <b>cancelamento</b> da inscrição ou <b>licenciamento</b> do profissional.",
@@ -94,6 +98,7 @@ conceito("Eleições na <b>segunda quinzena de novembro</b>, voto direto e <b>ob
          "partir de 1º de janeiro (conselheiros federais, 1º de fevereiro). A diretoria do Conselho Federal é eleita pelos conselheiros.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["O mandato na OAB <b>se extingue</b> antes do fim quando o eleito tem a inscrição <b>cancelada ou licenciada</b>, sofre <b>condenação disciplinar</b>, falta sem motivo a <b>3 reuniões</b> seguidas, entre outros casos. Exemplo: o conselheiro que assume um cargo incompatível perde o mandato."])
 H1("Elegibilidade: quem pode ser candidato", "c8-cand", kicker="Capítulo VIII · EAOAB, art. 63, § 2º")
 H2("Os requisitos do candidato", "c8-cand-a", "altissima")
 N(["Comprovar <b>situação regular</b> perante a OAB (estar em dia).",
@@ -112,6 +117,7 @@ conceito("Para ser candidato: estar em dia, <b>não ocupar cargo em comissão</b
          "advogar há <b>mais de 3 anos</b> (conselheiro seccional e de Subseção) ou <b>mais de 5 anos</b> (os demais cargos).")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Para ser <b>candidato</b> na OAB: estar regularmente inscrito e <b>em dia com as anuidades</b>; não ocupar cargo <b>exonerável ad nutum</b> (de livre nomeação); <b>não ter condenação disciplinar</b>, salvo reabilitação; e ter tempo mínimo de <b>exercício efetivo</b> da advocacia. Exemplo: o advogado que deve anuidades não pode registrar candidatura."])
 H1("O quinto constitucional", "c8-quinto", kicker="Capítulo VIII · CF, arts. 94 e 104; EAOAB, arts. 54, XIII, e 58, XIV")
 H2("A lista sêxtupla", "c8-quinto-a", "altissima")
 P("Um <b>quinto</b> dos lugares dos <b>Tribunais Regionais Federais</b>, dos <b>Tribunais de Justiça</b> dos Estados e do DF é composto de membros do "
@@ -138,6 +144,7 @@ callout("fgv", ["Pegadinha: a <b>Justiça Eleitoral</b> não tem quinto constitu
 conceito("No quinto constitucional, a OAB indica <b>6 advogados</b> com mais de <b>10 anos</b> de efetiva atividade, o tribunal reduz a <b>3</b> "
          "e o Executivo escolhe <b>1 em 20 dias</b>. Membros de órgãos da OAB não podem entrar na lista.")
 
+callout("pal", ["<b>Quinto constitucional</b>: <b>1/5</b> das vagas de alguns tribunais é de <b>advogados</b> e membros do <b>MP</b>. A OAB forma uma <b>lista sêxtupla</b> (6 nomes) de advogados com mais de <b>10 anos</b> de atividade, notório saber jurídico e reputação ilibada; o tribunal reduz para uma <b>lista tríplice</b>; o <b>chefe do Executivo</b> escolhe um em 20 dias. Exemplo: a advogada escolhida pelo Governador vira desembargadora do TJ."])
 flashcards("fc8", [
     ("A OAB integra a Administração Pública indireta?",
      "<b>Não</b>. É serviço público independente, sui generis, sem concurso público (ADI 3026)."),

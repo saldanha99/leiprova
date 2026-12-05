@@ -36,6 +36,11 @@ conceito("Ninguém pode ser impedido de ir ao Judiciário, a lei nova respeita o
          "julgada, e todo processo, judicial ou administrativo, exige <b>contraditório</b>, <b>ampla defesa</b> e provas <b>lícitas</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["- <b>Inafastabilidade</b>: a lei não pode impedir ninguém de ir ao Judiciário.",
+    "- <b>Juiz natural</b>: o juiz é definido antes do fato; não se cria tribunal para um caso.",
+    "- <b>Provas ilícitas</b>: obtidas violando direitos, não valem no processo.",
+    "- <b>Coisa julgada, direito adquirido e ato jurídico perfeito</b>: a lei nova não os atinge.",
+    "Exemplo: a confissão obtida com tortura não pode ser usada contra o réu."])
 H1("Tribunal do júri", "c5-juri", kicker="Capítulo V · Art. 5º, XXXVIII")
 H2("Os quatro princípios", "c5-juri-a", "alta")
 P("É reconhecida a instituição do júri, com a organização que lhe der a lei, assegurados:")
@@ -55,6 +60,7 @@ conceito("O júri julga os <b>crimes dolosos contra a vida</b>, com plenitude de
          "veredictos</b>; por isso, a pena imposta pelo júri pode ser executada imediatamente.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["O <b>júri</b> é o julgamento feito por <b>7 cidadãos comuns</b> (jurados), nos crimes <b>dolosos contra a vida</b>. Princípios: <b>plenitude de defesa</b> (mais que ampla: vale até argumento emocional), <b>sigilo das votações</b>, <b>soberania dos veredictos</b> (o tribunal não muda o mérito da decisão) e a <b>competência</b> mínima para esses crimes. Exemplo: o homicídio vai a júri; o latrocínio, que é crime contra o patrimônio, não."])
 H1("Crimes inafiançáveis e imprescritíveis", "c5-crim", kicker="Capítulo V · Art. 5º, XLII a XLIV")
 H2("O quadro que a FGV adora", "c5-crim-a", "alta")
 ill("Inafiançável, imprescritível, sem graça e anistia", 140, grid_fn(
@@ -73,6 +79,7 @@ conceito("Só dois crimes são <b>imprescritíveis</b>: racismo e ação de grup
          "terrorismo e hediondos são <b>inafiançáveis</b> e <b>sem graça ou anistia</b>, mas prescrevem.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Inafiançável</b>: a lei não permite pagar fiança para responder solto. <b>Imprescritível</b>: pode ser punido a qualquer tempo. Só <b>dois</b> crimes são imprescritíveis: <b>racismo</b> e <b>ação de grupos armados</b> contra a ordem constitucional. <b>Tortura, tráfico, terrorismo e hediondos</b> são inafiançáveis e sem graça ou anistia, mas <b>prescrevem</b>. Exemplo: a injúria racial, equiparada ao racismo, pode ser punida 30 anos depois."])
 H1("Penas, prisão e presunção de inocência", "c5-pena", kicker="Capítulo V · Art. 5º, XXXIX, XL, XLV a L, LVII, LXI a LXVII")
 H2("As regras sobre penas", "c5-pena-a", "media")
 B("Não há crime sem lei <b>anterior</b> que o defina, nem pena sem prévia cominação legal (XXXIX). A lei penal <b>não retroage</b>, "
@@ -82,6 +89,7 @@ B("Nenhuma pena passará da pessoa do condenado; a obrigação de reparar o dano
 B("Não haverá penas: de <b>morte</b>, salvo em caso de <b>guerra declarada</b>; de caráter <b>perpétuo</b>; de <b>trabalhos forçados</b>; "
   "de <b>banimento</b>; e <b>cruéis</b> (XLVII).")
 B("Às presidiárias são asseguradas condições para que possam permanecer com seus filhos durante a <b>amamentação</b> (L).")
+callout("pal", ["São proibidas as penas de <b>morte</b> (salvo guerra declarada), de caráter <b>perpétuo</b>, de <b>trabalhos forçados</b>, de <b>banimento</b> e as <b>cruéis</b>. A única <b>prisão civil</b> (por dívida) admitida é a do <b>devedor de pensão alimentícia</b>; a do depositário infiel foi afastada (Súmula Vinculante 25)."])
 H2("Prisão e presunção de inocência", "c5-pena-b", "alta")
 B("Ninguém será considerado culpado até o <b>trânsito em julgado</b> de sentença penal condenatória (LVII).")
 B("Ninguém será preso senão em <b>flagrante</b> ou por ordem escrita e fundamentada de <b>autoridade judiciária</b>, salvo transgressão "
@@ -100,6 +108,7 @@ conceito("A pena precisa de lei anterior e só retroage para beneficiar. Ningué
          "execução imediata no júri. A única prisão civil possível é a do <b>devedor de alimentos</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Presunção de inocência</b>: ninguém é considerado culpado antes do <b>trânsito em julgado</b>. Por isso, a pena só começa a ser cumprida depois do último recurso (STF, ADCs 43, 44 e 54); antes disso, só cabe prisão cautelar, como a preventiva. Exceção: a condenação pelo <b>júri</b> pode ser executada de imediato (STF, Tema 1.068). Exemplo: condenado pelo juiz singular, o réu recorre em liberdade."])
 H1("Extradição", "c5-ext", kicker="Capítulo V · Art. 5º, LI e LII")
 H2("Quem pode ser extraditado", "c5-ext-a", "alta")
 table([["Pessoa", "Pode ser extraditada?"],
@@ -114,6 +123,7 @@ B("A extradição depende de autorização do <b>STF</b> (art. 102, I, \"g\"), m
 conceito("O brasileiro <b>nato nunca</b> é extraditado; o <b>naturalizado</b>, só por crime comum anterior à naturalização ou por "
          "tráfico de drogas a qualquer tempo; o <b>estrangeiro</b>, nunca por crime político ou de opinião.")
 
+callout("pal", ["<b>Extradição</b> é entregar alguém a outro país que o processa ou condenou. O brasileiro <b>nato</b> nunca é extraditado. O <b>naturalizado</b>, só por crime comum cometido <b>antes</b> da naturalização ou por <b>tráfico de drogas</b> comprovado, a qualquer tempo. O <b>estrangeiro</b> não é extraditado por crime <b>político ou de opinião</b>. Exemplo: o italiano naturalizado brasileiro em 2020 pode ser extraditado por um roubo cometido na Itália em 2015."])
 flashcards("fc5", [
     ("É preciso esgotar a via administrativa antes de ir ao Judiciário?",
      "Em regra, <b>não</b>. Exceções: Justiça Desportiva e <i>habeas data</i>."),

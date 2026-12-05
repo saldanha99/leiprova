@@ -29,6 +29,7 @@ conceito("\"Casa\" é todo espaço <b>privado</b> onde a pessoa mora ou trabalha
          "hotel ocupado, o escritório, o consultório.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Casa</b>, para a Constituição, é qualquer espaço <b>fechado e ocupado</b> por alguém para morar ou trabalhar, onde o público não entra livremente. Exemplo: o quarto de hotel ocupado, o escritório do advogado e o consultório são \"casa\"; o saguão do hotel, não."])
 H1("Quando se pode entrar sem consentimento", "c4-ent", kicker="Capítulo IV · As quatro exceções")
 H2("Dia e noite", "c4-ent-a", "altissima")
 P("É o ponto mais cobrado do tema. Das quatro exceções, três valem <b>a qualquer hora</b>; só a ordem judicial está limitada ao <b>dia</b>.")
@@ -46,6 +47,7 @@ B("<b>O que é \"dia\"?</b> A Constituição não diz. A doutrina tradicional us
 B("Mandado cumprido de dia pode <b>continuar à noite</b>, se a diligência começou durante o dia.")
 B("A ordem precisa ser <b>judicial</b>: delegado, promotor, CPI ou autoridade administrativa não podem determinar a entrada "
   "(<b>cláusula de reserva de jurisdição</b>).")
+callout("pal", ["Sem o consentimento do morador, só se entra: em <b>flagrante delito</b>, em <b>desastre</b> ou para <b>prestar socorro</b>, a qualquer hora; ou por <b>ordem judicial</b>, só <b>durante o dia</b>. Exemplo: com mandado de busca, a polícia chega às 23h; precisa esperar o amanhecer."])
 H2("O flagrante e as fundadas razões", "c4-ent-b", "alta")
 callout("stf", [
     "<b>RE 603.616, Tema 280 (2015): a entrada sem mandado por suspeita de tráfico.</b> Policiais entraram numa casa sem mandado, à "
@@ -65,6 +67,7 @@ conceito("A casa só pode ser invadida sem consentimento em <b>flagrante, desast
          "judicial, de dia</b>. No flagrante, a polícia precisa de <b>fundadas razões</b> prévias, justificadas depois.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Fundadas razões</b> são indícios concretos, explicados depois por escrito, de que há um crime acontecendo dentro da casa (STF, Tema 280). Uma denúncia anônima ou o nervosismo do morador, sozinhos, não bastam. Exemplo: o policial que entra só porque o suspeito correu para dentro de casa produz prova ilícita."])
 H1("Intimidade, vida privada e proteção de dados", "c4-int", kicker="Capítulo IV · Art. 5º, X e LXXIX")
 H2("O direito de ser deixado em paz", "c4-int-a", "media")
 B("São invioláveis a <b>intimidade</b>, a <b>vida privada</b>, a <b>honra</b> e a <b>imagem</b> das pessoas, assegurado o direito a "
@@ -79,6 +82,7 @@ conceito("Intimidade, vida privada, honra e imagem são invioláveis, e a sua vi
          "<b>proteção de dados pessoais</b> é direito fundamental expresso.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Intimidade</b> é o círculo mais fechado (segredos, saúde, sexualidade); <b>vida privada</b> é o círculo das relações familiares e de amizade. A <b>proteção de dados pessoais</b> virou direito fundamental expresso (art. 5º, LXXIX). Exemplo: a farmácia que vende a lista dos remédios comprados por cada cliente viola esse direito."])
 H1("Os sigilos e a interceptação telefônica", "c4-sig", kicker="Capítulo IV · Art. 5º, XII")
 H2("A regra e a única exceção expressa", "c4-sig-a", "altissima")
 P("\"É inviolável o sigilo da <b>correspondência</b> e das <b>comunicações telegráficas</b>, de <b>dados</b> e das <b>comunicações "
@@ -95,6 +99,7 @@ B("<b>Gravação</b> de conversa feita por um dos interlocutores, sem conhecimen
   "porque não há terceiro interceptando. Interceptação é a captação feita por <b>terceiro</b>.")
 B("O sigilo de correspondência também não é absoluto: o STF admite a interceptação da correspondência de <b>presos</b> pela "
   "administração penitenciária, em casos excepcionais, por razões de segurança.")
+callout("pal", ["<b>Interceptação</b> é ouvir a conversa <b>enquanto</b> ela acontece, sem que os interlocutores saibam. Só pode haver com <b>ordem judicial</b>, nas hipóteses da <b>lei</b>, para <b>investigação criminal ou processo penal</b>. Exemplo: o juiz não pode autorizar grampo para descobrir bens numa ação de divórcio; pode numa investigação de tráfico."])
 H2("Sigilo bancário e fiscal", "c4-sig-b", "alta")
 table([["Quem", "Pode quebrar o sigilo bancário?", "Base"],
        ["<b>Juiz</b>", "Sim", "LC 105/2001"],
@@ -108,6 +113,7 @@ conceito("Os sigilos são a regra. A <b>interceptação telefônica</b> é a exc
          "transferido ao fisco.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Sigilo bancário</b> protege os dados da conta; <b>sigilo fiscal</b>, as informações dadas à Receita. A <b>Receita Federal</b> pode obter dados bancários <b>sem ordem judicial</b> (STF); a <b>CPI</b> pode quebrar os sigilos por decisão fundamentada; a <b>polícia</b> e o <b>MP</b> precisam, em regra, de ordem judicial. Exemplo: o delegado pede ao juiz a quebra do sigilo bancário do suspeito."])
 H1("O que a CPI pode e não pode fazer", "c4-cpi", kicker="Capítulo IV · Art. 58, § 3º, e reserva de jurisdição")
 H2("Poderes de investigação, não de julgamento", "c4-cpi-a", "alta")
 P("A CPI tem \"poderes de investigação próprios das autoridades judiciais\" (art. 58, § 3º). Mas há atos que a Constituição reserva "

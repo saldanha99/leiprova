@@ -18,6 +18,7 @@ callout("mem", [
     "A lista cresceu por emendas: <b>moradia</b> (EC 26/2000), <b>alimentação</b> (EC 64/2010) e <b>transporte</b> (EC 90/2015).",
     "Desde a EC 114/2021, o parágrafo único do art. 6º garante a todo brasileiro em situação de vulnerabilidade social o direito a uma "
     "<b>renda básica familiar</b>, garantida pelo poder público em programa permanente de transferência de renda."])
+callout("pal", ["<b>Direitos sociais</b> (art. 6º) são os que exigem uma <b>prestação</b> do Estado: educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência, proteção à maternidade e à infância, assistência aos desamparados. Exemplo: o direito à saúde se concretiza quando o SUS fornece o tratamento."])
 H2("Reserva do possível, mínimo existencial e vedação do retrocesso", "c7-soc-b", "alta")
 table([["Conceito", "O que significa", "Quem costuma invocar"],
        ["<b>Reserva do possível</b>", "O Estado só pode cumprir os direitos sociais dentro dos <b>recursos disponíveis</b>; os recursos são finitos e "
@@ -43,6 +44,10 @@ conceito("Os direitos sociais exigem prestações do Estado, limitadas pela <b>r
          "<b>mínimo existencial</b>. O Judiciário pode intervir em políticas públicas em caso de omissão grave, fixando metas e exigindo um plano.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["- <b>Reserva do possível</b>: o Estado só pode fazer o que o orçamento permite.",
+    "- <b>Mínimo existencial</b>: mesmo sem dinheiro, o Estado não pode negar o <b>básico</b> para uma vida digna.",
+    "- <b>Vedação do retrocesso</b>: o direito social já conquistado não pode ser simplesmente suprimido.",
+    "Exemplo: o Município alega falta de verba para a creche; o STF entende que a vaga em creche integra o mínimo existencial."])
 H1("O direito à saúde e o SUS", "c7-sus", kicker="Capítulo VII · Arts. 196 a 200")
 H2("Direito de todos, dever do Estado", "c7-sus-a", "alta")
 P("A saúde é <b>direito de todos e dever do Estado</b>, garantido mediante políticas sociais e econômicas que visem à redução do risco "
@@ -68,6 +73,7 @@ conceito("A saúde é direito de todos e dever do Estado, com acesso <b>universa
          "<b>solidariamente</b>: o cidadão escolhe quem processar, e os entes acertam as contas entre si.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Responsabilidade solidária</b> dos entes: União, Estados e Municípios respondem <b>juntos</b> pela saúde; o cidadão pode processar qualquer um deles, e o juiz direciona o cumprimento conforme as regras de repartição do SUS (STF, Tema 793). Exemplo: imagine que um advogado processe o Estado e o Município pedindo uma cirurgia urgente."])
 H1("Medicamentos na Justiça", "c7-med", kicker="Capítulo VII · Temas 6, 500 e 1.234 e Súmulas Vinculantes 60 e 61")
 H2("Três situações, três regras", "c7-med-a", "alta")
 P("A pergunta é sempre a mesma: o juiz pode obrigar o SUS a fornecer um remédio? A resposta depende da situação do medicamento:")
@@ -75,6 +81,7 @@ ill("O caminho de um pedido de remédio", 152, flow_fn([
     ("Registrado e no SUS", "está nas listas do SUS: deve ser fornecido; recusa é ilegal", False),
     ("Registrado, fora do SUS", "regra: não. Exceção: requisitos cumulativos do Tema 6 (SV 61)", False),
     ("Sem registro na Anvisa", "regra: não. Exceção: mora da Anvisa e registro no exterior (Tema 500)", True)]))
+callout("pal", ["<b>Registro na Anvisa</b> é a autorização para o remédio ser vendido no Brasil. <b>Incorporação ao SUS</b> é a decisão de oferecê-lo de graça na rede pública. São três situações: <b>incorporado</b> (o SUS fornece), <b>registrado mas não incorporado</b> (só em casos excepcionais) e <b>sem registro</b> (em regra, não)."])
 H2("Registrado na Anvisa, mas não incorporado ao SUS", "c7-med-b", "alta")
 callout("stf", [
     "<b>RE 566.471, Tema 6 (2024), e Súmula Vinculante 61: o remédio fora das listas.</b> Uma paciente pedia ao Estado do Rio Grande do "
@@ -105,6 +112,7 @@ conceito("Medicamento nas listas do SUS deve ser fornecido. Fora das listas, só
          "(Tema 6). Sem registro na Anvisa, a regra é a negativa, e o <b>experimental</b> nunca é fornecido (Tema 500).")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Pelos Temas 6, 500 e 1.234 do STF, quem pede remédio fora da lista do SUS precisa provar, entre outros pontos, que <b>não pode pagar</b>, que o remédio é <b>imprescindível</b> e que <b>não há substituto</b> no SUS. Os pedidos de remédio sem registro na Anvisa vão contra a <b>União</b>, na Justiça Federal. Exemplo: o paciente com doença rara apresenta laudo médico mostrando que nenhum remédio do SUS funciona para ele."])
 H1("Educação e outras prestações", "c7-edu", kicker="Capítulo VII · Arts. 205 a 208")
 H2("Creche e pré-escola", "c7-edu-a", "media")
 callout("stf", [
@@ -120,6 +128,7 @@ B("É inconstitucional a cobrança de <b>taxa de matrícula</b> nas universidade
 conceito("A educação básica, da creche ao ensino médio, é <b>direito público subjetivo</b>: a criança pode exigir a vaga na Justiça, e "
          "o Estado não pode alegar falta de recursos para negá-la.")
 
+callout("pal", ["A educação infantil em <b>creche e pré-escola</b> (crianças até 5 anos) é dever do Estado, e o Judiciário pode <b>obrigar</b> o Município a oferecer a vaga (STF, Tema 548). Exemplo: a mãe que trabalha não encontra vaga na creche municipal; o advogado entra com ação e o juiz manda matricular a criança."])
 flashcards("fc7", [
     ("Quais direitos sociais foram incluídos no art. 6º por emenda?",
      "<b>Moradia</b> (EC 26/2000), <b>alimentação</b> (EC 64/2010) e <b>transporte</b> (EC 90/2015)."),

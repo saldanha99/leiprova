@@ -27,6 +27,7 @@ callout("ana", [
 callout("mem", ["<b>Interrupção = \"I\" de \"Inclui o salário\"</b>. <b>Suspensão = \"S\" de \"Sem salário\"</b>."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["Na <b>interrupção</b>, o empregado <b>não trabalha</b> mas <b>recebe</b> e o tempo conta (férias, faltas justificadas). Na <b>suspensão</b>, <b>não trabalha e não recebe</b> do patrão (afastamento pelo INSS depois do 15º dia, suspensão disciplinar). Exemplo: os 15 primeiros dias de doença são interrupção (paga a empresa); dali em diante, suspensão (paga o INSS)."])
 H1("As hipóteses", "c4-hip", kicker="Capítulo IV · Interrupção e suspensão")
 H2("Interrupção: faltas que não descontam (art. 473)", "c4-hip-a", "alta")
 table([["Motivo", "Dias"],
@@ -63,6 +64,7 @@ callout("cor", [
     "Para a prova, guarde a consequência, que não tem divergência: a licença <b>não prejudica</b> férias, 13º, FGTS nem tempo de serviço."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Faltas justificadas</b> do art. 473 são dias em que o empregado falta sem desconto. Exemplos: <b>2 dias</b> pelo falecimento do cônjuge, dos pais ou dos filhos; <b>3 dias</b> pelo casamento; <b>1 dia</b> a cada 12 meses para doar sangue; os dias de prova do vestibular."])
 H1("Licenças da maternidade e da paternidade", "c4-lic", kicker="Capítulo IV · Proteção à família")
 H2("Licença-maternidade", "c4-lic-a", "alta")
 B("<b>120 dias</b>, sem prejuízo do emprego e do salário (art. 7º, XVIII, da CF; art. 392). Na empresa do Programa Empresa Cidadã, "
@@ -78,6 +80,7 @@ callout("stf", [
     "na UTI viam a licença acabar quase toda dentro do hospital, sem tempo de convivência em casa.",
     "O STF decidiu que, em caso de <b>internação</b> da mãe ou do recém-nascido por mais de 2 semanas, a licença e o salário-maternidade "
     "começam a contar da <b>alta hospitalar</b> do que sair por último."])
+callout("pal", ["<b>Licença-maternidade</b> são <b>120 dias</b> afastada com salário, pago pelo INSS (<b>salário-maternidade</b>), ou 180 dias nas empresas do programa Empresa Cidadã. Se a mãe ou o bebê ficam internados após o parto, a licença conta a partir da <b>alta</b> (STF, ADI 6.327). Exemplo: o bebê prematuro ficou 40 dias na UTI; os 120 dias começam quando ele vai para casa."])
 H2("Licença-paternidade", "c4-lic-b", "alta")
 P("Para o 48º Exame: <b>5 dias</b> (art. 10, § 1º, do ADCT), ou <b>20 dias</b> (5 + 15) na empresa do Programa Empresa Cidadã. "
   "Lembre que a Lei 15.371/2026, que entra em vigor em 1º/01/2027, amplia para 10 dias e cria o salário-paternidade e uma "
@@ -91,6 +94,7 @@ P("Acidente do trabalho é o que ocorre <b>pelo exercício do trabalho</b>, prov
   "profissional</b> e a <b>doença do trabalho</b> (art. 20) e alguns eventos, como a agressão sofrida no local de trabalho (art. 21).")
 callout("corr", ["O <b>acidente de trajeto</b> (no caminho de casa para o trabalho) é equiparado a acidente do trabalho para fins "
                  "<b>previdenciários</b> (art. 21, IV, d, da Lei 8.213). Não confunda com as horas <i>in itinere</i>, que acabaram para fins de jornada."])
+callout("pal", ["<b>Acidente do trabalho</b> é o que acontece <b>trabalhando</b> (o típico), a <b>doença causada pelo trabalho</b> (a ocupacional) e casos equiparados, como o acidente no <b>trajeto</b> casa-trabalho. Exemplo: a digitadora que desenvolve tendinite por anos de digitação sofreu acidente do trabalho, para efeitos legais."])
 H2("Os efeitos no contrato", "c4-acid-b", "alta")
 B("<b>15 primeiros dias</b>: a empresa paga o salário (interrupção).")
 B("A partir do <b>16º dia</b>: o INSS paga o <b>auxílio por incapacidade temporária acidentário</b> (espécie B91), e o contrato fica suspenso.")
@@ -114,6 +118,7 @@ callout("cor", [
     "- <b>Posição minoritária</b> na doutrina defendia a objetiva em todos os acidentes. Não foi acolhida."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Responsabilidade subjetiva</b> exige provar a <b>culpa</b> do empregador. <b>Objetiva</b> dispensa a culpa e vale nas <b>atividades de risco</b> (STF, Tema 932). Exemplo: o vigilante de carro-forte baleado num assalto recebe indenização da empresa sem precisar provar que ela errou."])
 H1("Dano extrapatrimonial", "c4-dano", kicker="Capítulo IV · Tema que faltou no seu mapa")
 H2("O tabelamento do art. 223-G", "c4-dano-a", "media")
 P("A Reforma de 2017 criou um capítulo para o dano extrapatrimonial (arts. 223-A a 223-G). O art. 223-G classifica a ofensa como "
@@ -125,6 +130,7 @@ callout("stf", [
     "O STF manteve o artigo, mas deu a ele <b>interpretação conforme</b>: os valores são <b>critérios orientadores</b>, não um teto. "
     "O juiz <b>pode</b> fixar indenização acima deles, se fundamentar, conforme as circunstâncias do caso."])
 
+callout("pal", ["<b>Dano extrapatrimonial</b> é o dano que não é de dinheiro: honra, imagem, saúde. A CLT criou uma tabela pelo último salário: ofensa <b>leve</b> até 3 salários, <b>média</b> até 5, <b>grave</b> até 20 e <b>gravíssima</b> até 50. Para o STF (2023), a tabela é <b>parâmetro</b>, e o juiz pode ir além dela. Exemplo: a humilhação pública reiterada de um empregado pode gerar indenização acima de 50 salários."])
 flashcards("fc4", [
     ("Qual a diferença entre interrupção e suspensão?",
      "Na <b>interrupção</b>, o empregado recebe salário e o tempo conta. Na <b>suspensão</b>, não recebe nem conta, em regra."),

@@ -70,6 +70,7 @@ callout("cor", [
 callout("fgv", ["\"Lei ordinária revogou dispositivo de lei complementar que tratava de matéria não reservada à LC.\" A resposta é: <b>válida</b>. "
                 "Se a matéria <b>fosse</b> reservada à LC, a lei ordinária seria formalmente inconstitucional."])
 
+callout("pal", ["<b>Maioria absoluta</b> conta <b>todos os membros</b> da Casa, presentes ou não: na Câmara, 257 dos 513 deputados; no Senado, 41 dos 81. <b>Maioria simples</b> conta só <b>os presentes</b>: com 300 deputados no plenário, bastam 151 votos. Exemplo: a lei complementar precisa de 257 votos \"sim\" na Câmara mesmo que só 260 deputados apareçam."])
 H2("Leis de entes diferentes", "c1-hier-c", "media")
 P("Outro engano comum é achar que a lei federal vale mais do que a estadual, e esta mais do que a municipal, como se a União fosse "
   "\"chefe\" dos Estados e dos Municípios. Não é assim. No Brasil, a Federação divide <b>competências</b>: a Constituição diz que assunto "
@@ -112,6 +113,7 @@ callout("cor", [
     "direitos humanos teriam força de norma constitucional, pelo art. 5º, § 2º.",
     "- <b>Tese da legalidade (antiga, superada):</b> todo tratado teria força de lei ordinária, inclusive os de direitos humanos."])
 
+callout("pal", ["<b>Ratificar</b> um tratado é o Brasil dizer \"aceito\" de forma definitiva, depois que o Congresso aprova. <b>Supralegal</b> quer dizer acima das leis comuns, mas abaixo da Constituição. Exemplo: o Pacto de San José proíbe a prisão do depositário infiel; como está acima da lei, a prisão deixou de poder ser aplicada (Súmula Vinculante 25)."])
 H2("Outros pontos do item", "c1-hier-e", "baixa")
 B("<b>Normas constitucionais originárias</b>, escritas em 1988, não têm hierarquia entre si, nem em relação ao ADCT. Não existe \"norma "
   "constitucional originária inconstitucional\": o STF rejeita a tese (ADI 815), porque todas nasceram do mesmo poder constituinte.")
@@ -153,6 +155,7 @@ callout("caso", [
     "votou o projeto sem que a sessão tivesse o número mínimo de senadores presentes. Ninguém discute o mérito do programa. "
     "Ainda assim, a lei é <b>formalmente inconstitucional</b>, e o STF pode declará-la inválida numa ADI. O conteúdo bom não salva a forma errada."])
 
+callout("pal", ["Imagine que um vereador apresente projeto que cria 30 cargos na Prefeitura. Mesmo que o conteúdo seja ótimo, a lei nasce com <b>inconstitucionalidade formal</b>: quem podia propor era o Prefeito. Agora imagine uma lei, proposta pela pessoa certa, que proíbe uma religião: o caminho foi correto, mas o <b>conteúdo</b> ofende a Constituição. É a <b>inconstitucionalidade material</b>."])
 H1("Classificações", "c1-class", kicker="Capítulo I · Material, item 3")
 H2("Quanto à participação do povo e quanto ao rito", "c1-class-a", "baixa")
 P("A doutrina classifica o processo legislativo de duas maneiras. A primeira olha para <b>quem faz a lei</b>: o governante sozinho, o "

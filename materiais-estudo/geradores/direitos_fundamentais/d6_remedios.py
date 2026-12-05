@@ -40,6 +40,7 @@ conceito("Para escolher o remédio, identifique o direito atingido: <b>locomoç�
          "(MI), <b>patrimônio público</b> (ação popular). O que sobrar, com prova documental, é <b>mandado de segurança</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Remédio constitucional</b> é a ação que \"cura\" a violação de um direito. A pergunta que resolve: <b>qual direito</b> foi violado? Liberdade de ir e vir: <b>HC</b>. Informação sobre si mesmo: <b>HD</b>. Falta de lei: <b>MI</b>. Patrimônio público: <b>ação popular</b>. Qualquer outro direito provado por documento: <b>MS</b>."])
 H1("Habeas corpus", "c6-hc", kicker="Capítulo VI · Art. 5º, LXVIII")
 H2("Cabimento e legitimidade", "c6-hc-a", "altissima")
 P("Conceder-se-á <i>habeas corpus</i> sempre que alguém sofrer ou se achar <b>ameaçado</b> de sofrer violência ou coação em sua "
@@ -50,6 +51,7 @@ B("<b>Qualquer pessoa</b> pode impetrar, em favor próprio ou de outra pessoa, <
 B("O <b>paciente</b> é quem sofre a coação; o <b>impetrante</b> é quem pede; a <b>autoridade coatora</b> pode ser pública ou até "
   "<b>particular</b> (o hospital que não deixa o paciente sair até pagar a conta).")
 B("É <b>gratuito</b> (LXXVII).")
+callout("pal", ["O <b>habeas corpus</b> protege a <b>liberdade de locomoção</b>, contra prisão ou ameaça de prisão ilegal. Qualquer pessoa pode impetrar, <b>sem advogado</b>, inclusive em favor de outra; é <b>gratuito</b>. Exemplo: a mãe escreve à mão um HC em favor do filho preso sem ordem judicial."])
 H2("Quando não cabe", "c6-hc-b", "alta")
 table([["Situação", "Base"],
        ["Contra <b>punições disciplinares militares</b>, quanto ao mérito (cabe só para discutir a <b>legalidade</b>: competência, previsão legal, pena cabível)", "Art. 142, § 2º"],
@@ -66,6 +68,7 @@ conceito("O <i>habeas corpus</i> protege a <b>liberdade de locomoção</b> contr
          "Qualquer pessoa impetra, <b>sem advogado</b> e <b>sem custas</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["O HC <b>não cabe</b> quando <b>não há risco à liberdade</b>: contra pena de <b>multa</b> (Súmula 693), quando a pena já foi <b>extinta</b> (Súmula 695) ou para discutir a <b>perda de patente</b> de militar (Súmula 694). Nas punições disciplinares militares, não se discute o <b>mérito</b>, só a legalidade. Exemplo: condenado só a pagar multa, o réu não pode usar HC."])
 H1("Mandado de segurança", "c6-ms", kicker="Capítulo VI · Art. 5º, LXIX, e Lei 12.016/2009")
 H2("O remédio residual", "c6-ms-a", "altissima")
 P("Conceder-se-á mandado de segurança para proteger <b>direito líquido e certo</b>, não amparado por <i>habeas corpus</i> ou "
@@ -79,6 +82,7 @@ B("O prazo para impetrar é <b>decadencial</b> de <b>120 dias</b>, contados da c
 B("Cabe também contra ato de dirigente de entidade privada que exerce função delegada, como o diretor de <b>universidade particular</b> "
   "que nega a matrícula, ou o de <b>concessionária</b> de serviço público.")
 B("Não há <b>honorários</b> de sucumbência (art. 25 da Lei 12.016/2009; Súmula 512 do STF).")
+callout("pal", ["<b>Mandado de segurança</b> protege <b>direito líquido e certo</b> (provado só com documentos) contra ato <b>ilegal ou abusivo</b> de autoridade, quando não couber HC nem HD. O prazo é de <b>120 dias</b> da ciência do ato. Exemplo: o candidato aprovado é eliminado por um requisito que não estava no edital; com o edital e os documentos, impetra MS."])
 H2("Quando não cabe", "c6-ms-b", "altissima")
 table([["Não cabe mandado de segurança contra", "Base"],
        ["<b>Lei em tese</b> (a lei genérica, que ainda não foi aplicada a ninguém)", "Súmula 266 do STF"],
@@ -101,6 +105,7 @@ conceito("O mandado de segurança protege <b>direito líquido e certo</b>, prova
          "não couber HC ou HD. Prazo de <b>120 dias</b>, sem honorários e sem cabimento contra lei em tese.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["O MS <b>não cabe</b>: contra <b>lei em tese</b> (Súmula 266); contra decisão judicial <b>transitada em julgado</b> (Súmula 268); contra decisão judicial que tenha recurso com <b>efeito suspensivo</b>; e contra atos de <b>gestão comercial</b> das estatais. Exemplo: o comerciante não pode impetrar MS só porque uma lei nova, ainda não aplicada a ele, aumentou um tributo."])
 H1("Mandado de segurança coletivo", "c6-msc", kicker="Capítulo VI · Art. 5º, LXX")
 H2("Quem pode impetrar", "c6-msc-a", "altissima")
 P("O mandado de segurança coletivo pode ser impetrado por (LXX):")
@@ -125,6 +130,7 @@ conceito("O MS coletivo é impetrado por <b>partido com representação no Congr
          "associação</b> (esta com <b>1 ano</b> de funcionamento), como <b>substituto processual</b>, sem autorização dos associados.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Podem impetrar o <b>MS coletivo</b>: <b>partido político</b> com representação no Congresso; e <b>sindicato, entidade de classe ou associação</b> legalmente constituída e em funcionamento há pelo menos <b>1 ano</b> (o prazo vale só para a associação). Não precisa de autorização dos membros e pode defender só <b>parte</b> da categoria (Súmulas 629 e 630). Exemplo: o sindicato dos professores impetra MS coletivo contra o corte de uma gratificação."])
 H1("Mandado de injunção", "c6-mi", kicker="Capítulo VI · Art. 5º, LXXI, e Lei 13.300/2016")
 H2("O remédio contra a omissão do legislador", "c6-mi-a", "altissima")
 P("Conceder-se-á mandado de injunção sempre que a <b>falta de norma regulamentadora</b> torne inviável o exercício dos direitos e "
@@ -135,6 +141,7 @@ B("<b>Individual</b>: proposto por qualquer pessoa titular do direito. <b>Coleti
   "político</b> com representação no Congresso, <b>organização sindical, entidade de classe ou associação</b> com 1 ano de "
   "funcionamento, e pela <b>Defensoria Pública</b> (art. 12 da Lei 13.300/2016).")
 B("Não há prazo para impetrar, enquanto durar a omissão.")
+callout("pal", ["<b>Mandado de injunção</b> é usado quando um direito da Constituição <b>não pode ser exercido</b> porque falta a <b>lei</b> que o regulamenta. Exemplo: a Constituição garante a greve dos servidores \"nos termos de lei\", que nunca foi feita; o STF mandou aplicar, no que couber, a lei de greve dos empregados privados."])
 H2("Os efeitos da decisão", "c6-mi-b", "altissima")
 P("A Lei 13.300/2016 adotou a <b>teoria concretista intermediária</b>. Reconhecida a omissão, o tribunal (art. 8º):")
 N(["determina <b>prazo razoável</b> para que o órgão omisso edite a norma;",
@@ -156,6 +163,7 @@ conceito("O mandado de injunção combate a <b>falta de norma regulamentadora</b
          "dá <b>prazo</b> ao legislador e, se a omissão persistir, fixa as <b>condições</b> para o exercício do direito.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Pela Lei 13.300/2016, a decisão do MI vale, em regra, <b>só para as partes</b> (inter partes), mas pode valer para <b>todos</b> (erga omnes) quando isso for inerente ao direito. O juiz fixa um <b>prazo</b> para o legislador e, se ele continuar omisso, as <b>condições</b> para o direito ser exercido. Exemplo: o servidor com deficiência obtém, por MI, o direito à aposentadoria especial segundo as regras do regime geral."])
 H1("Habeas data", "c6-hd", kicker="Capítulo VI · Art. 5º, LXXII, e Lei 9.507/1997")
 H2("O direito de saber e de corrigir", "c6-hd-a", "altissima")
 P("Conceder-se-á <i>habeas data</i> (LXXII):")
@@ -169,6 +177,7 @@ B("É uma ação <b>personalíssima</b>: só se obtêm dados <b>do próprio impe
   "o caminho é o direito à informação (XXXIII) e, negado, o <b>mandado de segurança</b>. A jurisprudência admite que o <b>cônjuge ou "
   "herdeiro</b> impetre para obter dados da pessoa falecida.")
 B("É <b>gratuito</b> (LXXVII), mas exige <b>advogado</b>.")
+callout("pal", ["<b>Habeas data</b> serve para <b>conhecer</b>, <b>corrigir</b> ou <b>anotar explicação</b> sobre informações <b>da própria pessoa</b> em bancos de dados do governo ou de <b>caráter público</b>. É gratuito. Exemplo: Pedro quer ver e corrigir o que consta sobre ele no cadastro da Polícia Federal."])
 H2("A recusa administrativa prévia", "c6-hd-b", "altissima")
 P("O <i>habeas data</i> só é cabível depois de um <b>pedido administrativo</b> que tenha sido <b>negado</b> ou não respondido. Sem a "
   "recusa, falta interesse de agir (Súmula 2 do STJ; art. 8º, parágrafo único, da Lei 9.507/1997). A petição deve provar:")
@@ -190,6 +199,7 @@ conceito("O <i>habeas data</i> garante <b>conhecer, retificar ou anotar</b> dado
          "de caráter público. Exige <b>recusa administrativa prévia</b> e advogado, e é <b>gratuito</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Antes do HD, é preciso <b>pedir na via administrativa</b> e ter o pedido <b>negado</b> ou não respondido (Súmula 2 do STJ): <b>10 dias</b> sem decisão sobre o acesso, ou <b>15 dias</b> sobre a correção. Exemplo: Pedro pediu os dados à Polícia Federal e, 10 dias depois, não teve resposta; agora pode impetrar o HD."])
 H1("Ação popular", "c6-ap", kicker="Capítulo VI · Art. 5º, LXXIII, e Lei 4.717/1965")
 H2("O cidadão fiscal do patrimônio público", "c6-ap-a", "altissima")
 P("Qualquer <b>cidadão</b> é parte legítima para propor ação popular que vise a <b>anular ato lesivo</b> ao <b>patrimônio público</b> "
@@ -215,6 +225,7 @@ conceito("A ação popular permite que o <b>cidadão eleitor</b> anule atos lesi
          "ambiente e ao patrimônio histórico-cultural</b>, sem custas nem sucumbência, salvo má-fé.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Ação popular</b>: o <b>cidadão</b> (eleitor, com título) pede a anulação de ato lesivo ao <b>patrimônio público</b>, à <b>moralidade</b> administrativa, ao <b>meio ambiente</b> ou ao patrimônio histórico e cultural. É isenta de custas, salvo <b>má-fé</b>. Pessoa jurídica <b>não</b> pode propor (Súmula 365). Exemplo: um eleitor processa o Prefeito que contratou, sem licitação, a empresa do cunhado."])
 H1("Direito de petição e de certidão", "c6-pet", kicker="Capítulo VI · Art. 5º, XXXIII, XXXIV e LXXVII")
 H2("Os direitos de pedir e de saber", "c6-pet-a", "media")
 B("São a todos assegurados, <b>independentemente do pagamento de taxas</b>: o <b>direito de petição</b> aos Poderes Públicos em defesa de "
@@ -230,6 +241,7 @@ B("São <b>gratuitas</b> as ações de <i>habeas corpus</i> e <i>habeas data</i>
 conceito("Todos podem <b>peticionar</b> ao Poder Público e obter <b>certidões</b> sem pagar taxas. Negada a certidão ou a informação "
          "de interesse geral, o remédio é o <b>mandado de segurança</b>.")
 
+callout("pal", ["<b>Direito de petição</b> é pedir algo aos órgãos públicos ou denunciar um abuso, <b>sem pagar taxa</b>. <b>Direito de certidão</b> é obter documento oficial para <b>defender direitos</b> ou esclarecer situações pessoais, também sem taxa. Se a certidão for negada, o remédio é o <b>mandado de segurança</b>, e não o habeas data. Exemplo: a Prefeitura nega a certidão de tempo de serviço a um ex-servidor; ele impetra MS."])
 flashcards("fc6", [
     ("Quem pode impetrar habeas corpus? Precisa de advogado?",
      "<b>Qualquer pessoa</b>, em favor próprio ou alheio, <b>sem advogado</b> e sem custas."),

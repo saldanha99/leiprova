@@ -26,6 +26,7 @@ callout("ana", [
     "- <b>\"A chave\"</b> é a <b>capacidade postulatória</b>: o poder de pedir ao juiz. A parte tem o direito; quem fala por ela é o advogado.",
     "- <b>\"As portas sem tranca\"</b> são as exceções em que a própria pessoa pode entrar sozinha: o habeas corpus, os juizados "
     "até 20 salários mínimos e a Justiça do Trabalho."])
+callout("pal", ["<b>Ato privativo</b> é o que <b>só o advogado</b> pode fazer: <b>postular</b> em juízo (pedir ao juiz em nome de alguém) e dar <b>consultoria, assessoria e direção jurídicas</b>. Exemplo: o contador que redige e assina, em nome do cliente, uma petição ao juiz pratica ato privativo de advogado."])
 H2("Onde não se precisa de advogado", "c1-priv-b", "alta")
 table([["Situação", "Precisa de advogado?", "Fundamento"],
        ["Impetrar <b>habeas corpus</b>", "<b>Não</b>, em qualquer instância ou tribunal", "EAOAB, art. 1º, § 1º"],
@@ -40,6 +41,7 @@ callout("stf", [
     "<b>\"qualquer\"</b> órgão do Judiciário. Associações de magistrados questionaram o Estatuto inteiro.",
     "O STF declarou <b>inconstitucional</b> a palavra \"qualquer\": a lei pode criar situações em que a parte atua sem advogado, "
     "como nos juizados e na Justiça do Trabalho. O mesmo julgamento derrubou outros trechos do Estatuto, que aparecem ao longo do guia."])
+callout("pal", ["Há casos em que a parte pode ir sozinha à Justiça: o <b>habeas corpus</b>, a <b>Justiça do Trabalho</b> (nas Varas e TRTs) e os <b>Juizados Especiais Cíveis</b> em causas de até <b>20 salários mínimos</b>. Exemplo: o consumidor que cobra R$ 3.000 de uma loja pode ir ao Juizado sem advogado."])
 H2("Atos nulos", "c1-priv-c", "media")
 P("São <b>nulos</b> os atos privativos praticados por quem não é inscrito na OAB. Também são nulos os atos praticados por advogado "
   "<b>impedido</b> (no âmbito do impedimento), <b>suspenso</b>, <b>licenciado</b> ou que passou a exercer atividade "
@@ -51,6 +53,7 @@ conceito("Postular em juízo e prestar consultoria, assessoria e direção jurí
          "A lei pode dispensar o advogado (habeas corpus, juizados, Justiça do Trabalho); fora disso, o ato de quem não pode advogar é <b>nulo</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Nulo</b> é o ato que <b>não vale</b>. São nulos os atos privativos praticados por quem <b>não é inscrito</b> na OAB ou por advogado <b>impedido, suspenso, licenciado</b> ou que exerça atividade <b>incompatível</b>. Exemplo: a contestação assinada por advogado suspenso é nula."])
 H1("O estagiário", "c1-est", kicker="Capítulo I · EAOAB, arts. 3º e 9º; RG, art. 29")
 H2("O que o estagiário pode fazer", "c1-est-a", "media")
 P("O estagiário inscrito na OAB pode praticar os atos de advogado <b>em conjunto</b> com o advogado e <b>sob a responsabilidade "
@@ -68,6 +71,7 @@ conceito("O estagiário atua <b>junto com o advogado e sob a responsabilidade de
          "Passar disso é infração (art. 34, XXIX), punida com censura.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["O <b>estagiário</b> atua <b>junto com o advogado</b> e sob a responsabilidade dele. Sozinho, só pode <b>retirar e devolver autos</b>, obter <b>certidões</b> e assinar petições de <b>juntada de documentos</b>. Exemplo: o estagiário pode ir ao cartório buscar uma certidão, mas não pode assinar sozinho uma contestação."])
 H1("A procuração e a urgência", "c1-proc", kicker="Capítulo I · EAOAB, art. 5º; CPC, art. 104")
 H2("Atuar sem procuração", "c1-proc-a", "altissima")
 P("O advogado postula, em juízo ou fora dele, fazendo prova do <b>mandato</b>, que é a procuração (art. 5º). Mas há uma porta "
@@ -86,6 +90,7 @@ callout("caso", ["<b>Caso fictício.</b> Na sexta à noite, a mãe de Pedro, pre
                  "pedido de liberdade. Pedro não assinou procuração. Rui pode atuar afirmando a urgência e terá 15 dias, prorrogáveis "
                  "por mais 15, para juntar o instrumento. Se fosse um habeas corpus, nem precisaria de procuração, porque qualquer "
                  "pessoa pode impetrá-lo."])
+callout("pal", ["<b>Procuração</b> é o documento que prova que o cliente escolheu aquele advogado. Em caso de <b>urgência</b>, o advogado pode agir sem ela, comprometendo-se a apresentá-la em <b>15 dias</b>, prorrogáveis por mais 15. Exemplo: o cliente é preso na sexta à noite; o advogado impetra o pedido de liberdade e junta a procuração depois."])
 H2("Os poderes da procuração", "c1-proc-b", "media")
 B("A procuração para o <b>foro em geral</b> habilita o advogado a praticar <b>todos os atos judiciais</b>, em qualquer juízo ou instância, "
   "salvo os que exijam <b>poderes especiais</b> (art. 5º, § 2º).")
@@ -95,6 +100,7 @@ B("A <b>consultoria e a assessoria</b> jurídicas podem ser feitas de forma verb
   "contrato de honorários formalizado (art. 5º, § 4º, incluído pela Lei 14.365/2022).")
 B("A procuração é outorgada <b>ao advogado</b>, pessoa física, e não à sociedade; mas deve indicar a sociedade de que ele faça parte "
   "(art. 15, § 3º).")
+callout("pal", ["A procuração <b>para o foro em geral</b> serve para quase todos os atos do processo. Alguns exigem <b>poderes especiais</b>, escritos expressamente: receber citação, <b>confessar</b>, <b>transigir</b> (fazer acordo), desistir, renunciar ao direito, <b>receber e dar quitação</b>. Exemplo: sem poder especial, o advogado não pode receber o dinheiro do acordo em nome do cliente."])
 H2("Procuração de quem já tem advogado", "c1-proc-c", "alta")
 P("O advogado <b>não deve aceitar procuração</b> de quem já tenha patrono constituído <b>sem prévio conhecimento deste</b>, salvo por "
   "motivo plenamente justificável ou para adotar <b>medidas judiciais urgentes e inadiáveis</b> (CED, art. 14).")
@@ -105,6 +111,7 @@ conceito("Sem procuração, o advogado só atua em <b>urgência</b>, e deve junt
          "<b>conhecimento prévio</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Se o cliente já tem advogado, o novo profissional deve <b>avisar o colega</b> antes de aceitar a causa, salvo motivo justificável ou para tomar <b>medidas urgentes</b>. Exemplo: Maria quer trocar de advogado no meio do processo; o novo advogado comunica ao anterior antes de assumir."])
 H1("A relação com o cliente", "c1-cli", kicker="Capítulo I · CED, arts. 9º a 26")
 H2("Confiança, informação e independência", "c1-cli-a", "alta")
 B("O advogado deve informar o cliente, de forma <b>clara e inequívoca</b>, sobre os <b>riscos</b> da pretensão e as consequências da "
@@ -129,6 +136,7 @@ table([["Tipo", "O que acontece", "Regra"],
 callout("mem", ["O substabelecido <b>com reserva</b> não pode cobrar honorários do cliente <b>sem a intervenção</b> de quem lhe "
                 "substabeleceu (EAOAB, art. 26). A sucumbência é dividida na proporção do trabalho de cada um, ou como combinarem "
                 "(CED, art. 51, § 1º)."])
+callout("pal", ["<b>Substabelecer</b> é passar os poderes a outro advogado. <b>Com reserva</b>: o advogado original <b>continua</b> no caso, e não precisa avisar o cliente. <b>Sem reserva</b>: ele <b>sai</b> do caso, e o cliente precisa saber antes, de forma inequívoca. Exemplo: Paulo substabelece com reserva a Lúcia só para a audiência de amanhã."])
 H2("Conflito de interesses", "c1-cli-c", "altissima")
 B("Advogados da <b>mesma sociedade</b>, ou reunidos em caráter permanente para cooperação recíproca, <b>não podem</b> representar clientes "
   "com interesses opostos, em juízo ou fora dele (CED, art. 19; EAOAB, art. 15, § 6º).")
@@ -144,6 +152,7 @@ conceito("O cliente decide sobre o seu direito; o advogado decide a <b>técnica<
          "do cliente; e o conflito de interesses obriga o advogado a escolher um mandato e guardar o sigilo do outro.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Conflito de interesses</b>: o advogado não pode defender, ao mesmo tempo, clientes com <b>interesses opostos</b>. Se o conflito surgir depois, ele escolhe um deles e <b>guarda sigilo</b> sobre o outro. Exemplo: o advogado dos dois sócios de uma empresa não pode defender um deles quando passam a brigar entre si."])
 H1("Como o mandato termina", "c1-fim", kicker="Capítulo I · EAOAB, art. 5º, § 3º; CED, arts. 12 a 18")
 H2("Renúncia: os 10 dias", "c1-fim-a", "altissima")
 P("O advogado que <b>renuncia</b> continua representando o cliente durante os <b>10 dias</b> seguintes à notificação, salvo se for "
@@ -157,9 +166,11 @@ ill("Renúncia × revogação", 112, grid_fn(
     [("Renúncia", ["o advogado", "fica 10 dias; recebe o proporcional"]),
      ("Revogação", ["o cliente", "paga contrato e sucumbência"])], head_h=26),
     caption="CED, arts. 16 e 17; EAOAB, art. 24, § 5º.")
+callout("pal", ["<b>Renúncia</b> é o advogado <b>deixar o caso</b>, sem precisar dizer o motivo. Ele avisa o cliente e continua responsável por <b>10 dias</b>, salvo se for substituído antes. Exemplo: o advogado renuncia no dia 1º; se o prazo de um recurso vencer no dia 8, ele ainda precisa cuidar disso."])
 H2("Revogação pelo cliente", "c1-fim-b", "alta")
 P("O cliente pode revogar o mandato a qualquer tempo. Mas a revogação <b>não o desobriga</b> de pagar os honorários contratados, nem "
   "retira do advogado o direito à <b>sucumbência proporcional</b> ao serviço efetivamente prestado (CED, art. 17).")
+callout("pal", ["<b>Revogação</b> é o <b>cliente</b> dispensar o advogado, a qualquer tempo, sem precisar de motivo. O advogado <b>não perde</b> o direito aos honorários do contrato e, proporcionalmente, aos de sucumbência. Exemplo: o cliente troca de advogado na metade do processo; o primeiro recebe pelo que trabalhou."])
 H2("Outras formas de extinção", "c1-fim-c", "media")
 B("Concluída a causa ou arquivado o processo, presume-se <b>cumprido e extinto</b> o mandato (CED, art. 13).")
 B("O mandato <b>não se extingue pelo decurso do tempo</b>, salvo se a procuração disser o contrário (CED, art. 18).")

@@ -22,6 +22,7 @@ callout("ana", [
     "- <b>\"A casa\"</b> é o direito: a inviolabilidade do domicílio.",
     "- <b>\"O cadeado\"</b> é a garantia: a regra de que só se entra com ordem judicial, de dia.",
     "- <b>\"Chamar a polícia\"</b> quando alguém arromba é o remédio: a ação que você usa quando o direito já foi atingido."])
+callout("pal", ["<b>Direito</b> é o bem protegido; <b>garantia</b> é a ferramenta que o protege. Exemplo: a <b>liberdade de locomoção</b> é o direito; o <b>habeas corpus</b> é a garantia. Ou: a <b>propriedade</b> é o direito; a <b>indenização prévia</b> na desapropriação é a garantia."])
 H2("As características que caem", "c1-conc-b", "media")
 table([["Característica", "O que significa"],
        ["<b>Historicidade</b>", "Surgem e evoluem ao longo da história; o rol de hoje não é o de 1988"],
@@ -39,6 +40,11 @@ conceito("Direitos fundamentais são os direitos básicos da pessoa protegidos p
          "os asseguram. São universais, históricos, inalienáveis e imprescritíveis, mas <b>não absolutos</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["- <b>Inalienáveis</b>: não podem ser vendidos.",
+    "- <b>Irrenunciáveis</b>: a pessoa pode deixar de exercer, mas não abrir mão para sempre.",
+    "- <b>Imprescritíveis</b>: não se perdem pelo tempo sem uso.",
+    "- <b>Relativos</b>: nenhum é absoluto; todos podem ser limitados quando se chocam com outros.",
+    "Exemplo: o contrato em que alguém \"renuncia para sempre\" à sua privacidade, em troca de dinheiro, não vale."])
 H1("As dimensões (ou gerações)", "c1-dim", kicker="Capítulo I · Liberdade, igualdade, fraternidade")
 H2("Três dimensões, um lema", "c1-dim-a", "media")
 P("A doutrina divide os direitos fundamentais em <b>dimensões</b>, conforme o momento histórico em que surgiram. O lema da "
@@ -64,6 +70,7 @@ B("<b>Pessoas jurídicas</b> são titulares dos direitos compatíveis com a sua 
   "pessoa jurídica pode sofrer dano moral, Súmula 227 do STJ), acesso à Justiça.")
 B("<b>Pessoas jurídicas de direito público</b> também podem ser titulares de alguns direitos, sobretudo os processuais, como o "
   "contraditório e a ampla defesa.")
+callout("pal", ["<b>Titular</b> é quem tem o direito. Apesar de o art. 5º falar em \"brasileiros e estrangeiros residentes\", o STF estende os direitos aos <b>estrangeiros de passagem</b> e, no que couber, às <b>pessoas jurídicas</b>. Exemplo: o turista preso no aeroporto pode impetrar habeas corpus."])
 H2("Eficácia vertical, horizontal e diagonal", "c1-tit-b", "alta")
 B("<b>Vertical</b>: os direitos valem contra o <b>Estado</b>. É a origem histórica dos direitos fundamentais.")
 B("<b>Horizontal</b>: os direitos valem também nas relações entre <b>particulares</b>.")
@@ -77,6 +84,10 @@ conceito("Os direitos fundamentais protegem brasileiros e estrangeiros, resident
          "compatível. Valem contra o Estado (<b>vertical</b>) e entre particulares (<b>horizontal</b>).")
 
 # ---------------------------------------------------------------------
+callout("pal", ["- <b>Vertical</b>: o direito vale contra o <b>Estado</b> (a polícia não pode torturar).",
+    "- <b>Horizontal</b>: vale <b>entre particulares</b> (o clube não expulsa um sócio sem lhe dar defesa, STF, RE 201.819).",
+    "- <b>Diagonal</b>: vale entre particulares <b>desiguais</b>, como empregador e empregado.",
+    "Exemplo: a empresa que revista os empregados de forma humilhante viola direito fundamental, mesmo sendo particular."])
 H1("Os parágrafos do art. 5º e os tratados", "c1-par", kicker="Capítulo I · Art. 5º, §§ 1º a 4º")
 H2("Os quatro parágrafos", "c1-par-a", "alta")
 table([["Parágrafo", "Regra", "O que cai"],
@@ -88,6 +99,10 @@ table([["Parágrafo", "Regra", "O que cai"],
         "equivalem a <b>emendas constitucionais</b>", "Incluído pela EC 45/2004"],
        ["§ 4º", "O Brasil se submete à jurisdição do <b>Tribunal Penal Internacional</b>", "Também incluído pela EC 45/2004"]],
       [0.15, 0.48, 0.37])
+callout("pal", ["- <b>§ 1º</b>: os direitos têm <b>aplicação imediata</b>; não precisam esperar lei.",
+    "- <b>§ 2º</b>: a lista é <b>aberta</b>; há direitos fora do art. 5º.",
+    "- <b>§ 3º</b>: tratado de direitos humanos aprovado como emenda (3/5, dois turnos, nas duas Casas) <b>vale como emenda constitucional</b>.",
+    "- <b>§ 4º</b>: o Brasil se submete ao <b>Tribunal Penal Internacional</b>."])
 H2("A hierarquia dos tratados", "c1-par-b", "altissima")
 P("O tratado internacional tem força diferente conforme o assunto e a forma de aprovação:")
 ill("Onde fica cada tratado", 150, flow_fn([
@@ -108,6 +123,7 @@ conceito("Os direitos fundamentais têm <b>aplicação imediata</b> e o rol é <
          "por 3/5, em 2 turnos, em cada Casa, vale como <b>emenda</b>; sem esse rito, é <b>supralegal</b>; os demais tratados valem como lei.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Três degraus. Tratado de <b>direitos humanos</b> aprovado com rito de emenda: <b>emenda constitucional</b> (a Convenção sobre Pessoas com Deficiência). Tratado de direitos humanos aprovado <b>sem</b> esse rito: <b>supralegal</b>, acima das leis e abaixo da Constituição (o Pacto de San José). Os <b>demais tratados</b>: <b>lei ordinária</b>. Exemplo: um tratado comercial pode ser revogado por lei posterior."])
 H1("Limites e colisão de direitos", "c1-lim", kicker="Capítulo I · Ponderação e proporcionalidade")
 H2("Quando dois direitos se chocam", "c1-lim-a", "media")
 P("Como nenhum direito é absoluto, eles às vezes entram em conflito: a liberdade de imprensa contra a privacidade, a liberdade "
@@ -119,6 +135,7 @@ N(["<b>Adequação</b>: a medida serve para atingir o objetivo?",
 B("Toda restrição deve preservar o <b>núcleo essencial</b> do direito: limitar não pode significar esvaziar.")
 B("Em situações de crise, a Constituição permite restrições temporárias e maiores no <b>estado de defesa</b> e no <b>estado de sítio</b> "
   "(arts. 136 a 139).")
+callout("pal", ["<b>Proporcionalidade</b> é o teste para limitar um direito em três perguntas: a medida é <b>adequada</b> (serve para o fim)? É <b>necessária</b> (não há outra menos gravosa)? O ganho <b>compensa</b> a perda (proporcionalidade em sentido estrito)? Exemplo: proibir todas as manifestações para evitar o trânsito falha no teste da necessidade."])
 H2("A eficácia das normas", "c1-lim-b", "media")
 table([["Eficácia (José Afonso da Silva)", "Significado", "Exemplo"],
        ["<b>Plena</b>", "Produz todos os efeitos desde já; a lei não pode restringir", "Art. 5º, III: ninguém será submetido a tortura"],
@@ -128,6 +145,10 @@ table([["Eficácia (José Afonso da Silva)", "Significado", "Exemplo"],
 conceito("Quando dois direitos colidem, não há hierarquia: o juiz <b>pondera</b> pela proporcionalidade (adequação, necessidade e "
          "proporcionalidade em sentido estrito) e nunca pode atingir o <b>núcleo essencial</b> do direito.")
 
+callout("pal", ["- <b>Eficácia plena</b>: a norma funciona sozinha, desde já.",
+    "- <b>Eficácia contida</b>: funciona já, mas a lei <b>pode restringir</b> (a liberdade profissional, que a lei limita exigindo diploma ou exame).",
+    "- <b>Eficácia limitada</b>: só funciona <b>depois da lei</b> que a regulamenta (a greve do servidor público).",
+    "Exemplo: o médico precisa de diploma porque a norma da liberdade profissional é de eficácia contida."])
 flashcards("fc1", [
     ("Os direitos fundamentais são absolutos?",
      "<b>Não.</b> São relativos; até a vida admite exceção (pena de morte em guerra declarada)."),

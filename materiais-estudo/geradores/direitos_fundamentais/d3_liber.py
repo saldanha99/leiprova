@@ -23,6 +23,7 @@ callout("ana", [
     "- <b>\"Qualquer um pode falar\"</b>, sem pedir licença antes: não há <b>censura prévia</b>.",
     "- <b>\"Mas o microfone grava o nome de quem fala\"</b>: não há <b>anonimato</b>. Quem ofender responde <b>depois</b>, com direito "
     "de resposta e indenização. O controle é posterior, nunca prévio."])
+callout("pal", ["A manifestação do pensamento é livre, mas é <b>vedado o anonimato</b>, para que quem ofende possa ser responsabilizado. O ofendido tem <b>direito de resposta</b>, proporcional ao agravo, além da indenização. Exemplo: o jornal publica acusação falsa contra um empresário; ele tem direito de resposta no mesmo espaço e pode pedir danos morais."])
 H2("O que o STF decidiu", "c3-exp-b", "alta")
 table([["Caso", "Decisão", "Julgado"],
        ["<b>Biografias não autorizadas</b>", "Não exigem autorização do biografado; eventuais abusos geram indenização posterior", "ADI 4.815 (2015)"],
@@ -47,6 +48,7 @@ B("É inviolável a liberdade de <b>consciência</b> e de <b>crença</b>, com o 
 B("É assegurada a prestação de <b>assistência religiosa</b> nas entidades civis e militares de internação coletiva, como hospitais e presídios (VII).")
 B("O Estado é <b>laico</b>: não pode estabelecer cultos, subvencioná-los, embaraçar o seu funcionamento ou manter com eles relações "
   "de dependência ou aliança, ressalvada a colaboração de interesse público (art. 19, I).")
+callout("pal", ["<b>Estado laico</b> é o Estado <b>sem religião oficial</b>, que não favorece nem persegue crenças. Laico não é ateu: protege a liberdade de quem crê e de quem não crê. Exemplo: o Município não pode pagar a construção de um templo, mas deve garantir a segurança das procissões."])
 H2("A escusa de consciência", "c3-rel-b", "alta")
 P("Ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou política, <b>salvo</b> se as invocar "
   "para se eximir de <b>obrigação legal a todos imposta</b> e se <b>recusar a cumprir prestação alternativa</b> fixada em lei (VIII).")
@@ -55,6 +57,7 @@ callout("caso", [
     "Pedro pode invocar a <b>escusa de consciência</b> e cumprir um <b>serviço alternativo</b> (art. 143, § 1º). Se recusar também o "
     "serviço alternativo, sofre a <b>perda ou suspensão dos direitos políticos</b> (art. 15, IV). A doutrina majoritária diz que é "
     "caso de perda; parte da doutrina fala em suspensão. Na prova, costuma aparecer a expressão do art. 15: \"perda ou suspensão\"."])
+callout("pal", ["<b>Escusa de consciência</b> é recusar uma obrigação legal por motivo de <b>crença ou convicção</b>. Quem recusa deve cumprir uma <b>prestação alternativa</b>; se recusar as duas, sofre restrição dos <b>direitos políticos</b> (art. 15, IV). Exemplo: o jovem que, por convicção religiosa, recusa o serviço militar presta serviço alternativo."])
 H2("O que o STF decidiu", "c3-rel-c", "media")
 B("<b>Ensino religioso</b> nas escolas públicas pode ser <b>confessional</b> (ligado a uma religião), desde que de matrícula "
   "<b>facultativa</b> (ADI 4.439, 2017).")
@@ -87,6 +90,7 @@ conceito("Reunir-se é livre: <b>pacificamente, sem armas, em local aberto, sem 
          "reunião já marcada. Aviso informa; não pede licença.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["A reunião precisa ser <b>pacífica</b>, <b>sem armas</b>, em local aberto ao público, e <b>não depende de autorização</b>: basta <b>avisar antes</b> a autoridade, para não frustrar outra reunião já marcada para o mesmo lugar. Exemplo: o sindicato avisa a Prefeitura da passeata; a Prefeitura não pode proibi-la, mas pode organizar o trânsito."])
 H1("Liberdade de associação", "c3-ass", kicker="Capítulo III · Art. 5º, XVII a XXI")
 H2("Os cinco incisos", "c3-ass-a", "altissima")
 table([["Inciso", "Regra"],
@@ -102,6 +106,11 @@ ill("Dissolver ou suspender uma associação", 112, grid_fn(
     [("Suspender as atividades", [False, True, False]),
      ("Dissolver compulsoriamente", [False, True, True])], head_h=28),
     caption="Art. 5º, XIX. Nenhuma autoridade administrativa pode dissolver ou suspender uma associação.")
+callout("pal", ["- <b>Criar</b> associação não depende de autorização do Estado.",
+    "- <b>Suspender</b> suas atividades: só por <b>decisão judicial</b>.",
+    "- <b>Dissolver</b> à força: só por decisão judicial <b>transitada em julgado</b>.",
+    "- Ninguém é obrigado a <b>se associar</b> nem a <b>permanecer</b> associado.",
+    "Exemplo: o Prefeito não pode fechar por decreto a associação de moradores que o critica."])
 H2("Representação × substituição processual", "c3-ass-b", "alta")
 callout("cor", [
     "<b>Quando a associação precisa de autorização dos associados?</b>",
@@ -114,6 +123,7 @@ conceito("Associar-se é livre para fins lícitos, sem autorização do Estado e
          "dissolve ou suspende uma associação, e a <b>dissolução</b> exige <b>trânsito em julgado</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Representação</b>: a associação age <b>em nome</b> dos associados e precisa de <b>autorização expressa</b> deles (em ata ou individual) para as ações comuns. <b>Substituição processual</b>: age <b>em nome próprio</b>, defendendo direito dos membros, <b>sem autorização</b>, como no mandado de segurança coletivo (Súmula 629). Exemplo: para uma ação comum de cobrança, a associação junta a ata da assembleia que autorizou."])
 H1("Liberdade profissional", "c3-prof", kicker="Capítulo III · Art. 5º, XIII")
 H2("A regra e os limites", "c3-prof-a", "alta")
 P("\"É livre o exercício de qualquer trabalho, ofício ou profissão, <b>atendidas as qualificações profissionais que a lei "
@@ -125,6 +135,7 @@ callout("ana", [
     "- <b>\"O pedágio\"</b> (diploma, exame, registro) só pode ser cobrado nos trechos em que a atividade traz <b>risco à "
     "sociedade</b> ou exige <b>conhecimento técnico</b>: o médico, o engenheiro, o advogado. Para o músico ou o jornalista, o STF "
     "mandou retirar o pedágio."])
+callout("pal", ["O trabalho é livre, mas a <b>lei pode exigir qualificação</b> quando a atividade oferece <b>risco</b> à sociedade. Exemplo: o médico e o advogado precisam de diploma e de registro; o <b>músico</b> não precisa de inscrição na ordem (STF) e o <b>jornalista</b> não precisa de diploma (STF). O Exame de Ordem é constitucional."])
 H2("O que o STF decidiu", "c3-prof-b", "altissima")
 ill("A exigência é válida?", 178, grid_fn(
     ["VÁLIDA?", "JULGADO"],

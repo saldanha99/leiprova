@@ -50,6 +50,7 @@ callout("stf", [
     "e isso inclui o poder exclusivo de propor as leis sobre a sua organização. As leis foram declaradas <b>formalmente inconstitucionais</b>."])
 
 H1("Espécies de iniciativa e a Casa de entrada", "c2-esp", kicker="Capítulo II · Material, itens 4.1.1 e 4.1.2")
+callout("pal", ["<b>Legitimado</b> é quem tem permissão para apresentar o projeto. Exemplo: um deputado, uma comissão do Senado, o Presidente da República, o STF, o Procurador-Geral da República e os cidadãos (iniciativa popular) podem iniciar leis, cada um no seu campo."])
 H2("As três duplas de classificação", "c2-esp-a", "media")
 P("A doutrina organiza a iniciativa em três pares. Não é preciso decorar nomes difíceis: basta perceber que cada par responde a uma pergunta "
   "diferente. <b>De onde vem a proposta?</b> De dentro ou de fora do Parlamento. <b>Sobre o que se pode propor?</b> Sobre quase tudo "
@@ -91,6 +92,7 @@ callout("caso", [
 P("As regras de iniciativa da Constituição Federal valem também para as Constituições Estaduais e as Leis Orgânicas, pelo princípio da simetria. "
   "Assim, o que é reservado ao Presidente na esfera federal é reservado ao Governador no Estado e ao Prefeito no Município.")
 
+callout("pal", ["<b>Vício de iniciativa</b> é o defeito de ter o projeto apresentado por quem não podia. <b>Convalidar</b> seria \"consertar\" o defeito depois. Exemplo: um deputado propõe lei que aumenta o salário de servidores do Executivo; o Presidente gosta e sanciona. A lei continua inconstitucional: a sanção <b>não conserta</b> o defeito de origem."])
 H2("Por qual Casa o projeto começa", "c2-esp-b", "alta")
 P("O Congresso tem duas Casas, e o projeto precisa começar por uma delas. A regra é intuitiva: o deputado apresenta na Câmara, onde trabalha; "
   "o senador apresenta no Senado. A dúvida surge para quem <b>não é parlamentar</b>. Para esses, a Constituição escolheu uma porta única: "
@@ -118,6 +120,7 @@ callout("ana", [
     "- <b>\"A assembleia\"</b> é o <b>Congresso</b>, que discute e pode aprovar, mudar ou rejeitar a proposta."])
 ill("Iniciativa popular (art. 61, § 2º)", 96, popular_fn,
     caption="1% do eleitorado nacional, espalhado por pelo menos 5 Estados, com no mínimo 0,3% dos eleitores de cada um.")
+callout("pal", ["<b>Eleitorado nacional</b> é o total de pessoas aptas a votar. A iniciativa popular exige assinaturas de <b>1%</b> desse total, espalhadas por <b>pelo menos 5 Estados</b>, com <b>0,3%</b> dos eleitores de cada um. Exemplo: a Lei da Ficha Limpa nasceu de um projeto com assinaturas colhidas pelo país inteiro."])
 H2("Regras do projeto popular", "c2-pop-b", "alta")
 B("Trata de <b>um só assunto</b>, para que o eleitor saiba exatamente o que está assinando.")
 B("<b>Não pode ser rejeitado por vício de forma</b>: se a redação tiver defeitos técnicos, a Câmara os corrige (Lei 9.709/98).")
@@ -165,6 +168,7 @@ P("Dois complementos técnicos. Primeiro, em projeto de iniciativa exclusiva do 
   "não pode tratar diretamente de assunto de iniciativa do Governador: seria um drible, porque a Assembleia aprovaria pela via da emenda à "
   "Constituição o que não poderia propor por lei.")
 
+callout("pal", ["<b>Simetria</b> quer dizer espelho: Estados e Municípios repetem a regra federal. Se só o Presidente propõe lei sobre servidores federais, só o Governador propõe sobre servidores estaduais e só o Prefeito sobre os municipais. Exemplo: lei de iniciativa de vereador que fixa o horário de trabalho dos servidores da Prefeitura é inconstitucional."])
 H2("Criar despesa não é o mesmo que invadir a iniciativa", "c2-priv-c", "altissima")
 P("Aqui mora a pegadinha mais moderna. Quase toda lei gera algum gasto: uma lei que obriga a colocar placas de sinalização, que cria uma campanha "
   "de vacinação, que exige um intérprete de Libras em eventos públicos. Se toda lei que gera despesa fosse de iniciativa do Executivo, os "
@@ -255,6 +259,7 @@ P("Ter a iniciativa reservada significa também escolher <b>quando</b> propor. P
 B("Uma lei que diz \"o Poder Executivo enviará, em 90 dias, projeto de lei sobre…\" é inconstitucional (ADI 4.052).")
 B("O Judiciário pode apenas <b>declarar a mora</b>, por ADO ou mandado de injunção, sem obrigar o envio do projeto.")
 B("A exceção são os prazos que a própria Constituição fixa, como os das leis orçamentárias (iniciativa vinculada).")
+callout("pal", ["<b>Emenda parlamentar</b> é a mudança que deputados e senadores fazem no texto de um projeto. <b>Pertinência temática</b> é a emenda tratar do <b>mesmo assunto</b> do projeto. Exemplo: no projeto do Presidente sobre carreira da Polícia Federal, um deputado inclui um artigo sobre o horário dos bancos: é emenda sem pertinência, o chamado \"jabuti\"."])
 H2("Emenda parlamentar em projeto de iniciativa reservada", "c2-emen-b", "altissima")
 P("Se o Presidente tem a iniciativa reservada, o Congresso fica de mãos atadas? Não. O Parlamento continua sendo o lugar onde a lei é "
   "discutida e, por isso, <b>pode emendar e pode rejeitar</b> o projeto do Presidente. O que ele não pode é usar a emenda para fazer o que "

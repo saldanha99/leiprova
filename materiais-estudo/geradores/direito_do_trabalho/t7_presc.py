@@ -36,6 +36,7 @@ callout("caso", [
     "diante, os 5 anos anteriores ao ajuizamento. As de 2015 a 2020 estão prescritas."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["São dois prazos que correm juntos. <b>Bienal</b>: o empregado tem <b>2 anos</b>, depois de sair, para entrar com a ação. <b>Quinquenal</b>: a ação alcança só os <b>últimos 5 anos</b>, contados para trás <b>da data do ajuizamento</b>. Exemplo: Ana saiu em janeiro de 2026 e processa em dezembro de 2027; cobra as horas extras de dezembro de 2022 em diante."])
 H1("Prescrição total, parcial e casos especiais", "c7-tot", kicker="Capítulo VII · Hipóteses particulares")
 H2("Ato único ou lesão que se renova", "c7-tot-a", "media")
 P("Quando o empregador <b>altera ou descumpre</b> o que foi combinado, a pergunta é: a lesão aconteceu uma vez só, ou se repete "
@@ -53,6 +54,7 @@ B("<b>Equiparação salarial</b> e <b>desvio de função</b>: prescrição <b>pa
 B("<b>Prescrição intercorrente</b>: ocorre no curso da <b>execução</b>, em <b>2 anos</b>, quando o exequente deixa de cumprir uma "
   "determinação do juiz; pode ser declarada de ofício (art. 11-A). É tema mais processual.")
 B("<b>Decadência</b>: o inquérito para apurar falta grave do estável deve ser ajuizado em <b>30 dias</b> da suspensão do empregado (art. 853).")
+callout("pal", ["<b>Prescrição total</b>: o direito nasce de um <b>ato único</b> do patrão, e o prazo corre dele. <b>Parcial</b>: a lesão <b>se renova</b> todo mês, e só as parcelas antigas prescrevem (Súmula 294 do TST). Exemplo: o corte de um adicional que estava na lei prescreve mês a mês; a alteração de um benefício criado só no contrato prescreve de uma vez."])
 H2("A prescrição do FGTS", "c7-tot-b", "alta")
 callout("stf", [
     "<b>ARE 709.212 (2014): o fim dos 30 anos.</b> Por décadas, a cobrança dos depósitos do FGTS não feitos prescrevia em 30 anos, "
@@ -67,6 +69,7 @@ B("O FGTS sobre parcelas que o empregado <b>nunca recebeu</b> segue a prescriç�
   "prescreve o FGTS sobre ela (Súmula 206).")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Para cobrar <b>depósitos de FGTS não feitos</b>, vale a regra geral: <b>2 anos</b> após o fim do contrato e os <b>últimos 5 anos</b> (STF, ARE 709.212, com regra de transição; Súmula 362 do TST). Antes era 30 anos. Exemplo: o empregado que descobre, ao sair, 8 anos sem depósito só cobra os últimos 5 (respeitada a transição)."])
 H1("Grupo econômico e sucessão", "c7-grupo", kicker="Capítulo VII · Art. 2º, §§ 2º e 3º, e art. 448-A")
 H2("Grupo econômico", "c7-grupo-a", "alta")
 P("Quando várias empresas formam um <b>grupo econômico</b>, todas respondem <b>solidariamente</b> pelas dívidas trabalhistas de "
@@ -83,6 +86,7 @@ callout("stf", [
     "O STF decidiu que, em regra, a execução <b>não pode</b> ser dirigida contra empresa do grupo que <b>não participou da fase de "
     "conhecimento</b>. As exceções são a <b>sucessão empresarial</b> e o <b>abuso da personalidade jurídica</b>, apurados em incidente "
     "próprio. Lição prática: o advogado deve incluir no processo, desde a petição inicial, todas as empresas do grupo."])
+callout("pal", ["<b>Grupo econômico</b> são empresas ligadas, sob comando comum ou com interesse integrado e atuação conjunta. Elas respondem <b>solidariamente</b>: o empregado cobra de qualquer uma. Ter <b>os mesmos sócios</b>, sozinho, não basta (art. 2º, § 3º). Exemplo: a padaria e o mercado do mesmo grupo, com caixa e gerência comuns."])
 H2("Sucessão de empregadores", "c7-grupo-b", "media")
 P("A venda da empresa, a mudança dos donos ou da forma societária <b>não afeta</b> os contratos de trabalho nem os direitos "
   "adquiridos dos empregados (arts. 10 e 448). Quem compra a empresa compra também as dívidas trabalhistas.")
@@ -92,6 +96,7 @@ B("Quem arremata uma unidade produtiva isolada em <b>recuperação judicial</b> 
   "(Lei 11.101/2005, arts. 60 e 141).")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Sucessão</b> é a troca do dono do negócio. Para o empregado, nada muda: o <b>novo dono</b> (sucessor) responde por todas as dívidas trabalhistas, inclusive as antigas. O antigo (sucedido) só responde junto se houver <b>fraude</b> (art. 448-A). Exemplo: o restaurante foi vendido; o garçom cobra do novo proprietário as horas extras do ano anterior."])
 H1("Sócio retirante", "c7-socio", kicker="Capítulo VII · Art. 10-A")
 H2("Por quanto tempo o ex-sócio responde", "c7-socio-a", "alta")
 P("O sócio que deixa a sociedade continua respondendo pelas dívidas trabalhistas do <b>tempo em que era sócio</b>, mas com dois "
@@ -109,6 +114,7 @@ callout("caso", [
 callout("mem", ["Retirante: <b>subsidiário, 2 anos, último da fila</b>. Com fraude: <b>solidário</b>."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["O <b>sócio retirante</b> (o que saiu da sociedade) responde pelas dívidas do tempo em que era sócio, mas só em ações propostas até <b>2 anos</b> depois de registrada a saída, e por último: primeiro a empresa, depois os sócios atuais. Se saiu para fraudar, responde <b>junto</b> com a empresa. Exemplo: sócio que saiu em 2023 não responde por ação ajuizada em 2026."])
 H1("Terceirização e outras responsabilidades", "c7-terc", kicker="Capítulo VII · Quem mais paga a conta")
 H2("A tomadora de serviços", "c7-terc-a", "alta")
 P("Na terceirização lícita, a empresa contratante responde <b>subsidiariamente</b> pelas obrigações trabalhistas do período em "
@@ -127,6 +133,7 @@ callout("cor", [
     "- <b>Antes (posição que prevalecia no TST)</b>: o ente público, por ter os documentos do contrato e pelo princípio da aptidão para a prova.",
     "- <b>Hoje (STF, Tema 1.118, vinculante)</b>: o <b>trabalhador</b> deve provar a conduta negligente do ente público e o nexo com o dano.",
     "Na prova, a resposta é a do STF."])
+callout("pal", ["Quando a tomadora é o <b>poder público</b>, a responsabilidade <b>não é automática</b>: é preciso provar que ele <b>falhou na fiscalização</b> da terceirizada, e esse ônus é do <b>trabalhador</b> (STF, Temas 246 e 1.118). Exemplo: a faxineira terceirizada da Prefeitura só cobra da Prefeitura se mostrar que ela sabia dos salários atrasados e nada fez."])
 H2("Outros casos de responsabilidade", "c7-terc-c", "media")
 table([["Situação", "Responsabilidade", "Base"],
        ["Empresas do mesmo grupo econômico", "<b>Solidária</b>", "Art. 2º, § 2º"],

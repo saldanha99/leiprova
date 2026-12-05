@@ -261,7 +261,7 @@ opener("§", "Introdução", "Antes de abrir<br/>o dossiê",
        ["O guia anterior seguiu a lei pela fábrica. Este mostra a própria fábrica: quem trabalha no Congresso, como ele se "
         "organiza, que poderes tem para investigar e julgar e que proteções os parlamentares carregam.",
         "Fecha com o Tribunal de Contas, o órgão que confere as contas de quem gasta dinheiro público."],
-       [("Como usar este guia", "como-usar"), ("O mapa: o Congresso em três chapéus", "mapa"),
+       [("Como usar este guia", "como-usar"), ("Pequeno dicionário do Legislativo", "dic"), ("O mapa: o Congresso em três chapéus", "mapa"),
         ("O que mudou e o que corrigir no material", "mudou")],
        "doc", "Introdução", "intro")
 
@@ -288,14 +288,15 @@ callout("fgv", [
     "Os números vêm da leitura das 60 questões de Constitucional do 38º ao 47º Exame no acervo público das provas. A classificação "
     "por tema é deste guia, e não da FGV."])
 H3("As caixas de leitura")
-desc = {"key": "o conceito que você precisa entender primeiro.",
+desc = {"pal": "os termos jurídicos traduzidos para o português do dia a dia, com exemplo.",
+        "key": "o conceito que você precisa entender primeiro.",
         "ex": "uma situação concreta que mostra a regra funcionando.",
         "fgv": "como o tema aparece na prova e a pegadinha mais comum.",
         "corr": "um ponto do material original que está errado ou impreciso.",
         "upd": "decisão do STF ou fato posterior ao material.",
         "mem": "macetes, siglas e números para decorar.",
         "low": "conteúdo que a OAB quase não cobra, explicado de forma curta."}
-for k in ["key", "ex", "fgv", "corr", "upd", "mem", "low"]:
+for k in ["pal", "key", "ex", "fgv", "corr", "upd", "mem", "low"]:
     edge, bg, label = KIND[k]
     if k == "upd":
         label = UPD
@@ -315,6 +316,28 @@ B("Cada capítulo termina com <b>flashcards</b> em forma de carta de baralho. To
 callout("key", ["Aviso honesto: leis e julgados mudam. Antes da prova, confira a lei seca no site do Planalto. "
                 "Este guia é material de estudo e não substitui a leitura da Constituição."])
 
+# ---------------------------------------------------------------------
+H1("Pequeno dicionário do Legislativo", "dic", kicker="Introdução · Para quem está vendo o Poder Legislativo pela primeira vez")
+P("O Poder Legislativo tem vocabulário próprio, e muita questão derruba o candidato só porque ele não entendeu uma palavra. Leia esta "
+  "página antes de começar e volte a ela sempre que um termo travar a leitura.", "lead")
+table([["Termo", "O que quer dizer", "Exemplo"],
+       ["<b>Congresso Nacional</b>", "A soma das duas Casas: <b>Câmara dos Deputados</b> (representa o povo) e <b>Senado</b> (representa os Estados)", "513 deputados e 81 senadores"],
+       ["<b>Bicameralismo</b>", "Sistema com <b>duas Casas</b> que se conferem", "O projeto aprovado na Câmara vai ao Senado"],
+       ["<b>Legislatura</b> / <b>sessão legislativa</b>", "Legislatura: período de <b>4 anos</b>. Sessão legislativa: o <b>ano de trabalho</b> (2/2 a 17/7 e 1º/8 a 22/12)", "A 57ª legislatura vai de 2023 a 2027"],
+       ["<b>Mesa</b>", "A <b>diretoria</b> de cada Casa: presidente, vices e secretários", "O Presidente da Câmara comanda a Mesa da Câmara"],
+       ["<b>Quórum</b>", "O <b>número mínimo</b> de presentes ou de votos", "Sem metade dos deputados presentes, não há votação"],
+       ["<b>CPI</b>", "<b>Comissão Parlamentar de Inquérito</b>: grupo de parlamentares que <b>investiga</b> um fato", "CPI da Pandemia, de 2021"],
+       ["<b>Reserva de jurisdição</b>", "O que <b>só um juiz</b> pode determinar, nem a CPI pode", "Grampo telefônico e prisão preventiva"],
+       ["<b>Imunidade material</b>", "O parlamentar <b>não responde</b> por opiniões, palavras e votos ligados ao mandato", "Deputado critica um ministro na tribuna"],
+       ["<b>Imunidade formal</b>", "Proteções quanto à <b>prisão</b> e ao <b>andamento do processo</b>", "Só prisão em flagrante de crime inafiançável"],
+       ["<b>Foro por prerrogativa de função</b>", "O direito de ser julgado <b>direto por um tribunal</b> por causa do cargo", "Deputado federal é julgado pelo STF"],
+       ["<b>Crime de responsabilidade</b>", "Infração <b>política</b> de autoridade, que leva ao <b>impeachment</b>", "Atentar contra a lei orçamentária"],
+       ["<b>Sabatina</b>", "A <b>entrevista</b> do Senado antes de aprovar um nome indicado", "Indicado ao STF é sabatinado na CCJ"],
+       ["<b>Tribunal de Contas</b>", "Órgão técnico que <b>fiscaliza o dinheiro público</b> e ajuda o Legislativo", "TCU analisa as contas do Presidente"],
+       ["<b>Parecer prévio</b>", "Opinião técnica do Tribunal de Contas, que <b>outro órgão</b> usa para julgar", "O Congresso julga as contas do Presidente"]],
+      [0.24, 0.46, 0.30])
+callout("pal", ["Ao longo do guia, a caixa <b>EM PALAVRAS SIMPLES</b> repete essa tradução no ponto em que o termo aparece, sempre com um "
+                "exemplo. Se a regra técnica parecer difícil, leia primeiro essa caixa e só depois volte à regra."])
 H1("O mapa: o Congresso em três chapéus", "mapa", kicker="Introdução")
 P("Imagine o Congresso Nacional como uma pessoa que usa três chapéus. Quase toda questão deste tema pergunta qual chapéu "
   "ele está usando e se o chapéu cabe na situação.", "lead")
@@ -417,6 +440,7 @@ table([["Poder", "Típica", "Atípica (exemplos)"],
        ["Executivo", "Administrar e governar", "Legislar por medida provisória e lei delegada"],
        ["Judiciário", "Julgar", "Nomear os próprios servidores; elaborar o regimento interno"]],
       [0.2, 0.25, 0.55], first_col_bold=True)
+callout("pal", ["<b>Função típica</b> é o trabalho principal de cada Poder; <b>atípica</b> é o trabalho \"emprestado\" de outro. O Legislativo faz leis e fiscaliza (típicas), mas também administra seus servidores e julga o Presidente no impeachment (atípicas). Exemplo: quando o Senado julga o Presidente, ele age como um tribunal."])
 H2("Freios e contrapesos", "c1-sep-c", "media")
 callout("ana", [
     "O <b>cofre de um banco</b> só abre com <b>duas chaves</b>, guardadas por pessoas diferentes. Nenhuma das duas, sozinha, consegue "
@@ -458,6 +482,7 @@ callout("key", ["<b>Os Municípios não participam</b> da formação da vontade 
 B("Estados, DF e Municípios têm Legislativo <b>unicameral</b>: Assembleia Legislativa, Câmara Legislativa e Câmara de Vereadores.")
 B("O bicameralismo combina com a federação, mas não depende dela: o Reino Unido é Estado unitário e tem duas câmaras.")
 B("O argumento a favor vem de Montesquieu: com duas Casas, fica mais difícil unir o Legislativo para oprimir o povo, e a segunda Casa modera a primeira.")
+callout("pal", ["<b>Bicameralismo federativo</b> quer dizer duas Casas com papéis diferentes: a <b>Câmara</b> representa o <b>povo</b> (mais deputados onde há mais gente) e o <b>Senado</b> representa os <b>Estados</b> (3 senadores para cada um, seja São Paulo ou Roraima). Exemplo: o Acre e São Paulo têm o mesmo peso no Senado."])
 H2("Como as Casas trabalham juntas", "c1-est-b", "media")
 P("Em regra, Câmara e Senado trabalham <b>separados</b>, em momentos diferentes. Há duas exceções:")
 table([["Forma", "Como funciona", "Quando acontece"],
@@ -505,6 +530,7 @@ H2("Legislatura não é mandato", "c1-cas-b", "media")
 B("<b>Legislatura</b>: período de <b>4 anos</b>, que coincide com o mandato dos deputados (art. 44, parágrafo único).")
 B("O senador exerce mandato por <b>duas legislaturas</b>.")
 B("<b>Sessão legislativa</b> é o ano de trabalho dentro da legislatura (Capítulo II).")
+callout("pal", ["<b>Legislatura</b> é o período de <b>4 anos</b> que coincide com o mandato do deputado. O <b>senador</b> tem mandato de <b>8 anos</b>, ou seja, duas legislaturas; por isso o Senado se renova em <b>1/3</b> e <b>2/3</b>, alternadamente, a cada 4 anos. Exemplo: em 2022 cada Estado elegeu 1 senador; em 2026, elege 2."])
 H2("Número de deputados", "c1-cas-c", "media")
 P("A Constituição fixa o número de <b>senadores</b> (3 por Estado e DF), mas não o de deputados. O total e a divisão por Estado "
   "ficam para <b>lei complementar</b>, proporcional à população, com ajustes no ano anterior às eleições e o limite de <b>8 a 70</b> por Estado. Hoje vale a LC 78/93.")
@@ -569,6 +595,7 @@ H2("Mesa das Assembleias: eleições na época certa", "c2-org-b", "media")
 B("A Constituição Estadual <b>não pode</b> marcar, no início da legislatura, a eleição das Mesas dos <b>dois biênios</b> de uma vez (ADI 7.350, 2024).")
 B("A eleição do segundo biênio só pode ocorrer <b>a partir de outubro do ano anterior</b> ao novo mandato (ADI 7.733, 2024).")
 callout("key", ["A lógica é a mesma das eleições gerais: o voto deve estar perto do mandato, para refletir a vontade atual da Casa e permitir avaliar quem está no cargo."])
+callout("pal", ["<b>Mesa</b> é a <b>diretoria</b> da Casa: o presidente, os vice-presidentes e os secretários, eleitos para <b>2 anos</b>, sem reeleição para o mesmo cargo na eleição seguinte (dentro da mesma legislatura). Exemplo: o Presidente da Câmara, que decide o que entra na pauta, é o chefe da Mesa."])
 H2("Comissões", "c2-org-c", "media")
 P("São grupos menores de parlamentares que estudam os projetos e dão parecer. Também fazem audiências públicas, convocam Ministros e ouvem autoridades e cidadãos.")
 B("<b>Permanentes:</b> atravessam as legislaturas. Ex.: Comissão de Constituição e Justiça.")
@@ -589,6 +616,7 @@ callout("caso", [
     "<i>Caso fictício.</i> No Senado (81 membros), estão presentes 45 senadores e se vota um projeto de lei ordinária. O resultado é 20 votos a "
     "favor, 15 contra e 10 abstenções. O projeto está <b>aprovado</b>: havia maioria absoluta presente (mais de 41) e a proposta recebeu "
     "mais votos favoráveis do que contrários. Se o projeto fosse de <b>lei complementar</b>, estaria rejeitado: precisaria de 41 votos \"sim\"."])
+callout("pal", ["São dois números diferentes. Para <b>abrir a votação</b>, precisa estar presente a <b>maioria absoluta</b> (257 deputados). Para <b>aprovar</b>, basta a <b>maioria dos votos</b> de quem está ali. Exemplo: com 300 deputados presentes, o projeto de lei ordinária passa com 151 votos \"sim\"; com 200 presentes, nem se vota."])
 H1("Reuniões e sessões extraordinárias", "c2-reu", kicker="Capítulo II · Material, itens 2.9 e 2.9.1 · art. 57")
 H2("O calendário do Congresso", "c2-reu-a", "alta")
 P("O Congresso trabalha num calendário anual, como uma escola: tem dois \"semestres\" e duas pausas. Os períodos de trabalho formam a "
@@ -599,6 +627,7 @@ ill("A sessão legislativa ordinária", 112, session_fn,
 B("A <b>sessão legislativa ordinária</b> é o ano de trabalho: de <b>2 de fevereiro a 17 de julho</b> e de <b>1º de agosto a 22 de dezembro</b>.")
 B("O primeiro período não termina sem a aprovação do projeto de <b>Lei de Diretrizes Orçamentárias</b>.")
 B("Nos recessos, o Congresso pode ser chamado em <b>sessão legislativa extraordinária</b>.")
+callout("pal", ["<b>Recesso</b> é a pausa entre os períodos da sessão legislativa (de 18 a 31 de julho e de 23 de dezembro a 1º de fevereiro). <b>Sessão extraordinária</b> é o Congresso trabalhar no recesso, só para o assunto da convocação, <b>sem receber nada a mais</b> por isso. Exemplo: em janeiro, o Presidente convoca o Congresso para votar uma reforma urgente; a convocação precisa ser aprovada pela maioria absoluta de cada Casa."])
 H2("Quem convoca e quando", "c2-reu-b", "alta")
 table([["Quem convoca", "Para quê", "Precisa de confirmação?"],
        ["<b>Presidente do Senado</b>", "Estado de defesa, intervenção federal, pedido de estado de sítio; compromisso e posse do Presidente e do Vice",
@@ -670,6 +699,7 @@ callout("stf", [
     "<b>MS 37.760 (2021): a CPI da Covid.</b> Com as assinaturas reunidas, o Presidente do Senado adiava a instalação, alegando que não era o "
     "momento, por causa da pandemia. Dois senadores impetraram mandado de segurança. O STF mandou instalar: cumpridos os três requisitos, a "
     "instalação é <b>obrigatória</b>, e o Presidente da Casa não faz juízo de conveniência."])
+callout("pal", ["<b>CPI</b> é uma investigação feita por parlamentares, com <b>poderes de juiz para colher provas</b>. Para criar, bastam <b>1/3 das assinaturas</b> da Casa (171 deputados ou 27 senadores), um <b>fato determinado</b> e um <b>prazo certo</b>. A maioria não pode impedir: é um direito da minoria. Exemplo: a oposição colhe 27 assinaturas no Senado e a CPI precisa ser instalada."])
 H2("Fato determinado", "c3-cri-b", "alta")
 B("Pode ser um fato ou vários ligados por um ponto comum.")
 B("A CPI pode investigar o que se liga, direta ou indiretamente, ao fato principal, mas <b>não pode ampliar</b> a investigação para outro assunto.")
@@ -713,6 +743,7 @@ callout("caso", [
     "pessoas, com a justificativa genérica \"para apurar os fatos\". Um dos atingidos é um cozinheiro de escola sem relação com contratos. "
     "Ele pode ir ao Tribunal de Justiça: a quebra é nula para ele, porque não houve <b>fundamentação individual</b>. Para o empresário cuja "
     "empresa recebeu os pagamentos suspeitos, com indícios descritos na decisão, a quebra seria válida."])
+callout("pal", ["<b>Quebrar o sigilo</b> é ter acesso a dados que a pessoa guarda em segredo: extratos bancários, declarações de imposto, lista de ligações feitas. A CPI pode, com decisão fundamentada. Já <b>escutar a conversa</b> (interceptação telefônica) é <b>reserva de jurisdição</b>: só o juiz manda. Exemplo: a CPI pode saber para quem o investigado ligou, mas não o que ele disse."])
 H2("CPIs de Estados e Municípios", "c3-pod-b", "media")
 B("<b>CPI estadual</b> tem os mesmos poderes da federal, por simetria, e pode quebrar sigilo bancário (ACO 730, 2004).")
 B("Sobre a <b>CPI municipal</b>, há ministros que negam a quebra de sigilo bancário, porque o Município não tem Judiciário próprio. É tema controvertido.")
@@ -747,6 +778,7 @@ callout("cor", [
     "incrimine. Vários habeas corpus de 2021 garantiram o silêncio, e não a ausência.",
     "- <b>Para a prova:</b> o que é pacífico é o <b>direito ao silêncio</b> e a assistência de advogado. Se a questão perguntar da condução "
     "coercitiva do investigado, a resposta esperada é que ela não cabe."])
+callout("pal", ["<b>Direito ao silêncio</b> é não responder ao que possa incriminar a própria pessoa. <b>Testemunha</b> conta o que sabe e precisa dizer a verdade; <b>investigado</b> pode ficar calado sobre os fatos que o comprometem. Exemplo: um advogado acompanha o empresário investigado na CPI e o orienta a não responder sobre os pagamentos suspeitos; ele não pode ser preso por isso."])
 H1("O que a CPI não pode e o controle judicial", "c3-nao", kicker="Capítulo III · Material, itens 2.10.5 a 2.10.7")
 H2("As proibições", "c3-nao-a", "alta")
 dark_grid([("Prisão", "Só em flagrante. Nenhuma outra espécie."),
@@ -761,6 +793,7 @@ B("A CPI é extensão da Casa que a criou. A CPI do Congresso é controlada <b>d
 B("No MS, a autoridade coatora é o <b>Presidente da CPI</b>, e não a Mesa da Casa.")
 B("Terminada a CPI, o MS e o HC <b>perdem o objeto</b>, tenha ou não sido aprovado o relatório final (regra geral).")
 callout("ex", ["Uma CPI do Senado quebra o sigilo bancário de um empresário sem dizer por quê. O advogado impetra <b>mandado de segurança no STF</b> contra o <b>Presidente da CPI</b>."])
+callout("pal", ["Quem controla a CPI é o <b>Judiciário</b>, pelo <b>mandado de segurança</b> (contra quebra de sigilo sem motivo) e pelo <b>habeas corpus</b> (contra ameaça à liberdade). CPI do Congresso é controlada pelo <b>STF</b>. Exemplo: o advogado do investigado impetra HC no STF para garantir que ele possa ficar calado e sair do depoimento."])
 H2("Leis estaduais e a CPI", "c3-nao-c", "baixa")
 P("Lei estadual não pode impor ao Ministério Público deveres de prioridade e de prestar contas à Assembleia sobre as conclusões das CPIs. "
   "Invade a competência da União para legislar sobre processo e a autonomia do MP (ADI 3.041).")
@@ -814,6 +847,7 @@ table([["", "Art. 48", "Art. 49"],
        ["Quórum", "O da lei (em regra, maioria simples)", "Maioria simples nas duas Casas"]],
       [0.22, 0.39, 0.39], first_col_bold=True)
 callout("mem", ["Art. <b>48</b> = lei, <b>com</b> o Presidente. Art. <b>49</b> = decreto legislativo, <b>sem</b> o Presidente."])
+callout("pal", ["<b>Com sanção</b> (art. 48): o Congresso aprova uma <b>lei</b> e o Presidente concorda ou veta. <b>Sem sanção</b> (art. 49): o Congresso decide <b>sozinho</b>, por <b>decreto legislativo</b>. Exemplo: o salário do Presidente é fixado pelo Congresso, sem sanção, porque seria estranho o próprio Presidente vetar o próprio salário."])
 H2("Art. 48: dispor sobre as matérias da União", "c4-cn-b", "media")
 P("A lista é <b>exemplificativa</b> e trata de matérias de interesse da União. Os itens principais:")
 table([["Tema", "Exemplos do art. 48"],
@@ -868,6 +902,7 @@ callout("stf", [
     "O STF fixou o roteiro. A <b>Câmara</b> apenas <b>autoriza</b>, por 2/3. O <b>Senado</b> faz o seu próprio juízo de admissibilidade, por "
     "maioria simples, e só então instaura o processo; o afastamento do Presidente por até 180 dias começa nesse momento. A votação da comissão "
     "deveria ser <b>aberta</b>, sem chapa avulsa. O roteiro foi seguido em 2016."])
+callout("pal", ["No impeachment há duas etapas. A <b>Câmara autoriza</b> o processo por <b>2/3</b> (342 deputados): é como o porteiro que deixa entrar. O <b>Senado julga</b>, presidido pelo Presidente do STF; condena por <b>2/3</b> (54 senadores), com perda do cargo e <b>8 anos</b> de inabilitação. Exemplo: em 2016, a Câmara autorizou e o Senado condenou a Presidente Dilma Rousseff."])
 H1("Senado Federal", "c4-sf", kicker="Capítulo IV · Material, item 2.13 · art. 52")
 H2("O Senado como tribunal: o impeachment", "c4-sf-a", "altissima")
 P("O <b>impeachment</b> é o processo pelo qual o Presidente pode perder o cargo por cometer <b>crime de responsabilidade</b>: uma infração "
@@ -894,6 +929,7 @@ callout("cor", [
     "- <b>Posição que prevaleceu no Senado em 2016:</b> a Lei 1.079/1950 permitiria votações separadas. O STF não anulou a decisão, mas "
     "também não firmou tese a favor dela.",
     "- <b>Para a prova:</b> responda pela letra da Constituição: condenação = <b>perda do cargo + inabilitação</b>."])
+callout("pal", ["<b>Crime de responsabilidade</b> não é crime comum: é uma <b>infração política</b>, que leva à perda do cargo, e não à prisão. Exemplo: atentar contra a lei orçamentária, contra o livre exercício do Judiciário ou contra a probidade na administração."])
 H2("Aprovar nomes: as sabatinas", "c4-sf-b", "alta")
 callout("ana", [
     "Numa empresa, o <b>diretor-geral escolhe</b> o novo gerente financeiro, mas a nomeação só vale depois que o <b>conselho de administração "
@@ -910,6 +946,7 @@ B("<b>Procurador-Geral da República</b>;")
 B("titulares de outros cargos que a <b>lei</b> indicar, como dirigentes de agências reguladoras.")
 B("<b>Chefes de missão diplomática permanente</b>: voto secreto após arguição em sessão <b>secreta</b>.")
 callout("key", ["Essas nomeações são <b>atos compostos</b>: o Presidente escolhe e o Senado aprova."])
+callout("pal", ["<b>Sabatina</b> é a entrevista pública em que os senadores perguntam ao indicado antes de votar o nome dele. Exemplo: o Presidente indica um ministro do STF; o indicado responde às perguntas da Comissão de Constituição e Justiça e depois precisa da <b>maioria absoluta</b> do Senado (41 votos)."])
 H2("Finanças e outros poderes", "c4-sf-c", "media")
 B("Autorizar <b>operações externas</b> de natureza financeira de União, Estados, DF, Territórios e Municípios.")
 B("Fixar, por proposta do Presidente, limites globais da dívida consolidada; dispor sobre limites de crédito e garantias da União; limitar a dívida mobiliária de Estados, DF e Municípios.")
@@ -966,6 +1003,7 @@ B("A <b>incorporação às Forças Armadas</b>, mesmo em tempo de guerra, depend
 B("Como <b>testemunha</b> ou <b>vítima</b>, pode combinar dia, hora e local para ser ouvido (art. 221 do CPP). Como <b>investigado ou réu</b>, não tem essa vantagem.")
 B("Mesmo como réu, <b>não pode ser conduzido coercitivamente</b> ao interrogatório (Inq 2.839).")
 B("Perde a prerrogativa de marcar a data quem deixa passar <b>mais de 30 dias</b> sem indicar data ou sem comparecer, sem justa causa (AP 421 QO).")
+callout("pal", ["<b>Prerrogativa</b> é uma proteção dada ao <b>cargo</b>, para o parlamentar trabalhar sem medo; não é privilégio da pessoa. Por isso ela não pode ser <b>renunciada</b>. Exemplo: o deputado não pode abrir mão da imunidade para \"provar que é inocente\"."])
 H2("Imunidade material: liberdade para falar", "c5-mat-b", "altissima")
 P("\"Os Deputados e Senadores são <b>invioláveis, civil e penalmente</b>, por quaisquer de suas opiniões, palavras e votos\" (art. 53, <i>caput</i>).")
 P("Em palavras simples: o parlamentar pode dizer o que pensa, criticar, denunciar e votar como quiser, sem medo de ser processado por "
@@ -989,6 +1027,7 @@ ill("Onde a imunidade material protege", 165, two_panels(
                             "Entrevista sobre projeto em votação: protegida",
                             "Ofensa pessoal sem relação com a atividade política: não protegida"])),
     caption="A divulgação na internet de ofensas feitas na tribuna pode afastar a imunidade (PET 7.174, 2020).")
+callout("pal", ["<b>Inviolabilidade</b> (imunidade material) é não responder, nem na esfera <b>penal</b> nem na <b>civil</b>, por <b>opiniões, palavras e votos</b>. Dentro do Congresso, a proteção é ampla; fora dele, só vale se a fala tiver <b>ligação com o mandato</b>. Exemplo: imagine que um advogado processe um deputado por danos morais por uma crítica feita num discurso no plenário: a ação não prospera."])
 H2("Os limites que o STF impôs", "c5-mat-c", "alta")
 B("<b>PET 7.174 (2020):</b> deputado chamou artistas de \"bandidos\" na tribuna e <b>publicou o vídeo na internet</b>. O STF recebeu a queixa-crime: não havia ligação com o debate público e a divulgação levou a ofensa para fora do Parlamento.")
 B("<b>Caso Daniel Silveira (Inq 4.781, 2021, e AP 1.044, 2022):</b> vídeo com ameaças a ministros e defesa de medidas antidemocráticas. A imunidade <b>não protege ataques ao Estado Democrático de Direito</b>. Houve prisão em flagrante, por crime considerado inafiançável e permanente (o vídeo seguia no ar), e depois condenação.")
@@ -1039,6 +1078,7 @@ callout("stf", [
     "permanente (integrar organização criminosa) e que a situação era inafiançável na prática. O Senado votou em seguida e <b>manteve a prisão</b>.",
     "A decisão é citada como exemplo de <b>derrotabilidade</b>: a regra que só admite a prisão em flagrante de crime inafiançável foi "
     "afastada diante de uma situação excepcional que ela não tinha previsto. É um caso isolado, e não a regra."])
+callout("pal", ["<b>Crime inafiançável</b> é aquele em que a lei não admite pagar fiança para responder solto (racismo, tortura, tráfico, terrorismo, crimes hediondos, ação de grupos armados contra a ordem constitucional). <b>Flagrante</b> é pegar a pessoa cometendo o crime ou logo depois. Exemplo: o deputado preso em flagrante tem os autos enviados à Casa em <b>24 horas</b>; a Casa decide, pela maioria de seus membros, se mantém a prisão."])
 H2("Medidas cautelares diversas da prisão", "c5-for-b", "alta")
 P("O STF pode impor ao parlamentar as medidas do art. 319 do CPP, como o afastamento do mandato (ADI 5.526, 2017, caso Aécio Neves). Mas:")
 callout("key", ["Se a medida <b>impedir, direta ou indiretamente, o exercício do mandato</b>, o STF envia a decisão em <b>24 horas</b> à Casa, que pode <b>derrubá-la</b>. "
@@ -1072,6 +1112,7 @@ callout("caso", [
     "- A ação pela <b>corrupção de 2025</b> fica suspensa até o fim do mandato, e a prescrição também.",
     "- O <b>estelionato de 2021</b> não pode ser sustado: o crime é anterior à diplomação.",
     "- Se houvesse um <b>corréu sem mandato</b>, o processo dele continuaria normalmente."])
+callout("pal", ["<b>Sustar a ação</b> é parar o processo penal. Depois que o STF recebe a denúncia por crime cometido <b>após a diplomação</b>, um <b>partido político</b> pode pedir e a Casa, pela <b>maioria</b> de seus membros, suspende o processo enquanto durar o mandato. A prescrição também para. Exemplo: o crime de antes da diplomação não pode ser sustado."])
 H2("Estado de sítio", "c5-for-d", "media")
 P("As imunidades <b>continuam</b> durante o estado de sítio. Só podem ser suspensas pelo voto de <b>2/3 da Casa</b>, e apenas por atos praticados <b>fora do recinto</b> do Congresso que sejam incompatíveis com a medida (art. 53, § 8º).")
 
@@ -1093,6 +1134,7 @@ callout("stf", [
     "O STF restringiu o foro: ele vale só para crimes cometidos <b>durante o cargo e em razão dele</b>. Também fixou que, encerrada a instrução, "
     "a competência não muda mais, mesmo que o réu troque de cargo. Em 2025 (HC 232.627), o Tribunal acrescentou que o foro <b>continua</b> após "
     "a saída do cargo para os crimes funcionais."])
+callout("pal", ["<b>Foro por prerrogativa</b> é ser julgado diretamente pelo tribunal, sem passar pelo juiz de primeira instância. Para deputados e senadores, o tribunal é o <b>STF</b>, e só para crimes cometidos <b>durante o mandato e em razão dele</b>. Exemplo: o deputado que bateu o carro e feriu alguém no fim de semana responde na Justiça comum."])
 H2("Suplentes", "c5-foro-b", "media")
 P("O <b>suplente</b> não tem as prerrogativas do titular: nem imunidades, nem foro no STF (Inq 2.800). Ele só as adquire se <b>assumir</b> o mandato.")
 H2("Afastamento sem perda do mandato (art. 56)", "c5-foro-c", "alta")
@@ -1115,6 +1157,7 @@ table([["Desde a expedição do diploma", "Desde a posse"],
        ["", "Ser titular de <b>mais de um cargo ou mandato eletivo</b>"]],
       [0.5, 0.5])
 callout("mem", ["<b>D</b>iploma = <b>D</b>ois itens (contratos e cargos). <b>P</b>osse = <b>P</b>roprietário, <b>P</b>atrocínio, cargo <i>ad nutum</i> e mandato duplo."])
+callout("pal", ["<b>Incompatibilidade</b> é o que o parlamentar <b>não pode fazer</b> enquanto ocupa o cargo, porque haveria conflito de interesses. Exemplo: ser dono de empresa que tem contrato com o governo, ou ocupar cargo de confiança demissível <i>ad nutum</i> (sem justificativa) numa estatal."])
 H2("Perda do mandato (art. 55)", "c5-perda-b", "altissima")
 P("O mandato pode acabar antes do tempo por seis motivos, listados no art. 55. A Constituição os dividiu em dois grupos. No primeiro, a "
   "perda envolve uma <b>avaliação política</b> (o parlamentar quebrou o decoro? a condenação justifica a cassação?), e por isso quem decide "
@@ -1136,6 +1179,7 @@ ill("Quem decide a perda do mandato", 188, two_panels(
 B("O voto <b>aberto</b> na cassação veio com a EC 76/2013.")
 B("O STF <b>não revê o mérito</b> da cassação por quebra de decoro, mas controla as garantias formais, como a ampla defesa.")
 B("A decisão da <b>Justiça Eleitoral</b> que cassa o diploma deve ser cumprida <b>de imediato</b> pela Mesa, salvo se o recurso tiver efeito suspensivo (MS 27.613).")
+callout("pal", ["Dois caminhos de perda. A Casa <b>decide</b> (votação pela maioria absoluta) nos casos de incompatibilidade, quebra de decoro e condenação criminal definitiva. A Mesa apenas <b>declara</b> (ato automático) nos casos de faltas, perda dos direitos políticos e decisão da Justiça Eleitoral. Exemplo: o deputado faltou a mais de 1/3 das sessões do ano; a Mesa declara a perda, sem votação do plenário."])
 H2("Condenação criminal: a exceção das faltas", "c5-perda-c", "alta")
 P("Em regra, condenação criminal definitiva leva à perda pela <b>Casa</b> (inciso VI), que vota. Mas o STF criou um atalho:")
 callout("key", ["Se a pena em <b>regime fechado</b> obriga o parlamentar a faltar a <b>mais de 1/3 das sessões</b> (na prática, mais de 120 dias), a perda é <b>automática</b>, "
@@ -1154,6 +1198,7 @@ B("O processo se considera aberto quando a representação é recebida pela <b>M
 callout("ex", ["O deputado sabe que a Mesa vai receber o pedido de cassação amanhã e renuncia hoje: a renúncia vale. Se renunciar depois, ela fica suspensa: cassado, ele perde o mandato e fica inelegível."])
 callout("corr", ["O material (p. 38) liga a inelegibilidade de 8 anos ao art. 52, parágrafo único. O fundamento correto é a <b>Lei da Ficha Limpa</b> (LC 64/90, art. 1º, I, \"b\" para a cassação e \"k\" para a renúncia que tenta escapar dela)."])
 
+callout("pal", ["<b>Renunciar</b> é desistir do mandato. Para evitar a fuga, a renúncia de quem já responde a processo que pode levar à perda do mandato fica com os efeitos <b>suspensos</b> até o fim do processo. Exemplo: o deputado acusado de quebra de decoro renuncia na véspera da votação; a votação acontece mesmo assim."])
 H1("Deputados estaduais e vereadores", "c5-est", kicker="Capítulo V · Material, item 2.20 · arts. 27, § 1º, e 29, VIII")
 H2("Deputados estaduais e distritais", "c5-est-a", "alta")
 P("Têm as <b>mesmas prerrogativas</b> dos congressistas: imunidade material, imunidade formal, regras de perda do mandato, incompatibilidades (art. 27, § 1º). "
@@ -1230,6 +1275,7 @@ B("Prova disso: pelo art. 44, o Legislativo é exercido pelo Congresso, formado 
 B("O controle é, em regra, <b>posterior</b> (<i>a posteriori</i>), mas inspeções e auditorias podem ser feitas a qualquer tempo.")
 B("O TCU <b>não é pessoa jurídica</b>: não tem personalidade nem capacidade processual própria.")
 callout("key", ["As decisões do Tribunal de Contas <b>não são judiciais</b>. Ele examina a regularidade das contas; não condena ninguém criminal nem civilmente."])
+callout("pal", ["O <b>Tribunal de Contas</b> não é um tribunal do Judiciário, apesar do nome. É um órgão técnico que <b>auxilia</b> o Legislativo a fiscalizar o dinheiro público, sem ser subordinado a ele. Exemplo: o TCU pode multar o gestor que pagou uma obra superfaturada, mas não pode mandá-lo para a prisão."])
 H2("O que o Tribunal de Contas não pode", "c6-nat-b", "alta")
 dark_grid([("Contrariar a coisa julgada", "Não manda cortar vantagem garantida por decisão judicial definitiva (MS 23.665; RE 475.101)."),
            ("Quebrar sigilo bancário", "Não está entre os que podem requisitar dados bancários (MS 22.934, 2012)."),
@@ -1272,6 +1318,7 @@ callout("caso", [
     "equipamentos nunca entregues, e lhe aplica multa e débito.",
     "- No caso do <b>Presidente</b>, o parecer não decide nada: as contas só serão rejeitadas se o <b>Congresso</b> as julgar assim.",
     "- No caso do <b>diretor</b>, a decisão do TCU já vale e tem força de <b>título executivo</b>: a AGU pode cobrar o débito na Justiça."])
+callout("pal", ["<b>Parecer prévio</b> é uma opinião técnica: quem julga é <b>outro órgão</b>. As contas do Presidente recebem parecer do TCU e são <b>julgadas pelo Congresso</b>. Já as contas dos demais gestores (o diretor que assinou o contrato) são <b>julgadas pelo próprio Tribunal</b>. Exemplo: as contas do Prefeito recebem parecer do Tribunal de Contas e são julgadas pela Câmara Municipal, que só derruba o parecer com 2/3 dos vereadores."])
 H2("Os incisos do art. 71", "c6-comp-b", "alta")
 table([["Inciso", "Competência", "Em palavras simples"],
        ["I", "Apreciar as contas anuais do Presidente, por <b>parecer prévio</b> em 60 dias", "Opina; o Congresso julga."],
@@ -1294,6 +1341,7 @@ N(["No caso de <b>ato</b>, o próprio TCU susta (inciso X).",
    "Se Congresso e Executivo não agirem em <b>90 dias</b>, o Tribunal \"decidirá a respeito\"."])
 P("O sentido de \"decidirá a respeito\" é discutido. Parte da doutrina, como Ricardo Lobo Torres, diz que o TC aplica multas e ressarcimentos, sem sustar o contrato; outros admitem a suspensão.")
 callout("mem", ["<b>Ato</b>: o TC susta. <b>Contrato</b>: o Congresso susta; o TC entra depois de 90 dias de inércia."])
+callout("pal", ["<b>Sustar</b> é suspender o efeito. Se o problema é um <b>ato</b> (uma nomeação, um edital), o próprio Tribunal susta. Se é um <b>contrato</b>, quem susta é o <b>Congresso</b>; só se ele e o Executivo ficarem parados por 90 dias o Tribunal decide. Exemplo: o TCU encontra sobrepreço num contrato de obra e comunica ao Congresso para sustá-lo."])
 H2("Aposentadorias: registro e prazo de 5 anos", "c6-comp-d", "alta")
 B("A aposentadoria é ato <b>complexo</b>: o órgão concede, e o ato só se completa com o registro no TC.")
 B("No exame <b>inicial</b>, não há contraditório (Súmula Vinculante 3).")
@@ -1307,6 +1355,7 @@ callout("stf", [
     "O STF aplicou a <b>segurança jurídica</b>: o Tribunal de Contas tem <b>5 anos</b>, a partir da chegada do processo, para examinar a "
     "aposentadoria. Passado esse prazo, o ato se considera registrado, e a Administração só poderia revê-lo pelas vias próprias, com "
     "contraditório. O prazo foi tirado, por analogia, do Decreto 20.910/1932, que fixa a prescrição contra a Fazenda."])
+callout("pal", ["<b>Registrar</b> a aposentadoria é o Tribunal de Contas conferir se ela é legal e dar o \"carimbo\" final. O Tribunal tem <b>5 anos</b>, contados da chegada do processo, para fazer isso; depois, a aposentadoria se torna definitiva (STF, Tema 445). Exemplo: uma servidora se aposentou em 2018; se o processo chegou ao Tribunal em 2018 e ele nada decidiu até 2023, não pode mais cortar o benefício."])
 H2("Comissão mista de orçamento (art. 72)", "c6-comp-e", "baixa")
 P("Diante de indícios de despesa não autorizada, a comissão mista pede explicações à autoridade em <b>5 dias</b>. Sem resposta satisfatória, pede parecer ao TCU em "
   "<b>30 dias</b>. Se o gasto for irregular e puder causar dano grave, a comissão propõe ao Congresso a sustação.")
@@ -1332,6 +1381,7 @@ N(["brasileiro, com <b>mais de 35 e menos de 70 anos</b> (limite elevado de 65 p
    "<b>mais de 10 anos</b> de atividade que exija esses conhecimentos."])
 B("Os ministros têm as garantias e impedimentos dos <b>ministros do STJ</b>, inclusive a vitaliciedade desde a posse.")
 B("O <b>auditor</b> que substitui ministro tem as garantias do titular; nas demais funções, as de juiz de TRF.")
+callout("pal", ["O TCU tem <b>9 ministros</b>: <b>1/3</b> (3) escolhidos pelo <b>Presidente</b>, com aprovação do Senado (2 deles alternadamente entre auditores e membros do Ministério Público de Contas), e <b>2/3</b> (6) escolhidos pelo <b>Congresso</b>. Nos Estados, são <b>7 conselheiros</b>: 4 pela Assembleia e 3 pelo Governador (Súmula 653)."])
 H2("O que o STF decidiu", "c6-jur-b", "media")
 table([["Decisão", "Resultado"],
        ["TC estadual pode mandar os controles internos dos Poderes fazerem auditorias? (ADI 5.705, 2025)", "<b>Não</b>"],

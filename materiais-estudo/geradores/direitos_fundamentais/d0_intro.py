@@ -5,7 +5,7 @@ opener("§", "Introdução", "Antes de abrir<br/>o dossiê",
         "podem simplesmente apagá-los. Eles estão concentrados no Título II, do art. 5º ao art. 17.",
         "É o tema mais cobrado de Direito Constitucional na OAB. A FGV gosta de casos do cotidiano: a polícia que entra numa casa "
         "de madrugada, o cidadão que quer saber o que o governo guarda sobre ele, a pessoa que precisa de um remédio caro."],
-       [("Como usar este guia", "como-usar"), ("O peso de cada tema na prova", "peso"),
+       [("Como usar este guia", "como-usar"), ("Pequeno dicionário dos direitos", "dic"), ("O peso de cada tema na prova", "peso"),
         ("O mapa do Título II", "mapa")],
        "doc", "Introdução", "intro")
 
@@ -26,14 +26,15 @@ N(["<b>O conceito, em palavras simples</b>: o que é e para que serve.",
    "<b>O julgado narrado</b>, na caixa <font name=\"UI-SB\" size=\"7.6\" color=\"#2F4858\">%s</font>: qual era o conflito e o que o STF decidiu." % sp("O STF JÁ DECIDIU"),
    "<b>O conceito para fechar</b>, na caixa <font name=\"UI-SB\" size=\"7.6\" color=\"#7A1E2A\">%s</font>." % sp("CONCEITO PARA FECHAR")])
 H3("As outras caixas")
-desc = {"ex": "uma situação rápida que mostra a regra funcionando.",
+desc = {"pal": "os termos jurídicos traduzidos para o português do dia a dia, com exemplo.",
+        "ex": "uma situação rápida que mostra a regra funcionando.",
         "fgv": "como o tema aparece na prova e a pegadinha mais comum.",
         "corr": "uma correção do seu mapa de estudo ou de um engano comum.",
         "cor": "quando há divergência que a prova explora.",
         "upd": "mudança recente na Constituição, na lei ou na jurisprudência.",
         "mem": "macetes, siglas e números para decorar.",
         "low": "conteúdo que a OAB quase não cobra, explicado de forma curta."}
-for k in ["ex", "fgv", "corr", "cor", "upd", "mem", "low"]:
+for k in ["pal", "ex", "fgv", "corr", "cor", "upd", "mem", "low"]:
     edge, bg, label = KIND[k]
     B('<font name="UI-SB" size="7.6" color="%s">%s</font>  —  %s' % (edge, sp(label), desc[k]))
 H3("A parte interativa")
@@ -43,6 +44,28 @@ callout("key", ["Aviso honesto: os casos marcados como fictícios foram criados 
                 "contados de forma simplificada. Este guia é material de estudo e não substitui a leitura do art. 5º."])
 
 # ---------------------------------------------------------------------
+# ---------------------------------------------------------------------
+H1("Pequeno dicionário dos direitos", "dic", kicker="Introdução · Para quem está vendo os direitos fundamentais pela primeira vez")
+P("Os direitos fundamentais têm vocabulário próprio, e muita questão derruba o candidato só porque ele não entendeu uma palavra. Leia "
+  "esta página antes de começar e volte a ela sempre que um termo travar a leitura.", "lead")
+table([["Termo", "O que quer dizer", "Exemplo"],
+       ["<b>Direito</b> / <b>garantia</b>", "Direito: o <b>bem protegido</b>. Garantia: o <b>instrumento</b> que o protege", "Liberdade (direito) e habeas corpus (garantia)"],
+       ["<b>Titular</b>", "Quem <b>tem</b> o direito", "Brasileiros, estrangeiros e até empresas"],
+       ["<b>Eficácia horizontal</b>", "Direitos fundamentais valendo também <b>entre particulares</b>, não só contra o Estado", "O clube não expulsa sócio sem deixá-lo se defender"],
+       ["<b>Ponderação</b>", "Pesar dois direitos em choque e ver qual cede, <b>no caso concreto</b>", "Liberdade de imprensa x privacidade"],
+       ["<b>Ação afirmativa</b>", "Medida que trata <b>desigualmente os desiguais</b> para reduzir a desigualdade", "Cotas raciais na universidade"],
+       ["<b>Recepção</b>", "Uma lei antiga <b>continua valendo</b> porque combina com a Constituição nova", "Código Penal de 1940"],
+       ["<b>Flagrante delito</b>", "Pegar alguém <b>cometendo</b> o crime ou logo depois", "Polícia vê o tráfico pela janela"],
+       ["<b>Interceptação telefônica</b>", "<b>Ouvir</b> a conversa de alguém, sem que ele saiba; só com ordem judicial", "Grampo autorizado numa investigação de homicídio"],
+       ["<b>Remédio constitucional</b>", "Ação prevista na Constituição para <b>proteger</b> um direito", "HC, MS, MI, HD e ação popular"],
+       ["<b>Impetrar</b> / <b>paciente</b> / <b>impetrado</b>", "Impetrar é <b>propor</b> o remédio; paciente é quem sofre a ameaça; impetrado é a autoridade", "Advogado impetra HC em favor do preso"],
+       ["<b>Direito líquido e certo</b>", "Direito provado <b>só com documentos</b>, sem precisar de testemunha ou perícia", "Diploma e edital mostram que o candidato cumpre o requisito"],
+       ["<b>Norma regulamentadora</b>", "A lei que a Constituição <b>mandou fazer</b> para um direito funcionar", "A lei de greve dos servidores, que nunca veio"],
+       ["<b>Reserva do possível</b> / <b>mínimo existencial</b>", "O Estado tem <b>limites de orçamento</b>, mas não pode negar o <b>mínimo</b> para uma vida digna", "Vaga em creche"],
+       ["<b>Nato</b> / <b>naturalizado</b>", "Nato: brasileiro <b>de nascimento</b>. Naturalizado: estrangeiro que <b>se tornou</b> brasileiro", "Só o nato pode ser Presidente"]],
+      [0.24, 0.46, 0.30])
+callout("pal", ["Ao longo do guia, a caixa <b>EM PALAVRAS SIMPLES</b> repete essa tradução no ponto em que o termo aparece, sempre com um "
+                "exemplo. Se a regra técnica parecer difícil, leia primeiro essa caixa e só depois volte à regra."])
 H1("O peso de cada tema na prova", "peso", kicker="Introdução · Levantamento das 10 últimas provas")
 P("Para medir o peso de cada tema, foram lidas as <b>60 questões</b> de Direito Constitucional das <b>10 últimas provas</b> da 1ª fase, "
   "do <b>38º ao 47º Exame</b> (julho de 2023 a setembro de 2026). A prova é a mesma no Brasil inteiro, e Constitucional tem <b>6 questões</b> "

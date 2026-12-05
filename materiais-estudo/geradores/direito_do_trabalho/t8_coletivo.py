@@ -18,6 +18,7 @@ P("A Constituição garante a <b>liberdade sindical</b>: ninguém é obrigado a 
 B("<b>Categoria econômica</b>: a dos empregadores do mesmo ramo. <b>Categoria profissional</b>: a dos empregados desse ramo. "
   "<b>Categoria diferenciada</b>: a de profissões com estatuto próprio, como motoristas e secretárias, que se organizam à parte (art. 511).")
 B("O sindicato adquire personalidade sindical com o <b>registro no Ministério do Trabalho</b>, que verifica a unicidade (Súmula 677 do STF).")
+callout("pal", ["<b>Unicidade sindical</b>: só pode existir <b>um sindicato</b> da mesma categoria na mesma <b>base territorial</b>, que é no mínimo <b>um Município</b>. Exemplo: não pode haver dois sindicatos dos bancários em Campinas."])
 H2("As contribuições", "c8-sind-b", "alta")
 table([["Contribuição", "Quem paga", "Base"],
        ["<b>Sindical</b> (o antigo \"imposto sindical\")", "Só quem <b>autorizar prévia e expressamente</b>", "Arts. 578 e 579; ADI 5.794"],
@@ -33,6 +34,9 @@ callout("stf", [
     "Afinal, todos se beneficiam do que o sindicato negocia."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["- <b>Contribuição sindical</b> (o antigo \"imposto sindical\"): desde 2017, só com <b>autorização prévia e expressa</b> do empregado.",
+    "- <b>Contribuição assistencial</b>: pode ser cobrada de <b>todos</b> da categoria, sindicalizados ou não, se a norma coletiva prever e for garantido o <b>direito de oposição</b> (STF, Tema 935).",
+    "Exemplo: Ana não é sindicalizada; a convenção cria contribuição assistencial e ela pode apresentar sua oposição para não pagar."])
 H1("Convenção e acordo coletivo", "c8-inst", kicker="Capítulo VIII · Os instrumentos")
 H2("Quem assina e quem é alcançado", "c8-inst-a", "alta")
 table([["", "Convenção coletiva (CCT)", "Acordo coletivo (ACT)"],
@@ -53,6 +57,7 @@ callout("corr", ["Se a alternativa disser que, entre convenção e acordo, \"pre
                  "Hoje, o <b>acordo coletivo prevalece sempre</b> (art. 620)."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Convenção coletiva</b> é assinada <b>entre sindicatos</b> (dos empregados e das empresas) e vale para toda a categoria. <b>Acordo coletivo</b> é assinado pelo sindicato dos empregados com <b>uma ou mais empresas</b>. Havendo conflito, o <b>acordo prevalece</b> (art. 620). Exemplo: a convenção dá vale-refeição de R$ 30; o acordo da fábrica, R$ 25; vale o acordo."])
 H1("Vigência e ultratividade", "c8-vig", kicker="Capítulo VIII · Quanto tempo vale a norma coletiva")
 H2("No máximo 2 anos, e sem ultratividade", "c8-vig-a", "alta")
 P("A convenção e o acordo coletivo podem durar no máximo <b>2 anos</b>, e é <b>proibida a ultratividade</b> (art. 614, § 3º). "
@@ -68,6 +73,7 @@ callout("stf", [
     "uma regra que a lei não previa e que desestimulava a negociação. A Reforma de 2017 já tinha proibido a ultratividade no art. 614, § 3º."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Ultratividade</b> seria a norma coletiva continuar valendo <b>depois de vencida</b>, até a próxima. A CLT <b>proíbe</b> (art. 614, § 3º) e o STF confirmou (ADPF 323). A norma vale no máximo <b>2 anos</b>. Exemplo: a convenção de 2024-2026 venceu e não foi renovada; o vale-refeição que ela criou deixa de ser devido."])
 H1("O negociado sobre o legislado", "c8-neg", kicker="Capítulo VIII · Arts. 611-A e 611-B")
 H2("O que a norma coletiva pode mudar (art. 611-A)", "c8-neg-a", "altissima")
 P("Desde 2017, a convenção e o acordo coletivo <b>prevalecem sobre a lei</b> em vários temas. O art. 611-A traz uma lista "
@@ -84,6 +90,7 @@ B("Se a norma <b>reduzir o salário ou a jornada</b>, deve proteger os empregado
 B("Se uma cláusula for anulada, a <b>contrapartida</b> ligada a ela também é anulada, sem devolução do que foi pago (§ 4º).")
 B("Na ação para anular cláusula, os <b>sindicatos</b> que assinaram são litisconsortes necessários (§ 5º).")
 B("A Justiça do Trabalho analisa só os <b>elementos essenciais</b> do negócio jurídico, pelo princípio da <b>intervenção mínima</b> na autonomia coletiva (art. 8º, § 3º).")
+callout("pal", ["<b>Negociado sobre o legislado</b> quer dizer que a norma coletiva <b>prevalece sobre a lei</b> nos temas do art. 611-A, como banco de horas, intervalo de almoço de 30 minutos (jornada acima de 6 horas), plano de cargos e troca de feriado. O STF validou (Tema 1.046), desde que respeitados os direitos absolutamente indisponíveis. Exemplo: convenção reduz o almoço para 30 minutos: é válida."])
 H2("O que a norma coletiva não pode tirar (art. 611-B)", "c8-neg-b", "altissima")
 P("O art. 611-B traz uma lista <b>taxativa</b> (\"exclusivamente\") de direitos que não podem ser suprimidos nem reduzidos. Os mais cobrados:")
 table([["Grupo", "Direitos protegidos"],
@@ -119,6 +126,7 @@ callout("caso", [
     "de 30%: o mínimo de 50% está no art. 611-B, X."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["O art. 611-B lista o que a norma coletiva <b>não pode reduzir nem suprimir</b>: salário mínimo, 13º, FGTS, férias com 1/3, licença-maternidade, normas de saúde e segurança, entre outros. Atenção: regras de <b>duração do trabalho e intervalos não</b> são consideradas normas de saúde (parágrafo único). Exemplo: cláusula que acaba com o 13º é nula."])
 H1("Greve", "c8-greve", kicker="Capítulo VIII · Lei 7.783/1989")
 H2("Como a greve é legítima", "c8-greve-a", "media")
 P("A greve é a <b>suspensão coletiva, temporária e pacífica</b> da prestação de serviços, total ou parcial (art. 2º). É um direito "
@@ -134,6 +142,7 @@ B("É <b>abuso</b> manter a greve depois de acordo, convenção ou decisão da J
 B("O <b><i>lockout</i></b>, a paralisação feita pelo <b>empregador</b> para frustrar a negociação, é <b>proibido</b> e os salários do período são devidos (art. 17).")
 callout("mem", ["Greve: <b>48 h</b> de aviso; essencial: <b>72 h</b>. Suspende o contrato. Não pode dispensar nem substituir. <i>Lockout</i>: proibido."])
 
+callout("pal", ["<b>Greve</b> é a paralisação coletiva e pacífica do trabalho. Exige <b>negociação frustrada</b>, decisão em <b>assembleia</b> e aviso prévio de <b>48 horas</b> (<b>72 horas</b> nos serviços essenciais, que precisam manter o atendimento mínimo). Exemplo: os motoristas de ônibus avisam a greve com 72 horas e mantêm parte da frota rodando."])
 flashcards("fc8", [
     ("Quem não é filiado ao sindicato paga a contribuição assistencial?",
      "<b>Sim</b>, se prevista em norma coletiva, assegurado o <b>direito de oposição</b> (Tema 935 do STF)."),

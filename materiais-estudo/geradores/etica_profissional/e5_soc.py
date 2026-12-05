@@ -21,6 +21,7 @@ table([["", "Sociedade de advogados", "Sociedade unipessoal"],
         "Nome do titular, completo ou parcial, com a expressão <b>\"Sociedade Individual de Advocacia\"</b>"],
        ["<b>Registro</b>", "No <b>Conselho Seccional</b> da OAB da sede", "No <b>Conselho Seccional</b> da OAB da sede"]],
       [0.2, 0.42, 0.38])
+callout("pal", ["Há duas formas: a <b>sociedade simples de advocacia</b> (dois ou mais advogados) e a <b>sociedade individual de advocacia</b> (um só advogado, com as vantagens de pessoa jurídica). Exemplo: Paula, sozinha, abre a \"Paula Lima Sociedade Individual de Advocacia\"."])
 H2("Personalidade jurídica e registro", "c5-soc-b", "altissima")
 B("A sociedade adquire <b>personalidade jurídica</b> com o registro aprovado dos atos constitutivos no <b>Conselho Seccional da OAB</b> em "
   "cuja base territorial tiver sede (art. 15, § 1º).")
@@ -30,6 +31,7 @@ callout("ana", [
     "Pense na sociedade de advogados como um <b>clube fechado</b>.",
     "- <b>\"O cartório do clube\"</b> é a OAB: só lá a sociedade nasce. A junta comercial não pode registrá-la.",
     "- <b>\"Os sócios\"</b> são só advogados. Contador, economista ou investidor não entram, nem como sócios de capital."])
+callout("pal", ["A sociedade ganha <b>personalidade jurídica</b> (passa a existir como pessoa) com o registro na <b>OAB</b>, no Conselho Seccional, e <b>não na Junta Comercial</b> nem no cartório. Exemplo: o contrato social do escritório é levado à OAB-MG, e não à Junta Comercial de Minas."])
 H2("Uma sociedade por seccional", "c5-soc-c", "altissima")
 P("Nenhum advogado pode integrar <b>mais de uma sociedade</b> de advogados, constituir mais de uma <b>sociedade unipessoal</b>, ou integrar "
   "ao mesmo tempo uma sociedade e uma unipessoal, com sede ou filial na <b>mesma área territorial</b> do Conselho Seccional (art. 15, § 4º).")
@@ -50,6 +52,7 @@ conceito("A sociedade, coletiva ou unipessoal, só nasce com o registro na <b>Se
          "advogado pode integrar <b>uma só</b> sociedade por seccional, e as procurações são dadas aos advogados, não à sociedade.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["O advogado não pode integrar <b>mais de uma</b> sociedade (simples ou individual) com sede ou filial na <b>mesma Seccional</b>. Para abrir <b>filial</b> em outro Estado, a sociedade averba a filial e os sócios fazem <b>inscrição suplementar</b>. Exemplo: Paulo é sócio de um escritório em Belo Horizonte; não pode ter, ao mesmo tempo, sociedade individual em Uberlândia."])
 H1("Quem pode ser sócio e o que é proibido", "c5-socios", kicker="Capítulo V · EAOAB, art. 16")
 H2("As quatro vedações", "c5-socios-a", "altissima")
 P("Não são admitidas a registro nem podem funcionar as sociedades de advogados que (art. 16):")
@@ -72,6 +75,7 @@ conceito("Sócio, só <b>advogado</b> que não seja totalmente proibido de advog
          "fantasia nem atividade estranha à advocacia.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["A sociedade de advogados <b>não pode</b>: ter forma ou características <b>mercantis</b>; usar <b>nome fantasia</b>; exercer atividade <b>estranha à advocacia</b>; ter sócio <b>não inscrito</b> como advogado ou proibido de advogar. Exemplo: \"Advocacia Justiça Rápida\" é nome fantasia, proibido; \"Souza e Lima Advogados\" pode."])
 H1("Responsabilidade e conflito de interesses", "c5-resp", kicker="Capítulo V · EAOAB, arts. 15, § 6º, e 17")
 H2("Quem paga o dano ao cliente", "c5-resp-a", "altissima")
 P("Além da sociedade, o <b>sócio</b> e o <b>titular</b> da sociedade unipessoal respondem <b>subsidiária e ilimitadamente</b> pelos danos "
@@ -83,6 +87,7 @@ ill("A ordem da cobrança", 120, steps([
     ("E na OAB", "responde também disciplinarmente")]))
 callout("fgv", ["As duas palavras que a FGV troca: <b>subsidiária</b> (primeiro a sociedade, depois o sócio) e <b>ilimitada</b> (sem limite ao "
                 "valor das quotas). A FGV escreve \"solidária\" ou \"limitada ao capital\" para pegar você."])
+callout("pal", ["Pelo dano ao cliente, responde a <b>sociedade</b> e, depois dela, o <b>sócio</b>, de forma <b>subsidiária e ilimitada</b>, além de responder pela própria falha. <b>Subsidiária</b> quer dizer \"se a sociedade não pagar\"; <b>ilimitada</b>, com todo o patrimônio pessoal. Exemplo: o escritório não tem bens para indenizar o cliente; o sócio responsável paga com seus bens."])
 H2("Clientes com interesses opostos", "c5-resp-b", "alta")
 P("Advogados sócios de uma <b>mesma sociedade</b> não podem representar em juízo clientes de <b>interesses opostos</b> (art. 15, § 6º). O "
   "Código de Ética estende a regra aos advogados reunidos em caráter permanente para cooperação recíproca (CED, art. 19).")
@@ -93,6 +98,7 @@ conceito("O cliente lesado cobra primeiro a sociedade; depois, o sócio responde
          "sociedade nunca representam clientes com interesses opostos.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Os advogados <b>sócios ou associados</b> de uma mesma sociedade <b>não podem</b> representar, em juízo, clientes com <b>interesses opostos</b>. Exemplo: um sócio defende o marido e outro sócio do mesmo escritório não pode defender a esposa no divórcio."])
 H1("O advogado associado", "c5-assoc", kicker="Capítulo V · EAOAB, arts. 17-A e 17-B")
 H2("Nem sócio nem empregado", "c5-assoc-a", "alta")
 P("O advogado pode se <b>associar</b> a uma ou mais sociedades de advogados ou unipessoais, <b>sem vínculo empregatício</b>, para prestar "
@@ -113,6 +119,7 @@ conceito("O <b>associado</b> presta serviços e participa dos resultados <b>sem 
          "Seccional. Se houver subordinação, salário e jornada, é emprego, e o contrato de associação não é aceito.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Advogado associado</b> é o que trabalha com uma ou mais sociedades <b>sem ser sócio nem empregado</b>, participando dos resultados. O contrato é <b>registrado na OAB</b>. Exemplo: Lúcia atua nos casos trabalhistas de dois escritórios e recebe uma parte dos honorários de cada caso."])
 H1("O advogado empregado", "c5-empr", kicker="Capítulo V · EAOAB, arts. 18 a 21")
 H2("Independência mesmo com patrão", "c5-empr-a", "alta")
 B("A relação de emprego <b>não retira a isenção técnica</b> nem reduz a independência profissional do advogado (art. 18).")
@@ -123,6 +130,7 @@ B("Desde a Lei 14.365/2022, o trabalho pode ser, a critério do empregador, <b>p
 B("O <b>salário mínimo profissional</b> é fixado em sentença normativa, salvo se ajustado em acordo ou convenção coletiva (art. 19).")
 callout("caso", ["<b>Caso fictício.</b> O diretor da empresa pede ao advogado empregado Zeca que cuide do divórcio dele, sem pagar nada a "
                  "mais. Zeca <b>pode recusar</b>: o divórcio é interesse pessoal do empregador, fora da relação de emprego."])
+callout("pal", ["O <b>advogado empregado</b> mantém a <b>independência técnica</b>: o patrão manda no horário e nas tarefas, mas não na forma de defender a causa. Ele <b>não é obrigado</b> a atuar em assuntos <b>pessoais</b> do empregador. Exemplo: o diretor da empresa pede ao advogado da empresa que cuide do seu divórcio; ele pode recusar."])
 H2("A jornada: a regra mudou", "c5-empr-b", "altissima")
 table([["Ponto", "Regra atual (Lei 14.365/2022)"],
        ["<b>Jornada</b>", "Até <b>8 horas diárias contínuas</b> e <b>40 horas semanais</b>, quando prestar serviço para empresas (art. 20)"],
@@ -152,6 +160,7 @@ callout("stf", [
 conceito("O advogado empregado mantém a <b>independência</b> e não trabalha para interesses pessoais do patrão. Jornada de <b>8 horas e 40 "
          "semanais</b>, hora extra com <b>100%</b>, noturna das 20h às 5h com 25%; a sucumbência é dele, salvo acordo em contrário.")
 
+callout("pal", ["Os <b>honorários de sucumbência</b> das causas em que o advogado empregado atua são <b>dele</b>, e não do empregador; se o empregador for uma sociedade de advogados, são partilhados conforme o acordo entre eles. Exemplo: a empresa vence uma ação e o réu paga R$ 10.000 de sucumbência; o valor pertence ao advogado empregado que atuou."])
 flashcards("fc5", [
     ("Onde a sociedade de advogados adquire personalidade jurídica?",
      "Com o registro no <b>Conselho Seccional da OAB</b> da sede, nunca na junta comercial (art. 15, § 1º)."),

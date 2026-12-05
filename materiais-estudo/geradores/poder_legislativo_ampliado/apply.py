@@ -1,7 +1,7 @@
 import io, sys
 src = io.open(sys.argv[1], encoding="utf-8").read().split("\n")
 ins = []
-for f in ["enrich_a.py", "enrich_b.py"]:
+for f in ["enrich_a.py", "enrich_b.py", "enrich_c.py"]:
     g = {}; exec(io.open(f, encoding="utf-8").read(), g); ins += g["INS"]
 before, after = {}, {}
 for anchor, mode, code in ins:

@@ -39,6 +39,10 @@ conceito("Há três espécies: <b>contratuais</b> e <b>arbitrados</b>, pagos pel
          "advogado do vencedor. Desde a Lei 15.472/2026, todos têm <b>natureza alimentar</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["- <b>Convencionados</b>: os combinados com o cliente, de preferência por escrito.",
+    "- <b>Arbitrados</b>: fixados pelo <b>juiz</b> quando não houve acordo, nunca abaixo da tabela da OAB.",
+    "- <b>De sucumbência</b>: pagos por quem perde ao advogado de quem ganha.",
+    "Exemplo: o advogado cobra R$ 5.000 do cliente (convencionados) e, vencendo, recebe mais 10% do réu (sucumbência)."])
 H1("O contrato e o pagamento", "c6-contr", kicker="Capítulo VI · EAOAB, art. 22, §§ 3º e 4º; CED, arts. 48 a 50")
 H2("Os três terços", "c6-contr-a", "alta")
 P("Salvo estipulação em contrário, <b>1/3</b> dos honorários é devido no <b>início</b> do serviço, outro terço até a <b>decisão de primeira "
@@ -47,6 +51,7 @@ ill("Quando se paga, se o contrato não disser nada", 118, steps([
     ("1/3 no início", "ao começar o serviço"),
     ("1/3 na sentença", "até a decisão de 1ª instância"),
     ("1/3 no final", "ao terminar o serviço")]))
+callout("pal", ["Se o contrato não disser como pagar, os honorários são pagos em <b>três terços</b>: <b>1/3 no início</b> do serviço, <b>1/3 até a decisão de primeira instância</b> e <b>1/3 no final</b>. Exemplo: honorários de R$ 9.000 sem forma de pagamento definida: R$ 3.000 em cada etapa."])
 H2("O contrato juntado aos autos", "c6-contr-b", "alta")
 P("Se o advogado juntar aos autos o seu <b>contrato de honorários</b> antes de expedir-se o mandado de levantamento ou o precatório, o juiz "
   "deve determinar que os honorários lhe sejam <b>pagos diretamente</b>, por dedução da quantia a ser recebida pelo cliente, salvo se este "
@@ -54,6 +59,7 @@ P("Se o advogado juntar aos autos o seu <b>contrato de honorários</b> antes de 
 callout("caso", ["<b>Caso fictício.</b> A advogada Ana ganha uma ação de R$ 100 mil para o cliente, com contrato de 20%. Antes do alvará, ela "
                  "junta o contrato. O juiz manda pagar R$ 20 mil direto a Ana e R$ 80 mil ao cliente, salvo se o cliente provar que já "
                  "pagou. É o chamado <b>destaque</b> dos honorários contratuais."])
+callout("pal", ["Se o advogado <b>juntar o contrato</b> de honorários aos autos antes de o dinheiro ser liberado ao cliente, o juiz manda <b>pagar o advogado diretamente</b>, descontando do valor que o cliente vai receber. Exemplo: o cliente vai receber R$ 100.000; com o contrato de 20% nos autos, o juiz libera R$ 20.000 ao advogado e R$ 80.000 ao cliente."])
 H2("O contrato, de preferência escrito", "c6-contr-c", "alta")
 B("A prestação de serviços será contratada, <b>preferentemente, por escrito</b> (CED, art. 48). O contrato verbal é válido, mas só o "
   "escrito é título executivo.")
@@ -64,6 +70,7 @@ B("É vedada a <b>diminuição</b> dos honorários contratados porque o litígio
   "extrajudicial (CED, art. 48, § 5º).")
 B("A <b>compensação</b> de créditos do cliente com os honorários só é admitida se o contrato a autorizar ou se houver autorização especial "
   "do cliente (CED, art. 48, § 2º).")
+callout("pal", ["O contrato deve ser, de preferência, <b>escrito</b>, e deve prever a <b>moderação</b>: os honorários levam em conta o trabalho, o tempo, a complexidade e a condição do cliente. Exemplo: cobrar 80% do que um idoso pobre vai receber de pensão é imoderado."])
 H2("A cláusula quota litis", "c6-contr-d", "alta")
 P("É o contrato em que o advogado recebe um <b>percentual do resultado</b> da causa (\"se ganharmos, fico com 30%\"). É permitido, com "
   "limites (CED, art. 50):")
@@ -77,6 +84,7 @@ conceito("Sem cláusula, paga-se em <b>três terços</b>: início, sentença e f
          "<b>direto</b> ao advogado. Na quota litis, o pagamento é em dinheiro e o advogado <b>nunca ganha mais que o cliente</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Quota litis</b> é o honorário em <b>percentual</b> do resultado. Deve ser em <b>dinheiro</b> e, somado à sucumbência, <b>não pode superar</b> o que o cliente recebe. O pagamento em <b>bens</b> só é admitido excepcionalmente, se o cliente não tiver dinheiro, e por escrito. Exemplo: \"30% do que você ganhar\" é quota litis válida."])
 H1("A sucumbência", "c6-suc", kicker="Capítulo VI · EAOAB, arts. 23 e 24")
 H2("Pertence ao advogado", "c6-suc-a", "alta")
 P("Os honorários incluídos na condenação, por arbitramento ou sucumbência, <b>pertencem ao advogado</b>, que tem <b>direito autônomo</b> "
@@ -86,6 +94,7 @@ B("No <b>falecimento</b> ou <b>incapacidade civil</b> do advogado, a sucumbênci
   "<b>sucessores</b> ou representantes legais (art. 24, § 2º).")
 B("No <b>substabelecimento</b>, a sucumbência é dividida entre substabelecente e substabelecido, na proporção do trabalho de cada um ou "
   "como ajustarem (CED, art. 51, § 1º).")
+callout("pal", ["Os honorários de <b>sucumbência pertencem ao advogado</b>, e não ao cliente. O advogado pode executá-los em nome próprio, no mesmo processo. Exemplo: o cliente vence e o réu paga R$ 5.000 de sucumbência; esse valor é do advogado, e o cliente não pode ficar com ele."])
 H2("Quando o advogado sai antes do fim", "c6-suc-b", "alta")
 P("Salvo <b>renúncia expressa</b> aos honorários, o advogado que deixa a causa, por encerramento da relação com o cliente, mantém o direito "
   "aos honorários <b>proporcionais</b> ao trabalho realizado nos processos em que atuou (art. 24, § 5º, Lei 14.365/2022).")
@@ -96,6 +105,7 @@ conceito("A sucumbência é do <b>advogado</b>, não do cliente: ele a executa s
          "trabalho se sair antes do fim. Se ele morrer, ela vai aos <b>sucessores</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Se o advogado <b>sai antes do fim</b> (revogação ou substituição), recebe os honorários de sucumbência <b>proporcionais</b> ao trabalho que fez. Exemplo: o advogado atuou até a sentença e foi substituído na fase de recurso; ele recebe uma parte proporcional da sucumbência."])
 H1("O acordo feito sem o advogado", "c6-acordo", kicker="Capítulo VI · EAOAB, art. 24, § 4º")
 H2("O acordo não prejudica os honorários", "c6-acordo-a", "alta")
 P("O acordo feito pelo cliente com a parte contrária, <b>salvo aquiescência do advogado</b>, não lhe prejudica os honorários, quer os "
@@ -114,11 +124,13 @@ conceito("O cliente pode fazer acordo sozinho com a parte contrária, mas, sem a
          "os honorários contratuais nem os de sucumbência.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["O <b>acordo</b> feito entre o cliente e a outra parte <b>sem o advogado</b> não tira os honorários dele, nem os convencionados nem os de sucumbência. Exemplo: o cliente faz acordo direto com a empresa, sem avisar o advogado; os honorários continuam devidos."])
 H1("Como cobrar", "c6-cobr", kicker="Capítulo VI · EAOAB, arts. 24, 25 e 26; CED, arts. 52 a 54")
 H2("Título executivo e crédito privilegiado", "c6-cobr-a", "alta")
 P("O ato judicial que fixar ou arbitrar honorários e o <b>contrato escrito</b> que os estipular são <b>títulos executivos</b> e constituem "
   "<b>crédito privilegiado</b> na falência, na concordata, na <b>recuperação judicial e extrajudicial</b>, no concurso de credores, na "
   "insolvência civil e na liquidação extrajudicial (art. 24, redação da Lei 15.472/2026).")
+callout("pal", ["O contrato escrito de honorários e a decisão que os fixa são <b>títulos executivos</b>: podem ser cobrados diretamente por execução, sem processo de conhecimento. Na <b>falência</b> do cliente, o crédito do advogado é <b>privilegiado</b>. Exemplo: o cliente não pagou o contrato; o advogado executa o contrato escrito."])
 H2("O que o advogado pode e não pode usar", "c6-cobr-b", "alta")
 ill("Instrumentos de cobrança", 168, grid_fn(
     ["PODE?", "OBSERVAÇÃO"],
@@ -131,6 +143,7 @@ ill("Instrumentos de cobrança", 168, grid_fn(
 B("Para promover o <b>arbitramento ou a cobrança judicial</b> de honorários, o advogado deve <b>renunciar previamente</b> ao mandato que "
   "recebeu do cliente em débito (CED, art. 54).")
 B("O substabelecido <b>com reserva</b> de poderes não pode cobrar honorários sem a intervenção de quem lhe substabeleceu (EAOAB, art. 26).")
+callout("pal", ["Para cobrar, o advogado <b>não pode</b> sacar <b>duplicata</b> ou outro título de crédito contra o cliente; pode, porém, receber cheque ou nota promissória <b>emitidos pelo cliente</b>. Pode levar o contrato a <b>protesto</b> depois de frustrada a tentativa de receber amigavelmente. Exemplo: o advogado emite duplicata contra o cliente que não pagou: infração ética."])
 H2("Prescrição: 5 anos", "c6-cobr-c", "alta")
 P("Prescreve em <b>5 anos</b> a ação de cobrança de honorários, contado o prazo (art. 25):")
 N(["Do <b>vencimento do contrato</b>, se houver.",
@@ -147,6 +160,7 @@ conceito("Contrato escrito e decisão judicial são <b>títulos executivos</b> e
          "na Justiça, o advogado <b>renuncia antes</b>. A cobrança prescreve em <b>5 anos</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["A ação de cobrança de honorários <b>prescreve em 5 anos</b>, contados do vencimento do contrato, do trânsito em julgado da decisão que os fixou, do fim do serviço extrajudicial, da desistência ou transação, ou da renúncia ou revogação. Exemplo: o processo transitou em julgado em março de 2022; o advogado tem até março de 2027 para cobrar."])
 H1("Bloqueio de bens do cliente", "c6-bloq", kicker="Capítulo VI · EAOAB, art. 24-A (Lei 14.365/2022)")
 H2("Até 20% para pagar a defesa", "c6-bloq-a", "alta")
 P("No caso de <b>bloqueio universal do patrimônio</b> do cliente por decisão judicial, garante-se ao advogado a liberação de <b>até 20%</b> "
@@ -164,6 +178,7 @@ callout("caso", ["<b>Caso fictício.</b> Um empresário acusado de fraude tem to
 conceito("No bloqueio universal do patrimônio, o advogado pode pedir a liberação de <b>até 20%</b> dos bens para honorários e despesas "
          "da defesa, em autos <b>sigilosos</b> e com o contrato, salvo nos crimes da <b>Lei de Drogas</b>.")
 
+callout("pal", ["Se a Justiça <b>bloquear todos os bens</b> do cliente, o advogado pode pedir a liberação de até <b>20%</b> para pagar os honorários e os gastos com a defesa, salvo nos crimes ligados ao <b>tráfico</b> e casos semelhantes previstos em lei. Exemplo: o empresário investigado tem R$ 1 milhão bloqueado; até R$ 200.000 podem ser liberados para pagar a defesa."])
 flashcards("fc6", [
     ("Quais são as três espécies de honorários?",
      "<b>Convencionados</b>, <b>arbitrados</b> judicialmente e de <b>sucumbência</b> (art. 22)."),

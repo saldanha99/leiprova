@@ -23,6 +23,7 @@ callout("ana", [
     "- <b>\"Salário + gorjeta\"</b> é a <b>remuneração</b>.",
     "A gorjeta entra no cálculo das férias, do 13º e do FGTS, mas <b>não</b> no aviso prévio, no adicional noturno, nas horas extras "
     "nem no DSR (Súmula 354; Tema 234 do TST)."])
+callout("pal", ["<b>Salário</b> é o que o empregador paga. <b>Remuneração</b> é o salário <b>mais as gorjetas</b>, que vêm dos clientes. A diferença importa porque a gorjeta entra no cálculo de férias, 13º e FGTS, mas não no do aviso prévio, das horas extras e do adicional noturno (Súmula 354 do TST). Exemplo: o garçom ganha R$ 2.000 de salário e R$ 1.000 de gorjetas."])
 H2("O que integra e o que não integra o salário", "c3-sal-b", "alta")
 P("<b>Integram</b> o salário: a importância fixa, as <b>gratificações legais</b> e as <b>comissões</b> (art. 457, § 1º). "
   "Desde a Reforma de 2017, <b>não integram</b> a remuneração nem servem de base para encargos trabalhistas e previdenciários, "
@@ -40,6 +41,7 @@ P("É pago em duas parcelas: a primeira entre <b>fevereiro e novembro</b> (ou co
   "trabalhado, contando como mês inteiro a fração de 15 dias ou mais. Na rescisão, é devido proporcionalmente, salvo na justa causa.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Integrar</b> o salário é a parcela entrar no cálculo de férias, 13º, FGTS e INSS. Depois da Reforma de 2017, <b>ajuda de custo</b>, <b>diárias de viagem</b>, <b>prêmios</b> e <b>abonos</b> não integram, mesmo que pagos com frequência. Exemplo: o prêmio por bater a meta de vendas não aumenta o FGTS."])
 H1("Salário-utilidade", "c3-util", kicker="Capítulo III · Salário in natura")
 H2("Pelo trabalho ou para o trabalho?", "c3-util-a", "alta")
 P("O salário pode ser pago em parte com <b>bens ou serviços</b>, e não só em dinheiro: moradia, alimentação, carro. É o "
@@ -98,6 +100,7 @@ callout("caso", [
     "Não há equiparação: os dois trabalham em <b>estabelecimentos diferentes</b>. Ainda que trabalhassem juntos, Carla tem mais "
     "de <b>2 anos</b> de diferença na função, o que também impediria."])
 
+callout("pal", ["<b>Equiparação salarial</b> é o direito de ganhar o mesmo que um colega (o <b>paradigma</b>) que faz a <b>mesma função</b>, com o <b>mesmo valor</b>, para o <b>mesmo empregador</b>, no <b>mesmo estabelecimento</b>, se a diferença de tempo <b>na empresa</b> for de até <b>4 anos</b> e <b>na função</b>, de até <b>2 anos</b>. Exemplo: dois analistas da mesma filial, com funções iguais, contratados com 1 ano de diferença, devem ganhar igual."])
 H2("Discriminação salarial: a Lei 14.611/2023", "c3-eq-b", "alta")
 P("A Lei 14.611/2023 reforçou a igualdade salarial entre <b>mulheres e homens</b>. Comprovada a discriminação por <b>sexo, raça, "
   "etnia, origem ou idade</b>, o empregador paga as diferenças salariais e, além disso, uma <b>multa de 10 vezes o valor do novo "
@@ -119,6 +122,7 @@ B("<b>Acúmulo de função</b>: sem cláusula expressa, o empregado se obriga a 
 callout("mem", ["Substituiu <b>temporariamente</b>? Ganha igual. Ocupou vaga <b>definitiva</b>? Não ganha igual. Desviado? Diferenças, sem reenquadramento."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Substituição</b> é cobrir um colega temporariamente. Se ela <b>não for eventual</b> (férias, por exemplo), o substituto recebe o <b>salário do substituído</b> no período (Súmula 159 do TST). <b>Desvio de função</b> é fazer outra função de forma permanente, sem receber por ela. Exemplo: a assistente que assume a gerência nos 30 dias de férias da gerente recebe o salário de gerente nesse mês."])
 H1("Descontos e proteção do salário", "c3-desc", kicker="Capítulo III · Art. 462")
 H2("O que pode ser descontado", "c3-desc-a", "alta")
 P("A regra é a <b>intangibilidade</b>: o salário não pode ser descontado (art. 462). As exceções são:")
@@ -138,6 +142,7 @@ B("O salário mensal deve ser pago até o <b>5º dia útil</b> do mês seguinte 
 B("O salário é <b>irredutível</b>, salvo por convenção ou acordo coletivo (art. 7º, VI, da CF).")
 
 # ---------------------------------------------------------------------
+callout("pal", ["O salário é protegido: o empregador só pode <b>descontar</b> adiantamentos, o que a lei manda (INSS, imposto), o que a norma coletiva prevê e o <b>dano</b> causado pelo empregado, se doloso, ou se culposo e houver acordo. Exemplo: o caixa que, por distração, deixou faltar R$ 100 só sofre desconto se o contrato previr; se furtou, o desconto é permitido."])
 H1("Insalubridade e periculosidade", "c3-adic", kicker="Capítulo III · Tema que faltou no seu mapa")
 H2("Os dois adicionais", "c3-adic-a", "media")
 table([["", "Insalubridade (arts. 189 a 192)", "Periculosidade (art. 193)"],
@@ -163,6 +168,7 @@ callout("stf", [
     "O STF declarou <b>inconstitucional</b> a exigência do atestado. A gestante e a lactante devem ser <b>afastadas</b> de qualquer "
     "atividade insalubre, em <b>qualquer grau</b>, sem precisar provar nada, para proteger a mulher e a criança (art. 394-A)."])
 
+callout("pal", ["<b>Insalubridade</b> é trabalhar exposto a algo que <b>adoece aos poucos</b> (ruído, produtos químicos): adicional de <b>10%, 20% ou 40%</b> do salário mínimo. <b>Periculosidade</b> é o risco de <b>morte súbita</b> (explosivos, eletricidade, vigilância, moto): <b>30%</b> do salário-base. Não se acumulam: o empregado escolhe um. Exemplo: o motoboy recebe 30% de periculosidade."])
 flashcards("fc3", [
     ("Prêmio pago todo mês integra o salário?",
      "<b>Não.</b> Desde 2017, prêmios, abonos, ajuda de custo, diárias e auxílio-alimentação não integram, <b>ainda que habituais</b> (art. 457, § 2º)."),

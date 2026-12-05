@@ -16,6 +16,7 @@ P("Estados, DF e Municípios também fazem leis, e seguem, no essencial, o model
 P("Mas há uma diferença estrutural: as Assembleias Legislativas e as Câmaras Municipais têm <b>uma Casa só</b>. Por isso, as regras de Casa "
   "iniciadora e Casa revisora não se aplicam a elas. Também não existe, nesses entes, o equivalente às sessões conjuntas do Congresso.")
 
+callout("pal", ["<b>Constituição estadual</b> e <b>Lei Orgânica</b> do Município seguem o modelo federal no que é essencial. Exemplo: a Constituição de um Estado não pode dispensar a sanção do Governador numa lei ordinária, porque o modelo federal exige sanção."])
 H2("Controle judicial durante a tramitação", "c5-ctrl-b", "alta")
 P("Em regra, o Judiciário só analisa a constitucionalidade de uma norma <b>depois</b> que ela existe, por exemplo numa ADI. Mas há uma "
   "exceção importante: o <b>controle preventivo</b>, feito enquanto o projeto ainda tramita. Ele protege um direito específico do parlamentar: "
@@ -52,6 +53,7 @@ callout("caso", [
     "(art. 69), e o MS seria cabível."])
 callout("fgv", ["Na <b>2ª fase</b> de Constitucional, o mandado de segurança do parlamentar no STF contra PEC tendente a abolir cláusula pétrea é peça clássica."])
 
+callout("pal", ["<b>Controle preventivo</b> é barrar a norma <b>antes</b> de ela nascer. O único caminho no Judiciário é o <b>mandado de segurança</b> de um <b>parlamentar</b>, que tem direito de não votar proposta inconstitucional. <b>Interna corporis</b> é assunto interno da Casa, como interpretar o regimento, que o Judiciário não revê. Exemplo: um senador impetra MS no STF contra PEC que acaba com o voto direto."])
 H1("Mutação e revisão", "c5-mut", kicker="Capítulo V · Material, itens 11, 11.1.1 e 11.1.2")
 H2("Por que a Constituição muda", "c5-mut-a", "baixa")
 P("A Constituição precisa acompanhar a sociedade sem se romper. Ela é <b>rígida</b>, mais difícil de alterar do que uma lei, e é isso que garante "
@@ -105,6 +107,7 @@ B("Formas apontadas pela doutrina: atos que complementam a Constituição, inter
 B("A mutação pode vir do Legislativo (ao regulamentar e depois mudar a lei) ou do Judiciário (ao definir o alcance da norma).")
 callout("low", ["<b>Mutação pura x impura</b> é classificação doutrinária do material, e a OAB não cobra. A pura nasce de uma mudança de valores da "
                 "sociedade como um todo; a impura, da pressão de grupos ou de práticas do governo, do Legislativo ou do Judiciário, sem refletir uma mudança social geral."])
+callout("pal", ["<b>Mutação constitucional</b> é a Constituição <b>mudar de sentido sem mudar de texto</b>: as palavras são as mesmas, a interpretação muda com o tempo. Exemplo: \"família\" no art. 226 passou a incluir a união de pessoas do mesmo sexo (STF, 2011), sem nenhuma emenda."])
 H2("Revisão constitucional (art. 3º do ADCT)", "c5-mut-c", "media")
 P("O constituinte de 1988 previu que, cinco anos depois, haveria uma grande \"revisão geral\" da Constituição, com rito mais fácil. Ela "
   "aconteceu entre 1993 e 1994, gerou apenas seis emendas e se esgotou. Não pode ser repetida.")
@@ -156,6 +159,11 @@ B("<b>\"PEC paralela\":</b> pode-se promulgar a parte já aprovada pelas duas Ca
 B("<b>Substitutivo rejeitado</b> não impede a análise da proposta original (MS 22.503).")
 callout("corr", ["O material diz (p. 58) que a PEC rejeitada poderia voltar numa sessão legislativa <b>extraordinária</b> do mesmo ano. É posição só doutrinária. "
                  "A FGV cobra a letra da Constituição: <b>não pode na mesma sessão legislativa</b>."])
+callout("pal", ["- <b>Limite formal</b>: o caminho especial da PEC (quem propõe, 3/5, dois turnos).",
+    "- <b>Limite circunstancial</b>: não se emenda a Constituição durante <b>intervenção federal, estado de defesa ou estado de sítio</b>.",
+    "- <b>Limite material</b>: as <b>cláusulas pétreas</b>.",
+    "- <b>Limite temporal</b>: a Constituição de 1988 não tem (a do Império tinha).",
+    "Exemplo: com intervenção federal no Rio de Janeiro, em 2018, nenhuma PEC pôde ser promulgada."])
 H2("Limites implícitos", "c5-ref-c", "media")
 P("Além do que está escrito no art. 60, a doutrina e o STF reconhecem limites que decorrem da lógica do sistema. Se o Congresso pudesse, "
   "por exemplo, reduzir o quórum de emenda para maioria simples, todas as outras proteções cairiam com facilidade. Uma emenda <b>não pode</b>:")
@@ -214,6 +222,7 @@ callout("caso", [
     "<i>Caso fictício.</i> Uma PEC propõe que leis penais mais severas possam retroagir para punir crimes de corrupção cometidos antes da sua "
     "vigência. Mesmo com amplo apoio popular, a proposta <b>não pode sequer ser votada</b>: ela tende a abolir a garantia da irretroatividade "
     "da lei penal mais grave (art. 5º, XL). Um deputado pode impetrar MS no STF para interromper a tramitação."])
+callout("pal", ["<b>\"Tendente a abolir\"</b> quer dizer que a emenda não pode <b>esvaziar</b> o núcleo da cláusula pétrea; ela pode, porém, <b>mexer</b> no tema sem destruí-lo. Exemplo: emenda que cria novo direito fundamental é válida; emenda que acaba com o habeas corpus é inválida."])
 H2("Como as cláusulas pétreas são protegidas", "c5-pet-b", "alta")
 B("<b>Antes da votação:</b> cabe MS de parlamentar contra a tramitação da PEC, porque a Constituição proíbe até a <b>deliberação</b> (MS 20.257).")
 B("<b>Depois da promulgação:</b> a emenda pode ser atacada por ADI no STF ou em qualquer processo, perante qualquer juiz, no controle difuso.")
@@ -236,6 +245,7 @@ P("A emenda constitucional não é imune ao controle. Como o poder reformador é
 B("<b>PEC em tramitação:</b> só MS de parlamentar. Se a emenda for promulgada, o MS perde o objeto (MS 24.430).")
 B("<b>Emenda promulgada:</b> controle difuso ou concentrado, sobre a forma e o conteúdo.")
 callout("key", ["<b>O vício não some com o tempo.</b> Não existe \"usucapião de constitucionalidade\": uma norma inconstitucional não vira válida por estar em vigor há anos (ADI 4.451)."])
+callout("pal", ["<b>Direito adquirido</b> é o direito que a pessoa <b>já conquistou</b> porque cumpriu todos os requisitos antes da mudança. Exemplo: quem já tinha tempo para se aposentar antes da Reforma da Previdência pode se aposentar pelas regras antigas, mesmo que só peça depois."])
 H2("Emenda x direito adquirido", "c5-ctrl2-b", "media")
 P("O art. 5º, XXXVI diz que \"a lei não prejudicará o direito adquirido\". Mas uma <b>emenda constitucional</b> pode atingir um direito já "
   "adquirido? Aqui, a doutrina e a prática do STF caminham de forma um pouco diferente.")

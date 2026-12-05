@@ -38,6 +38,11 @@ callout("fgv", ["O enunciado típico: \"empregado com 2 anos e 5 meses de casa p
                 "(ele é que deve dá-lo), multa de 40%, saque do FGTS nem seguro-desemprego."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["- <b>Saldo de salário</b>: os dias trabalhados no último mês.",
+    "- <b>Férias vencidas e proporcionais</b>, sempre com <b>1/3</b>; <b>13º proporcional</b>.",
+    "- <b>Aviso prévio</b> trabalhado ou indenizado.",
+    "- <b>FGTS</b> com <b>multa de 40%</b> e guias do <b>seguro-desemprego</b>, na dispensa sem justa causa.",
+    "Exemplo: dispensada sem justa causa, Ana recebe tudo isso; se pede demissão, perde o saque do FGTS, a multa e o seguro-desemprego."])
 H1("Justa causa", "c6-jc", kicker="Capítulo VI · Art. 482")
 H2("As faltas graves do empregado", "c6-jc-a", "alta")
 P("A <b>justa causa</b> é a dispensa motivada por uma falta grave do empregado, que torna impossível continuar a relação. "
@@ -74,6 +79,7 @@ callout("cor", [
     "Na prova, siga o TST: <b>embriaguez em serviço</b> eventual pode ser justa causa; <b>alcoolismo crônico</b> é doença."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["A <b>justa causa</b> precisa de três cuidados: <b>imediatidade</b> (punir logo que souber), <b>gravidade</b> e <b>proporcionalidade</b> (falta pequena pede advertência, não dispensa). Exemplo: a empresa soube do furto em janeiro e só dispensou em junho; o atraso pode configurar <b>perdão tácito</b>."])
 H1("Rescisão indireta", "c6-ri", kicker="Capítulo VI · Art. 483")
 H2("A justa causa do empregador", "c6-ri-a", "alta")
 P("Na <b>rescisão indireta</b>, quem comete a falta grave é o <b>empregador</b>. O empregado considera o contrato rompido e recebe "
@@ -94,6 +100,7 @@ callout("stf", [
     title="O TST JÁ DECIDIU")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Rescisão indireta</b> é o empregado \"dar justa causa\" no patrão, por falta grave dele: salário atrasado, exigir serviço proibido, rigor excessivo, assédio. O empregado sai e recebe <b>como se tivesse sido dispensado sem justa causa</b>. Exemplo: imagine que um advogado processe a empresa que não deposita o FGTS há 1 ano, pedindo a rescisão indireta e todas as verbas."])
 H1("Acordo e culpa recíproca", "c6-acordo", kicker="Capítulo VI · As rupturas \"pela metade\"")
 H2("O acordo do art. 484-A", "c6-acordo-a", "alta")
 P("Desde 2017, empregado e empregador podem extinguir o contrato <b>de comum acordo</b>. Antes, era comum o \"acordo\" ilegal: "
@@ -103,6 +110,7 @@ B("As demais verbas, <b>integralmente</b>: saldo de salário, 13º proporcional,
 B("O empregado saca até <b>80%</b> do saldo do FGTS.")
 B("<b>Não</b> há direito ao <b>seguro-desemprego</b>.")
 callout("mem", ["Acordo = <b>metade, metade, 80, zero</b>: metade do aviso, metade da multa (20%), 80% do FGTS, zero de seguro-desemprego."])
+callout("pal", ["No <b>acordo</b> (art. 484-A), empregado e patrão decidem juntos encerrar o contrato. O empregado recebe <b>metade do aviso indenizado</b> e <b>metade da multa do FGTS</b> (20%), saca <b>80%</b> do FGTS e <b>não</b> tem seguro-desemprego. Exemplo: Ana quer sair para abrir um negócio e a empresa concorda com o acordo."])
 H2("Culpa recíproca", "c6-acordo-b", "media")
 P("Quando <b>os dois</b> cometem falta grave ao mesmo tempo, reconhecida pelo juiz (art. 484), o empregado recebe <b>50%</b> do "
   "aviso prévio, do 13º e das férias proporcionais (Súmula 14) e a multa do FGTS cai para <b>20%</b>. Ele saca o FGTS, mas não tem "
@@ -121,6 +129,7 @@ callout("caso", [
     "<i>Caso fictício.</i> Vera trabalhou 8 anos e 7 meses e é dispensada sem justa causa.",
     "Ela tem <b>30 + (8 x 3) = 54 dias</b> de aviso prévio. Os 7 meses não contam, porque o acréscimo é por <b>ano completo</b>. "
     "Se fosse ela a pedir demissão, deveria só <b>30 dias</b>."])
+callout("pal", ["O <b>aviso prévio</b> é de <b>30 dias</b>, mais <b>3 dias por ano completo</b> na empresa, até <b>90 dias</b>. O acréscimo só beneficia o <b>empregado</b> (quando ele pede demissão, deve só 30 dias). Exemplo: 10 anos de casa dão 30 + 30 = 60 dias de aviso."])
 H2("Como se cumpre o aviso", "c6-aviso-b", "alta")
 B("Aviso dado pelo <b>empregador</b>: o empregado escolhe entre trabalhar <b>2 horas a menos por dia</b> ou faltar <b>7 dias corridos</b> "
   "no fim, sem desconto (art. 488). Pagar essas horas em vez de reduzi-las é <b>ilegal</b>: o aviso fica nulo (Súmula 230).")
@@ -134,6 +143,7 @@ B("<b>Justa causa no curso do aviso</b>: se do empregador, ele paga o restante d
 callout("mem", ["<b>30 + 3 por ano, até 90.</b> Redução: <b>2 horas ou 7 dias</b> (rural: 1 dia por semana). Pagar a redução = aviso nulo."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["No aviso dado pelo patrão, o empregado tem a jornada <b>reduzida em 2 horas por dia</b> ou falta <b>7 dias corridos</b> no fim, sem desconto, para procurar emprego. Exemplo: Ana escolhe sair 2 horas mais cedo todos os dias durante o aviso."])
 H1("Prazos, multas e quitação", "c6-quit", kicker="Capítulo VI · Arts. 477, 467 e 507-B")
 H2("O prazo de 10 dias e as duas multas", "c6-quit-a", "alta")
 B("O empregador entrega os documentos e paga as verbas em até <b>10 dias</b> contados do <b>término do contrato</b>, em qualquer "
@@ -143,6 +153,9 @@ B("Atrasou: paga ao empregado <b>multa de 1 salário</b> (art. 477, § 8º), al�
 B("Na Justiça, as verbas <b>incontroversas</b> não pagas na <b>primeira audiência</b> são acrescidas de <b>50%</b> (art. 467).")
 B("Desde 2017, a rescisão <b>não precisa ser homologada</b> pelo sindicato, qualquer que seja o tempo de casa.")
 callout("mem", ["<b>477 = 10 dias, multa de 1 salário.</b> <b>467 = primeira audiência, mais 50%.</b>"])
+callout("pal", ["- <b>Multa do art. 477</b>: se o patrão não paga as verbas em <b>10 dias</b> do fim do contrato, paga <b>1 salário</b> de multa ao empregado.",
+    "- <b>Multa do art. 467</b>: se, no processo, não paga na <b>primeira audiência</b> as verbas que ele mesmo reconhece (incontroversas), paga <b>50% a mais</b> sobre elas.",
+    "Exemplo: a loja reconhece no processo que deve R$ 4.000 de férias e não paga na audiência; passa a dever R$ 6.000."])
 H2("Quitação e PDV", "c6-quit-b", "media")
 B("A quitação dada pelo empregado vale para as <b>parcelas e valores expressamente consignados</b> no recibo, salvo ressalva (Súmula 330).")
 B("<b>Quitação anual</b>: durante ou depois do contrato, empregado e empregador podem firmar, <b>perante o sindicato</b>, termo de "
@@ -166,6 +179,7 @@ callout("stf", [
     "Mas atenção: o sindicato precisa ser <b>chamado ao diálogo</b>; ele <b>não precisa autorizar</b> nem é necessário fechar acordo coletivo."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Dispensa coletiva</b> é mandar embora muitos empregados de uma vez, pelo mesmo motivo. O STF (Tema 638) exige <b>diálogo prévio com o sindicato</b> antes dela, mas <b>não exige a autorização</b> do sindicato nem um acordo. Exemplo: a fábrica que fecha um turno precisa chamar o sindicato para negociar antes."])
 H1("FGTS: depósitos, multa e saque", "c6-fgts", kicker="Capítulo VI · Lei 8.036/1990")
 H2("Os depósitos e a multa", "c6-fgts-a", "alta")
 P("O <b>FGTS</b> é uma poupança forçada em nome do empregado: todo mês o empregador deposita <b>8%</b> da remuneração numa conta "
@@ -182,6 +196,7 @@ B("A multa é de <b>40%</b> sobre o total depositado no contrato, corrigido, na 
 B("O afastamento por <b>acidente do trabalho</b> e o <b>serviço militar</b> não interrompem os depósitos (art. 15, § 5º).")
 B("Contrato <b>nulo</b> com a Administração Pública, por falta de concurso: o trabalhador só tem direito ao salário das horas "
   "trabalhadas e aos <b>depósitos do FGTS</b> (Súmula 363).")
+callout("pal", ["O <b>FGTS</b> é um depósito mensal de <b>8%</b> do salário (2% para o aprendiz) numa conta da Caixa em nome do empregado. Na dispensa sem justa causa, o patrão paga <b>multa de 40%</b> sobre todo o saldo depositado. Exemplo: Ana tem R$ 10.000 na conta; dispensada, recebe mais R$ 4.000 de multa e saca tudo."])
 H2("Quando o empregado pode sacar (art. 20)", "c6-fgts-b", "alta")
 table([["Pode sacar", "Não pode sacar"],
        ["Dispensa sem justa causa e rescisão indireta", "Pedido de demissão"],

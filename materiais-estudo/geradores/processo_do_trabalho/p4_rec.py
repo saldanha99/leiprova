@@ -29,6 +29,7 @@ table([["Recurso", "Cabe contra", "Prazo", "Base"],
       [0.22, 0.48, 0.12, 0.18])
 callout("mem", ["<b>Tudo é 8</b> (RO, RR, AP, AI, embargos no TST, adesivo, agravo interno), <b>menos</b>: embargos de declaração "
                 "(<b>5</b>), recurso extraordinário (<b>15</b>) e pedido de revisão (<b>48 horas</b>). Fazenda Pública: prazo em <b>dobro</b>."])
+callout("pal", ["<b>Recurso</b> é o pedido para um tribunal <b>rever</b> a decisão. No Processo do Trabalho, quase todos têm prazo de <b>8 dias</b>; as exceções são os <b>embargos de declaração</b> (5 dias) e o <b>recurso extraordinário</b> (15 dias). Exemplo: sentença publicada na segunda; Ana tem 8 dias úteis para o recurso ordinário."])
 H2("Irrecorribilidade imediata das interlocutórias", "c4-ger-b", "altissima")
 P("No processo do trabalho, as <b>decisões interlocutórias</b> (as que resolvem questões no meio do processo, como indeferir uma "
   "testemunha) <b>não admitem recurso imediato</b>. Elas são impugnadas no recurso contra a decisão final (art. 893, § 1º). A parte "
@@ -45,6 +46,7 @@ callout("fgv", ["A FGV adora o candidato que traz o CPC para o processo do traba
                 "cabe agravo de instrumento\". <b>Errado</b>: no processo do trabalho o agravo de instrumento só serve para destrancar "
                 "recurso; a interlocutória é irrecorrível de imediato. Se não houver recurso e a decisão violar direito líquido e certo, "
                 "pode caber <b>mandado de segurança</b>."])
+callout("pal", ["<b>Decisão interlocutória</b> é a decisão no meio do processo (indeferir uma testemunha). No Trabalho, ela <b>não tem recurso imediato</b>: a parte protesta e discute no recurso contra a sentença. Exceções da Súmula 214: decisão do TRT contra súmula ou OJ do TST; decisão que admite recurso para o próprio tribunal; e a que acolhe incompetência territorial e manda o processo para <b>outro TRT</b>. Exemplo: o juiz indefere a perícia; o advogado registra o protesto na ata."])
 H2("Efeito dos recursos e outras regras gerais", "c4-ger-c", "alta")
 B("Os recursos têm efeito <b>meramente devolutivo</b>, e a execução provisória é permitida <b>até a penhora</b> (art. 899, caput). O "
   "efeito suspensivo pode ser pedido ao tribunal, ao relator ou ao presidente do tribunal (Súmula 414, I).")
@@ -55,6 +57,7 @@ B("<b>Efeito devolutivo em profundidade</b>: o recurso ordinário devolve ao tri
   "mesmo os não examinados pela sentença. Se o processo estiver pronto, o tribunal julga o mérito desde logo (Súmula 393; art. 1.013, § 3º, do CPC).")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Efeito devolutivo</b> é o recurso levar a matéria ao tribunal; <b>suspensivo</b> seria impedir a decisão de ser cumprida até o julgamento. No Trabalho, os recursos têm, em regra, <b>só efeito devolutivo</b>: a parte pode começar a execução provisória. Exemplo: a loja recorre, mas Ana já pode pedir o cálculo e a penhora, sem receber o dinheiro antes do fim."])
 H1("O preparo: custas e depósito recursal", "c4-prep", kicker="Capítulo IV · Arts. 789, § 1º, e 899 da CLT")
 H2("Custas e depósito: quem paga o quê", "c4-prep-a", "altissima")
 P("O <b>preparo</b> é o pagamento das despesas exigidas para recorrer. No processo do trabalho ele tem duas partes:")
@@ -65,6 +68,7 @@ table([["", "Custas", "Depósito recursal"],
        ["Se não houver condenação em dinheiro", "Pagas sobre o valor da causa ou o fixado", "<b>Não é exigido</b> (Súmula 161)"],
        ["Limite", "4 vezes o teto do RGPS", "Teto fixado <b>anualmente pelo TST</b>, ou o valor da condenação, se menor"]],
       [0.22, 0.35, 0.43])
+callout("pal", ["<b>Preparo</b> é pagar o que se exige para recorrer: <b>custas</b> (de quem foi condenado a pagá-las) e <b>depósito recursal</b> (só do <b>empregador</b> condenado em dinheiro). O depósito garante a futura execução. Exemplo: Ana perdeu tudo e recorre; não faz depósito, porque não é empregadora."])
 H2("Quem paga só metade e quem não paga", "c4-prep-b", "altissima")
 table([["Regra", "Quem", "Base"],
        ["<b>Metade</b> do depósito", "Entidades sem fins lucrativos, <b>empregadores domésticos</b>, <b>microempreendedores individuais</b>, "
@@ -76,6 +80,7 @@ table([["Regra", "Quem", "Base"],
       [0.22, 0.56, 0.22])
 B("O depósito pode ser <b>substituído</b> por <b>fiança bancária</b> ou <b>seguro garantia judicial</b> (art. 899, § 11).")
 B("O depósito é feito em <b>conta vinculada ao juízo</b> e corrigido pelos mesmos índices da poupança (art. 899, § 4º).")
+callout("pal", ["Pagam <b>metade</b> do depósito: entidades sem fins lucrativos, empregadores domésticos, microempreendedores individuais, microempresas e empresas de pequeno porte. São <b>isentos</b>: beneficiários de justiça gratuita, entidades filantrópicas e empresas em <b>recuperação judicial</b>. Exemplo: a padaria (microempresa) deposita só metade para recorrer."])
 H2("As regras de cálculo e de deserção", "c4-prep-c", "alta")
 B("A cada novo recurso, a empresa deposita de novo, até atingir o <b>valor da condenação</b>. Atingido esse valor, nenhum depósito "
   "mais é exigido (Súmula 128, I).")
@@ -97,6 +102,7 @@ callout("fgv", ["Pegadinhas de preparo: (1) \"o empregado que recorre deve fazer
                 "depósito\": <b>errado</b>, paga <b>metade</b>; isenta é a empresa em <b>recuperação judicial</b>."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Deserção</b> é o recurso morrer por falta de preparo. Se o valor foi pago <b>a menos</b>, o recorrente tem <b>5 dias</b> para completar antes de o recurso ser declarado deserto. O depósito pode ser trocado por <b>fiança bancária ou seguro-garantia</b>. Exemplo: a loja depositou R$ 100 a menos; o juiz dá 5 dias para completar."])
 H1("Recurso ordinário", "c4-ro", kicker="Capítulo IV · Art. 895 da CLT")
 H2("Cabimento e processamento", "c4-ro-a", "altissima")
 P("O recurso ordinário é a \"apelação\" do processo do trabalho. Cabe, em <b>8 dias</b> (art. 895):")
@@ -108,6 +114,7 @@ B("Também cabe recurso ordinário da sentença que <b>nega a homologação</b> 
   "de incompetência com remessa a outro TRT (Súmula 214, \"c\").")
 B("A tutela provisória concedida <b>na sentença</b> é impugnada no próprio recurso ordinário; o efeito suspensivo pode ser pedido em "
   "requerimento ao tribunal (Súmula 414, I).")
+callout("pal", ["<b>Recurso ordinário</b> é o recurso contra a <b>sentença</b> da Vara, levado ao <b>TRT</b>, em <b>8 dias</b>. Ele permite rediscutir <b>fatos e provas</b>. Exemplo: a loja diz que as testemunhas de Ana mentiram; isso pode ser discutido no recurso ordinário, e não no recurso de revista."])
 H2("O recurso ordinário no sumaríssimo", "c4-ro-b", "media")
 B("É distribuído imediatamente e o relator o libera em até <b>10 dias</b>; o parecer do Ministério Público, se houver, é <b>oral</b>; "
   "e o acórdão pode consistir só na <b>certidão de julgamento</b>, se a sentença for confirmada por seus próprios fundamentos (art. 895, § 1º).")
@@ -140,6 +147,7 @@ callout("fgv", ["Pegadinhas do adesivo: (1) \"cabe recurso adesivo aos embargos 
                 "<b>errado</b>, é de <b>8</b>."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Recurso adesivo</b> é o de quem <b>aceitaria a decisão</b>, mas recorre porque a outra parte recorreu. É apresentado no prazo das <b>contrarrazões</b> e segue a sorte do principal: se este não for julgado, o adesivo também não é. Cabe no recurso ordinário, na revista, nos embargos e no agravo de petição (Súmula 283). Exemplo: Ana ganhou quase tudo; a loja recorre e Ana adere para pedir o dano moral negado."])
 H1("Agravo de petição e agravo de instrumento", "c4-ag", kicker="Capítulo IV · Art. 897 da CLT")
 H2("Agravo de petição: o recurso da execução", "c4-ag-a", "alta")
 B("Cabe, em <b>8 dias</b>, das <b>decisões do juiz na execução</b> (art. 897, \"a\"): a sentença dos embargos à execução, a dos "
@@ -150,6 +158,7 @@ B("Não exige <b>custas</b> prévias (pagas ao final, art. 789-A) e não exige d
 callout("ex", ["A empresa discorda só do cálculo das horas extras (R$ 12.000,00) numa execução de R$ 40.000,00. No agravo de petição, "
                "ela precisa indicar essa matéria e esse valor. Os R$ 28.000,00 restantes, incontroversos, podem ser liberados ao "
                "empregado desde logo."])
+callout("pal", ["<b>Agravo de petição</b> é o recurso da <b>fase de execução</b>, em 8 dias, ao TRT. Quem recorre precisa <b>delimitar as matérias e os valores</b> que contesta; o resto pode ser executado logo. Exemplo: a loja discorda só de R$ 3.000 de juros; os outros R$ 27.000 seguem para pagamento."])
 H2("Agravo de instrumento: o recurso para destrancar outro", "c4-ag-b", "alta")
 B("Cabe, em <b>8 dias</b>, dos <b>despachos que negam seguimento</b> a recursos (art. 897, \"b\"). Exemplo: o presidente do TRT não "
   "admite o recurso de revista; cabe agravo de instrumento para o TST.")
@@ -161,6 +170,7 @@ callout("mem", ["<b>Agravo de petição</b> = <b>P</b> de <b>P</b>enhora: é da 
                 "<b>Agravo de instrumento</b> = <b>destranca</b> recurso, com depósito de <b>50%</b>."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Agravo de instrumento</b> é o recurso contra a decisão que <b>não deixou subir</b> outro recurso. Exige depósito de <b>50%</b> do depósito do recurso trancado. Exemplo: o juiz da Vara nega seguimento ao recurso ordinário por intempestividade; a loja agrava de instrumento ao TRT."])
 H1("Embargos de declaração", "c4-ed", kicker="Capítulo IV · Art. 897-A da CLT")
 H2("Para esclarecer, não para reformar", "c4-ed-a", "alta")
 B("Cabem em <b>5 dias</b> contra sentença ou acórdão, para sanar <b>omissão</b>, <b>contradição</b> ou <b>obscuridade</b>, e para "
@@ -174,6 +184,7 @@ B("Embargos manifestamente <b>protelatórios</b>: multa de até <b>2%</b> do val
 B("Não exigem preparo e o embargado não precisa ser ouvido, salvo no caso de efeito modificativo.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Embargos de declaração</b> servem para corrigir <b>omissão, contradição, obscuridade</b> ou erro material, em <b>5 dias</b>. Eles <b>interrompem</b> o prazo dos outros recursos, que recomeça do zero. Só mudam o resultado (efeito modificativo) se a outra parte for ouvida antes. Exemplo: a sentença esqueceu de julgar o pedido de férias; Ana embarga."])
 H1("Recurso de revista e recursos no TST", "c4-rr", kicker="Capítulo IV · Arts. 894, 896 e 896-A da CLT")
 H2("Recurso de revista", "c4-rr-a", "alta")
 P("O recurso de revista é um recurso de <b>natureza extraordinária</b>: não serve para rever fatos e provas (Súmula 126), mas para "
@@ -190,6 +201,7 @@ B("<b>Transcendência</b>: o TST só examina o recurso de revista que oferecer t
   "<b>social</b> ou <b>jurídica</b> (art. 896-A).")
 B("<b>Prequestionamento</b>: a matéria deve ter sido examinada pelo TRT; se não foi, a parte precisa opor embargos de declaração (Súmula 297).")
 B("O recorrente deve <b>indicar o trecho</b> do acórdão que contém a tese impugnada e demonstrar a contrariedade, de forma analítica (art. 896, § 1º-A).")
+callout("pal", ["<b>Recurso de revista</b> vai do TRT ao <b>TST</b> e discute <b>só o direito</b>, não as provas. Precisa de <b>transcendência</b> (relevância econômica, política, social ou jurídica). No sumaríssimo, só cabe por contrariedade a súmula do TST, a súmula vinculante ou por violação direta da Constituição. Exemplo: o TRT decidiu contra uma súmula do TST; cabe revista."])
 H2("Embargos no TST e recurso extraordinário", "c4-rr-b", "media")
 B("<b>Embargos de divergência</b> (SDI-1): contra decisão de turma do TST que divergir de outra turma, da SDI ou de súmula, OJ ou "
   "súmula vinculante. Prazo de <b>8 dias</b> (art. 894, II).")

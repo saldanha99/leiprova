@@ -35,6 +35,11 @@ callout("mem", [
     "- <b>XVII a XXV</b>: falhas com <b>dinheiro e lealdade</b> (locupletar-se, não prestar contas, reter autos, não pagar a OAB, inépcia) → <b>suspensão</b>.",
     "- <b>XXVI a XXVIII</b>: falhas de <b>caráter</b> (falsa prova para a inscrição, inidoneidade, crime infamante) → <b>exclusão</b>.",
     "- As \"sobras\": <b>XXIX</b> (estagiário) → censura; <b>XXX</b> (assédio e discriminação) → suspensão."])
+callout("pal", ["- <b>Censura</b>: a mais leve; pode virar <b>advertência</b> em ofício reservado, se houver atenuante.",
+    "- <b>Suspensão</b>: afastamento de <b>30 dias a 12 meses</b>.",
+    "- <b>Exclusão</b>: o advogado perde a inscrição; exige o voto de <b>2/3</b> do Conselho Seccional.",
+    "- <b>Multa</b>: de 1 a 10 anuidades, sempre <b>junto</b> com censura ou suspensão, quando há agravantes.",
+    "Exemplo: o advogado que capta clientes leva censura; o que retém dinheiro do cliente leva suspensão."])
 H2("Suspensões que não têm prazo fixo", "c7-sanc-b", "altissima")
 B("Nos incisos <b>XXI</b> (não prestar contas) e <b>XXIII</b> (não pagar a OAB), a suspensão <b>perdura até a satisfação integral da dívida</b>, "
   "com correção monetária (art. 37, § 2º).")
@@ -52,6 +57,7 @@ conceito("<b>Censura</b> para os incisos I a XVI e XXIX; <b>suspensão</b>, de 3
          "com 2/3 do Conselho, para XXVI a XXVIII ou após três suspensões. A <b>multa</b> só vem junto, de 1 a 10 anuidades.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Algumas suspensões duram <b>enquanto o problema persistir</b>: até o advogado <b>pagar</b> o que deve à OAB ou <b>prestar contas</b> ao cliente, ou até provar nova <b>habilitação</b>, em caso de erros reiterados que mostram inépcia. Exemplo: o advogado que não presta contas ao cliente fica suspenso até prestá-las."])
 H1("As infrações que mais caem", "c7-inf", kicker="Capítulo VII · EAOAB, art. 34")
 H2("Censura", "c7-inf-a", "alta")
 table([["Inciso", "Conduta"],
@@ -70,6 +76,7 @@ table([["Inciso", "Conduta"],
        ["XV", "Imputar a terceiro, em nome do cliente e <b>sem autorização escrita</b>, fato definido como crime"],
        ["XVI", "Descumprir, no prazo, determinação da OAB, depois de notificado"]],
       [0.14, 0.86])
+callout("pal", ["As infrações punidas com <b>censura</b> são as menos graves: <b>captar</b> clientes, usar <b>agenciador</b>, violar o <b>sigilo</b> sem justa causa, assinar petição que não fez nem colaborou (\"advocacia de fachada\"), publicidade irregular. Exemplo: o advogado assina, por favor, a petição escrita pelo amigo bacharel não inscrito."])
 H2("Suspensão", "c7-inf-b", "alta")
 table([["Inciso", "Conduta"],
        ["XVII", "Prestar concurso a clientes ou terceiros para ato <b>contrário à lei</b> ou destinado a fraudá-la"],
@@ -83,6 +90,7 @@ table([["Inciso", "Conduta"],
        ["XXV", "Manter <b>conduta incompatível</b> com a advocacia: jogo de azar reiterado, incontinência pública e escandalosa, embriaguez ou toxicomania habituais"],
        ["XXX", "Praticar <b>assédio moral, assédio sexual ou discriminação</b> (Lei 14.612/2023)"]],
       [0.14, 0.86])
+callout("pal", ["Levam à <b>suspensão</b>, entre outras: <b>reter ou extraviar autos</b>; <b>locupletar-se</b> (enriquecer) às custas do cliente; <b>recusar-se a prestar contas</b>; deixar de pagar as contribuições à OAB; agir com <b>inépcia</b> profissional reiterada. Exemplo: o advogado recebe o dinheiro do acordo e não repassa ao cliente."])
 H2("Exclusão", "c7-inf-c", "alta")
 table([["Inciso", "Conduta"],
        ["XXVI", "Fazer <b>falsa prova</b> de qualquer dos requisitos para a inscrição"],
@@ -98,6 +106,7 @@ conceito("Conduta profissional falha leva à <b>censura</b>; mexer no dinheiro d
          "falta de caráter (falsa prova, inidoneidade, crime infamante) leva à <b>exclusão</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Levam à <b>exclusão</b>: fazer <b>falsa prova</b> dos requisitos de inscrição; tornar-se <b>moralmente inidôneo</b>; praticar <b>crime infamante</b>; e receber a <b>terceira suspensão</b>. Exemplo: descobre-se que o advogado se inscreveu com um diploma falso."])
 H1("Atenuantes, multa e reabilitação", "c7-aten", kicker="Capítulo VII · EAOAB, arts. 39 a 42")
 H2("As atenuantes", "c7-aten-a", "media")
 N(["Falta cometida na <b>defesa de prerrogativa</b> profissional.",
@@ -115,6 +124,7 @@ conceito("Atenuantes reduzem a pena e podem converter a censura em <b>advertênc
          "cumprir</b> a sanção, com a reabilitação criminal se houve crime.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Reabilitação</b> é \"limpar a ficha\" disciplinar: pode ser pedida <b>1 ano</b> depois de cumprida a sanção, com provas de <b>bom comportamento</b>. Se a falta também foi crime, depende da reabilitação <b>criminal</b>. Exemplo: o advogado suspenso em 2024 cumpriu a pena em 2025; em 2026 pode pedir a reabilitação."])
 H1("Prescrição", "c7-presc", kicker="Capítulo VII · EAOAB, art. 43")
 H2("5 anos e 3 anos", "c7-presc-a", "altissima")
 table([["Regra", "Prazo", "Marco"],
@@ -130,6 +140,7 @@ conceito("A punição prescreve em <b>5 anos</b> da <b>constatação oficial</b>
          "prescreve também. A instauração, a notificação e a condenação recorrível interrompem o prazo.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["A punição prescreve em <b>5 anos</b>, contados da <b>constatação oficial</b> do fato pela OAB. E há a <b>prescrição intercorrente</b>: o processo parado por mais de <b>3 anos</b>, esperando despacho ou julgamento, é arquivado. Exemplo: a OAB soube da falta em 2020 e não instaurou o processo até 2025: prescreveu."])
 H1("O processo disciplinar", "c7-proc", kicker="Capítulo VII · EAOAB, arts. 68 a 74; CED, arts. 55 a 69")
 H2("Quem julga", "c7-proc-a", "altissima")
 P("O poder de punir compete <b>exclusivamente</b> ao <b>Conselho Seccional em cuja base territorial tenha ocorrido a infração</b>, salvo se "
@@ -140,6 +151,7 @@ B("A decisão condenatória irrecorrível é comunicada à Seccional da <b>inscr
 callout("caso", ["<b>Caso fictício.</b> A advogada Gabi, inscrita em Pernambuco, comete uma infração numa audiência em São Paulo, onde tem "
                  "inscrição suplementar. Quem a julga é o <b>TED de São Paulo</b>, local da infração. A condenação é depois comunicada a "
                  "Pernambuco."])
+callout("pal", ["O <b>TED</b> (Tribunal de Ética e Disciplina) julga as infrações. É competente o Conselho Seccional do <b>lugar onde a infração ocorreu</b>, e não o da inscrição do advogado. Exemplo: o advogado inscrito em Goiás comete uma falta num processo em Brasília; quem julga é o TED da OAB-DF."])
 H2("Como começa e como tramita", "c7-proc-b", "altissima")
 B("O processo instaura-se <b>de ofício</b> ou mediante <b>representação</b> de qualquer autoridade ou pessoa interessada (art. 72).")
 B("A <b>denúncia anônima não</b> é considerada fonte de notícia de infração disciplinar (CED, art. 55, § 2º). A representação pode ser "
@@ -166,6 +178,7 @@ conceito("Julga o <b>TED da Seccional onde a infração ocorreu</b>. O processo 
          "<b>sigilo</b>, com ampla defesa, e todos os prazos são de <b>15 dias</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["O processo começa <b>de ofício</b> ou por <b>representação</b> de qualquer pessoa interessada ou autoridade, mas <b>nunca anônima</b>. Corre em <b>sigilo</b> até o fim, e todos os prazos são de <b>15 dias</b>. Exemplo: o cliente prejudicado escreve à OAB, identificando-se, contando que o advogado sumiu com seu dinheiro."])
 H1("A suspensão preventiva", "c7-prev", kicker="Capítulo VII · EAOAB, art. 70, § 3º")
 H2("Afastar antes de julgar", "c7-prev-a", "altissima")
 P("O TED do Conselho onde o acusado tenha <b>inscrição principal</b> pode suspendê-lo <b>preventivamente</b>, em caso de <b>repercussão "
@@ -184,6 +197,7 @@ conceito("A suspensão preventiva é decidida pelo TED da <b>inscrição princip
          "da advocacia, com o advogado <b>ouvido antes</b>, e obriga a concluir o processo em <b>90 dias</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Suspensão preventiva</b> é afastar o advogado <b>antes</b> do julgamento, quando o fato causa <b>repercussão prejudicial</b> à dignidade da advocacia. É decidida pelo TED da Seccional da <b>inscrição principal</b>, depois de ouvir o advogado em <b>sessão especial</b>, e o processo deve terminar em <b>90 dias</b>. Exemplo: o advogado aparece na TV recebendo propina para corromper um juiz."])
 H1("Recursos", "c7-rec", kicker="Capítulo VII · EAOAB, arts. 75 a 77")
 H2("Para quem se recorre", "c7-rec-a", "alta")
 table([["Recurso", "Contra o quê"],
@@ -202,6 +216,7 @@ callout("mem", ["Macete das exceções: \"<b>E-S-C</b>\": <b>E</b>leições, <b>
 conceito("Recorre-se ao <b>Conselho Seccional</b> das decisões do TED e da Subseção, e ao <b>Conselho Federal</b> das decisões não unânimes da "
          "Seccional. Todo recurso suspende a decisão, salvo <b>eleições, suspensão preventiva e cancelamento por falsa prova</b>.")
 
+callout("pal", ["Os recursos têm, em regra, <b>efeito suspensivo</b>: a punição espera o julgamento do recurso. <b>Não</b> têm esse efeito os recursos sobre <b>eleições</b>, <b>suspensão preventiva</b> e <b>cancelamento da inscrição</b> obtido com falsa prova. Exemplo: o advogado suspenso preventivamente recorre, mas continua afastado enquanto o recurso não é julgado."])
 flashcards("fc7", [
     ("Que sanção cabe para os incisos I a XVI do art. 34?",
      "<b>Censura</b> (art. 36), assim como o XXIX e a violação do CED."),

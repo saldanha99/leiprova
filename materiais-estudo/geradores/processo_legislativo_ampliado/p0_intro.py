@@ -5,7 +5,7 @@ opener("§", "Introdução", "Antes de abrir<br/>o dossiê",
         "discorda e, por fim, a lei é anunciada a todos. Conhecer esse caminho é saber onde ele pode dar errado.",
         "Esta edição foi ampliada: cada tema agora vem explicado em camadas, da ideia mais simples ao caso julgado pelo STF, "
         "para você ler, entender e só depois decorar."],
-       [("Como usar este guia", "como-usar"), ("O mapa: a lei como uma fábrica", "mapa"),
+       [("Como usar este guia", "como-usar"), ("Pequeno dicionário da lei", "dic"), ("O mapa: a lei como uma fábrica", "mapa"),
         ("O que mudou e o que corrigir no material", "mudou")],
        "doc", "Introdução", "intro")
 
@@ -47,14 +47,15 @@ callout("fgv", [
     "Os números vêm da leitura das 60 questões de Constitucional do 38º ao 47º Exame no acervo público das provas. A classificação "
     "por tema é deste guia, e não da FGV."])
 H3("As outras caixas")
-desc = {"key": "o ponto central do tema, a frase que você precisa levar para a prova.",
+desc = {"pal": "os termos jurídicos traduzidos para o português do dia a dia, com exemplo.",
+        "key": "o ponto central do tema, a frase que você precisa levar para a prova.",
         "ex": "uma situação rápida que mostra a regra funcionando.",
         "fgv": "como o tema aparece na prova e a pegadinha mais comum.",
         "corr": "um ponto do material original que está errado ou impreciso.",
         "upd": "decisão do STF posterior ao material.",
         "mem": "macetes, siglas e números para decorar.",
         "low": "conteúdo que a OAB quase não cobra, explicado de forma curta."}
-for k in ["key", "ex", "fgv", "corr", "upd", "mem", "low"]:
+for k in ["pal", "key", "ex", "fgv", "corr", "upd", "mem", "low"]:
     edge, bg, label = KIND[k]
     B('<font name="UI-SB" size="7.6" color="%s">%s</font>  —  %s' % (edge, sp(label), desc[k]))
 H3("A parte interativa")
@@ -64,6 +65,28 @@ callout("key", ["Aviso honesto: leis e julgados mudam. Antes da prova, confira a
                 "Os casos práticos marcados como fictícios foram criados para ensinar; os julgados do STF são reais e estão "
                 "contados de forma simplificada. Este guia é material de estudo e não substitui a leitura da Constituição."])
 
+# ---------------------------------------------------------------------
+H1("Pequeno dicionário da lei", "dic", kicker="Introdução · Para quem está vendo o processo legislativo pela primeira vez")
+P("O processo legislativo tem vocabulário próprio, e muita questão derruba o candidato só porque ele não entendeu uma palavra. Leia "
+  "esta página antes de começar e volte a ela sempre que um termo travar a leitura.", "lead")
+table([["Termo", "O que quer dizer", "Exemplo"],
+       ["<b>Projeto de lei</b>", "O <b>texto proposto</b> que ainda não virou lei; só vira depois de aprovado, sancionado e promulgado", "\"PL 1.234/2026, que cria o Dia do Ciclista\""],
+       ["<b>Iniciativa</b>", "O poder de <b>dar o pontapé inicial</b>, apresentando o projeto", "Um deputado apresenta um projeto"],
+       ["<b>Iniciativa reservada</b> (privativa)", "Assunto em que <b>só uma autoridade</b> pode apresentar o projeto", "Só o Presidente propõe lei que cria cargo no Executivo"],
+       ["<b>Casa iniciadora</b> / <b>revisora</b>", "A Casa do Congresso <b>onde o projeto começa</b> / a que <b>confere</b> depois", "Projeto do Presidente começa na Câmara e vai ao Senado"],
+       ["<b>Quórum</b>", "O <b>número mínimo de votos</b> (ou de presentes) exigido", "Lei complementar exige maioria absoluta"],
+       ["<b>Maioria simples</b> / <b>absoluta</b>", "Simples: mais da metade <b>dos presentes</b>. Absoluta: mais da metade <b>de todos os membros</b>", "Câmara: absoluta = 257 dos 513, estejam ou não presentes"],
+       ["<b>Sanção</b> / <b>veto</b>", "O Presidente <b>concorda</b> com o projeto (sanção) ou <b>discorda</b> dele (veto)", "\"Veto o art. 3º por contrariar o interesse público\""],
+       ["<b>Promulgação</b> / <b>publicação</b>", "Promulgar é <b>atestar</b> que a lei existe; publicar é <b>avisar a todos</b> no Diário Oficial", "\"Faço saber que o Congresso decreta e eu sanciono...\""],
+       ["<b>PEC</b>", "<b>Proposta de Emenda à Constituição</b>: muda o texto da própria Constituição", "PEC que altera a idade para aposentadoria"],
+       ["<b>Medida provisória</b>", "Ato do Presidente <b>com força de lei</b>, para casos urgentes, que o Congresso precisa confirmar", "MP que libera um auxílio emergencial"],
+       ["<b>Cláusula pétrea</b>", "Parte da Constituição que <b>nem emenda pode abolir</b> (art. 60, § 4º)", "PEC que acaba com o voto secreto é barrada"],
+       ["<b>Inconstitucionalidade formal</b> / <b>material</b>", "Formal: erro <b>no caminho</b> (quem propôs, quórum). Material: erro <b>no conteúdo</b>", "Lei de vereador que cria cargo na Prefeitura: vício formal"],
+       ["<b>Simetria</b>", "Estados e Municípios <b>copiam</b> as regras federais de processo legislativo", "O que é privativo do Presidente é privativo do Governador"],
+       ["<b>Sessão legislativa</b> / <b>legislatura</b>", "Sessão: o <b>ano de trabalho</b> do Congresso (2/2 a 17/7 e 1º/8 a 22/12). Legislatura: <b>4 anos</b>", "MP rejeitada não volta na mesma sessão legislativa"]],
+      [0.24, 0.46, 0.30])
+callout("pal", ["Ao longo do guia, a caixa <b>EM PALAVRAS SIMPLES</b> repete essa tradução no ponto em que o termo aparece, sempre com um "
+                "exemplo. Se a regra técnica parecer difícil, leia primeiro essa caixa e só depois volte à regra."])
 H1("O mapa: a lei como uma fábrica", "mapa", kicker="Introdução")
 P("Antes de entrar nos detalhes, vale enxergar o caminho inteiro de uma vez. Uma lei não aparece pronta: ela é <b>fabricada</b>. "
   "Alguém tem a ideia e a coloca no papel, um grupo de pessoas discute se ela é boa, outra pessoa dá a palavra final e, no fim, "

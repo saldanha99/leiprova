@@ -5,7 +5,7 @@ opener("§", "Introdução", "Antes de abrir<br/>o dossiê",
         "o próprio tempo para vender. Quase toda regra da CLT existe para equilibrar essa balança.",
         "Este guia vai direto aos temas que a FGV mais cobra, com a mesma explicação em camadas dos guias anteriores: "
         "a ideia simples, a comparação do dia a dia, a regra técnica, o caso e o julgado."],
-       [("Como usar este guia", "como-usar"), ("O peso de cada tema na prova", "peso"),
+       [("Como usar este guia", "como-usar"), ("Pequeno dicionário do trabalho", "dic"), ("O peso de cada tema na prova", "peso"),
         ("O que mudou em 2026 e não cai no 48º Exame", "mudou")],
        "doc", "Introdução", "intro")
 
@@ -27,14 +27,15 @@ N(["<b>O conceito, em palavras simples</b>: o que é e para que serve.",
    "qual era o conflito e o que o tribunal decidiu." % sp("O STF JÁ DECIDIU"),
    "<b>As correntes</b>, na caixa <font name=\"UI-SB\" size=\"7.6\" color=\"#5E4B7A\">%s</font>, quando há divergência que a prova explora." % sp("CORRENTES DE ENTENDIMENTO")])
 H3("As outras caixas")
-desc = {"key": "o ponto central do tema, a frase que você leva para a prova.",
+desc = {"pal": "os termos jurídicos traduzidos para o português do dia a dia, com exemplo.",
+        "key": "o ponto central do tema, a frase que você leva para a prova.",
         "ex": "uma situação rápida que mostra a regra funcionando.",
         "fgv": "como o tema aparece na prova e a pegadinha mais comum.",
         "corr": "uma correção do seu mapa de estudo ou de um engano comum.",
         "upd": "mudança de 2026 na lei ou na jurisprudência.",
         "mem": "macetes, siglas e números para decorar.",
         "low": "conteúdo que a OAB quase não cobra, explicado de forma curta."}
-for k in ["key", "ex", "fgv", "corr", "upd", "mem", "low"]:
+for k in ["pal", "key", "ex", "fgv", "corr", "upd", "mem", "low"]:
     edge, bg, label = KIND[k]
     B('<font name="UI-SB" size="7.6" color="%s">%s</font>  —  %s' % (edge, sp(label), desc[k]))
 H3("A parte interativa")
@@ -44,6 +45,29 @@ callout("key", ["Aviso honesto: leis e julgados mudam. Os casos marcados como fi
                 "e do TST são reais e estão contados de forma simplificada. Este guia é material de estudo e não substitui a leitura da CLT."])
 
 # ---------------------------------------------------------------------
+# ---------------------------------------------------------------------
+H1("Pequeno dicionário do trabalho", "dic", kicker="Introdução · Para quem está vendo o Direito do Trabalho pela primeira vez")
+P("O Direito do Trabalho tem vocabulário próprio, e muita questão derruba o candidato só porque ele não entendeu uma palavra. Leia esta "
+  "página antes de começar e volte a ela sempre que um termo travar a leitura.", "lead")
+table([["Termo", "O que quer dizer", "Exemplo"],
+       ["<b>Empregado</b> / <b>empregador</b>", "Quem trabalha com carteira, sob ordens e com salário / a empresa ou pessoa que contrata e dirige", "A caixa do supermercado e o supermercado"],
+       ["<b>Jornada</b>", "O tempo de trabalho por dia ou por semana", "8 horas por dia, 44 por semana"],
+       ["<b>Hora extra</b>", "Hora trabalhada <b>além da jornada</b>, paga com pelo menos <b>50% a mais</b>", "Ficou 1 hora a mais para fechar o caixa"],
+       ["<b>Banco de horas</b>", "Trocar a hora extra por <b>folga</b>, em vez de receber em dinheiro", "Trabalhou 2 horas a mais na segunda, sai 2 horas mais cedo na sexta"],
+       ["<b>Intervalo intrajornada</b> / <b>interjornada</b>", "Pausa <b>dentro</b> do dia (almoço) / descanso <b>entre</b> um dia e outro (11 horas)", "1 hora de almoço; saiu às 22h, só volta às 9h"],
+       ["<b>DSR</b>", "<b>Descanso semanal remunerado</b>: a folga de 24 horas na semana, de preferência no domingo", "Folga paga no domingo"],
+       ["<b>Salário</b> / <b>remuneração</b>", "Salário: o que o <b>empregador</b> paga. Remuneração: salário <b>mais as gorjetas</b> de terceiros", "O garçom recebe salário e gorjetas"],
+       ["<b>Verbas rescisórias</b>", "Os valores pagos quando o contrato <b>termina</b>", "Saldo de salário, férias, 13º, aviso prévio"],
+       ["<b>Justa causa</b>", "Dispensa por <b>falta grave</b> do empregado, que perde a maior parte das verbas", "Empregado flagrado furtando o estoque"],
+       ["<b>Rescisão indireta</b>", "A \"justa causa\" do <b>empregador</b>: o empregado sai e recebe tudo", "Salário atrasado por meses"],
+       ["<b>Aviso prévio</b>", "A comunicação antecipada do fim do contrato: no mínimo <b>30 dias</b>", "\"Seu último dia será 30/06\""],
+       ["<b>FGTS</b>", "Poupança obrigatória: o empregador deposita <b>8%</b> do salário todo mês numa conta do empregado", "Saque na dispensa sem justa causa, com multa de 40%"],
+       ["<b>Garantia provisória</b> (estabilidade)", "Período em que o empregado <b>não pode ser dispensado</b> sem justa causa", "Gestante, até 5 meses após o parto"],
+       ["<b>Prescrição</b>", "O prazo para cobrar direitos na Justiça: <b>2 anos</b> após sair, alcançando os <b>últimos 5 anos</b>", "Saiu em 2026, processa até 2028"],
+       ["<b>Convenção</b> / <b>acordo coletivo</b>", "Norma negociada: sindicato com sindicato / sindicato com <b>uma empresa</b>", "Convenção dos comerciários de uma cidade"]],
+      [0.24, 0.46, 0.30])
+callout("pal", ["Ao longo do guia, a caixa <b>EM PALAVRAS SIMPLES</b> repete essa tradução no ponto em que o termo aparece, sempre com um "
+                "exemplo. Se a regra técnica parecer difícil, leia primeiro essa caixa e só depois volte à regra."])
 H1("O peso de cada tema na prova", "peso", kicker="Introdução · Levantamento das 10 últimas provas")
 P("Para medir o peso de cada tema, foram lidas as <b>50 questões</b> de Direito do Trabalho das <b>10 últimas provas</b> da 1ª fase, "
   "do <b>38º ao 47º Exame</b> (julho de 2023 a setembro de 2026). A prova é a mesma no Brasil inteiro, e a matéria tem <b>5 questões</b> "

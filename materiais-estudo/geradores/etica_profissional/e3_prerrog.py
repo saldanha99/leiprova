@@ -17,6 +17,7 @@ H2("Sem hierarquia", "c3-imun-a", "alta")
 P("Não há <b>hierarquia nem subordinação</b> entre advogados, magistrados e membros do Ministério Público: todos devem tratar-se com "
   "consideração e respeito recíprocos (art. 6º). As autoridades e servidores devem dispensar ao advogado tratamento compatível com a "
   "dignidade da advocacia.")
+callout("pal", ["<b>Não há hierarquia</b> entre advogados, juízes e membros do MP: todos devem se tratar com <b>respeito recíproco</b>. Exemplo: o juiz não pode dar ordens pessoais ao advogado nem tratá-lo como subordinado."])
 H2("A imunidade profissional", "c3-imun-b", "altissima")
 P("O advogado tem <b>imunidade profissional</b>: não constitui <b>injúria ou difamação</b> puníveis qualquer manifestação de sua parte, "
   "no exercício de sua atividade, em juízo ou fora dele, sem prejuízo das <b>sanções disciplinares</b> pelos excessos (art. 7º, § 2º). "
@@ -36,10 +37,12 @@ conceito("Advogado, juiz e promotor estão no <b>mesmo nível</b>. A imunidade c
          "profissão, mas não o desacato nem a calúnia, e não impede a punição disciplinar pelos excessos.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Imunidade profissional</b>: o advogado não comete <b>injúria nem difamação</b> pelo que diz ou escreve no exercício da profissão, embora responda na OAB por excessos. O <b>desacato</b> não está coberto (STF). Exemplo: na petição, o advogado diz que a decisão é \"absurda e contrária à lei\"; isso não é crime."])
 H1("O escritório e a busca", "c3-busca", kicker="Capítulo III · EAOAB, art. 7º, II e §§ 6º a 7º")
 H2("A inviolabilidade", "c3-busca-a", "altissima")
 P("É direito do advogado a <b>inviolabilidade</b> do seu escritório ou local de trabalho, dos seus instrumentos de trabalho, da sua "
   "correspondência escrita, eletrônica, telefônica e telemática, desde que relativas ao <b>exercício da advocacia</b> (art. 7º, II).")
+callout("pal", ["<b>Inviolabilidade do escritório</b>: o local de trabalho, os arquivos, os dados e as comunicações do advogado são protegidos, porque guardam os <b>segredos dos clientes</b>. Exemplo: a polícia não pode entrar no escritório para procurar provas contra um cliente do advogado."])
 H2("Quando a busca é possível", "c3-busca-b", "altissima")
 P("Havendo <b>indícios de autoria e materialidade</b> de crime praticado <b>pelo próprio advogado</b>, o juiz pode quebrar a "
   "inviolabilidade (art. 7º, § 6º). As condições:")
@@ -57,6 +60,7 @@ callout("ana", [
     "Pense no escritório como o <b>cofre dos clientes</b>, e não do advogado.",
     "- <b>\"O cofre\"</b> só é aberto se o próprio <b>dono da chave</b> (o advogado) for suspeito de crime.",
     "- <b>\"O que está dentro\"</b> pertence a outras pessoas (os clientes) e não pode ser usado contra elas, salvo se forem cúmplices."])
+callout("pal", ["A busca no escritório só cabe se houver indícios de que <b>o próprio advogado</b> cometeu crime, com <b>decisão judicial motivada</b>, <b>mandado específico</b> e a presença de um <b>representante da OAB</b>. Os documentos dos clientes não podem ser usados, salvo se eles forem coautores do crime. Exemplo: o advogado investigado por lavagem de dinheiro tem o escritório revistado na presença de um conselheiro da OAB."])
 H2("O que a Lei 14.365/2022 acrescentou", "c3-busca-c", "alta")
 B("A medida cautelar que viole o escritório <b>não pode ser fundamentada exclusivamente</b> em declarações de <b>colaborador premiado</b> "
   "sem confirmação por outros meios de prova (§ 6º-A).")
@@ -73,6 +77,7 @@ conceito("O escritório é <b>inviolável</b>. A busca só cabe com indícios de
          "mandado <b>específico</b> e na presença da <b>OAB</b>; os documentos dos clientes não podem ser usados, salvo se forem coautores.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["A Lei 14.365/2022 reforçou as proteções: proibiu que o advogado faça <b>colaboração premiada contra o próprio cliente</b> e detalhou a busca, inclusive a análise do material apreendido. Exemplo: o advogado investigado não pode delatar os segredos que o cliente lhe confiou."])
 H1("A prisão do advogado", "c3-pris", kicker="Capítulo III · EAOAB, art. 7º, IV, V e § 3º")
 H2("Flagrante por motivo profissional", "c3-pris-a", "altissima")
 P("O advogado só pode ser preso em <b>flagrante</b>, <b>por motivo ligado ao exercício da profissão</b>, em caso de <b>crime inafiançável</b> "
@@ -95,6 +100,7 @@ conceito("Por motivo profissional, o advogado só é preso em flagrante de crime
          "da profissão, basta comunicar a OAB. Antes do trânsito em julgado, fica em <b>sala de Estado-Maior</b> ou em casa.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Por fato ligado à profissão, o advogado só é preso em <b>flagrante de crime inafiançável</b>, com a presença de um <b>representante da OAB</b>. Antes do trânsito em julgado, tem direito a <b>sala de Estado-Maior</b> (sala sem grades, em quartel) ou, na falta, a prisão domiciliar. Exemplo: o advogado que xinga o delegado na delegacia não pode ser preso em flagrante por isso."])
 H1("Acesso ao preso e ao investigado", "c3-preso", kicker="Capítulo III · EAOAB, art. 7º, III e XXI")
 H2("Falar com o cliente preso", "c3-preso-a", "altissima")
 P("O advogado tem direito de se comunicar com seus clientes, <b>pessoal e reservadamente</b>, <b>mesmo sem procuração</b>, quando "
@@ -102,6 +108,7 @@ P("O advogado tem direito de se comunicar com seus clientes, <b>pessoal e reserv
 callout("fgv", ["Três palavras que a FGV troca: <b>reservadamente</b> (sem ninguém ouvindo), <b>sem procuração</b> e <b>ainda que "
                 "incomunicável</b>. O delegado que exige procuração para o advogado falar com o preso viola a prerrogativa, o que é "
                 "crime (art. 7º-B)."])
+callout("pal", ["O advogado pode falar com o cliente preso <b>pessoal e reservadamente</b>, <b>mesmo sem procuração</b> e mesmo que o preso esteja incomunicável. Exemplo: a família pede a um advogado que vá à delegacia; ele entra e conversa a sós com o preso, sem procuração."])
 H2("Assistir o cliente na investigação", "c3-preso-b", "altissima")
 P("O advogado pode <b>assistir a seus clientes investigados</b> durante a apuração de infrações, <b>sob pena de nulidade absoluta</b> do "
   "interrogatório ou depoimento e de todos os elementos dele derivados. Pode, inclusive, apresentar <b>razões e quesitos</b> "
@@ -113,6 +120,7 @@ conceito("O advogado fala com o cliente preso <b>pessoal e reservadamente</b>, s
          "acompanha o cliente investigado, sob pena de <b>nulidade absoluta</b> do interrogatório.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["O advogado pode <b>assistir o cliente investigado</b> durante a investigação, inclusive nos depoimentos, sob pena de <b>nulidade</b> do ato; pode apresentar <b>razões e quesitos</b>. Exemplo: o delegado não pode impedir o advogado de acompanhar o interrogatório do cliente."])
 H1("Acesso aos autos", "c3-autos", kicker="Capítulo III · EAOAB, art. 7º, XIII a XVI e §§ 1º, 10 a 12; SV 14")
 H2("Processos e investigações", "c3-autos-a", "altissima")
 table([["Direito", "Procuração?", "Regra"],
@@ -141,6 +149,7 @@ conceito("O advogado examina processos e investigações <b>mesmo sem procuraç�
          "<b>documentado</b>. Só as diligências em curso podem ser escondidas (SV 14).")
 
 # ---------------------------------------------------------------------
+callout("pal", ["O advogado pode examinar autos de <b>processos e investigações</b>, mesmo <b>sem procuração</b>. Se forem <b>sigilosos</b>, precisa de procuração. Na investigação, tem acesso às provas <b>já documentadas</b>, mas não às diligências em andamento (Súmula Vinculante 14). Exemplo: o advogado vê o depoimento já colhido, mas não o pedido de busca que ainda vai ser cumprido."])
 H1("Advogada gestante, lactante e adotante", "c3-gest", kicker="Capítulo III · EAOAB, art. 7º-A (Lei 13.363/2016)")
 H2("Os quatro direitos", "c3-gest-a", "alta")
 table([["Quem", "Direito", "Por quanto tempo"],
@@ -162,6 +171,7 @@ conceito("A gestante passa sem detector e tem vaga na garagem; lactante e mãe r
          "à luz ou adotou, sendo a <b>única patrona</b>, suspende os prazos por <b>30 dias</b>. O pai, por 8.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Os direitos da <b>advogada gestante, lactante ou adotante</b> incluem: não passar por <b>detectores de metal e raio X</b> na entrada dos fóruns; <b>vaga reservada</b> nas garagens; acesso a <b>creche</b> ou local adequado; <b>preferência</b> nas audiências e sustentações orais; e <b>suspensão de prazos</b> quando for a única advogada da causa. Exemplo: a advogada que acabou de dar à luz pede a suspensão dos prazos de um processo em que atua sozinha."])
 H1("Outros direitos do art. 7º", "c3-out", kicker="Capítulo III · EAOAB, art. 7º")
 H2("A lista que mais cai", "c3-out-a", "media")
 B("<b>Ingressar livremente</b> nas salas de sessões, secretarias, cartórios, delegacias e prisões, mesmo fora do expediente, desde que "
@@ -182,6 +192,7 @@ conceito("O advogado entra livremente nos órgãos públicos, fala com o juiz se
          "após <b>30 minutos</b> de atraso da autoridade e nunca é obrigado a depor sobre o cliente.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Outros direitos que caem: <b>ingressar livremente</b> nas salas de audiência e repartições; <b>falar sentado ou em pé</b>; <b>retirar-se</b> do recinto se o juiz se atrasar mais de <b>30 minutos</b>, comunicando por escrito; recusar-se a depor sobre fato coberto pelo sigilo. Exemplo: a audiência marcada para as 14h não começou às 14h40; o advogado comunica por escrito e vai embora."])
 H1("O desagravo público", "c3-desag", kicker="Capítulo III · EAOAB, art. 7º, XVII; RG, arts. 18 e 19")
 H2("A resposta da OAB à ofensa", "c3-desag-a", "alta")
 P("O advogado ofendido no <b>exercício da profissão ou em razão dela</b> tem direito a ser <b>publicamente desagravado</b> (art. 7º, XVII). "
@@ -201,6 +212,7 @@ callout("caso", ["<b>Caso fictício.</b> Um delegado expulsa a advogada Olga da 
 conceito("O desagravo é a <b>defesa pública</b> do advogado ofendido no exercício da profissão. Pode ser de ofício ou a pedido de "
          "qualquer pessoa, <b>não depende</b> da concordância do ofendido e, em regra, é feito pelo Conselho Seccional.")
 
+callout("pal", ["<b>Desagravo</b> é o ato público da OAB em defesa do advogado <b>ofendido no exercício</b> da profissão. Pode ser pedido por <b>qualquer pessoa</b> ou feito de ofício, e <b>não depende da concordância</b> do ofendido, porque protege a classe. Exemplo: o juiz chama o advogado de \"incompetente\" diante do cliente; a OAB faz sessão pública de desagravo."])
 flashcards("fc3", [
     ("A imunidade profissional cobre quais crimes?",
      "Só <b>injúria e difamação</b>. O desacato saiu na ADI 1127; a calúnia nunca esteve coberta."),

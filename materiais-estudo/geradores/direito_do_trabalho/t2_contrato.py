@@ -43,6 +43,7 @@ callout("fgv", ["O caso típico: \"motorista contratado como MEI, com horário f
                 "O Tema 1.389 do STF sobre pejotização ainda não foi julgado; até lá, responda pela CLT."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["Para ser <b>empregado</b> precisam estar presentes, juntos: <b>pessoa física</b>, <b>pessoalidade</b> (não manda outro no lugar), <b>não eventualidade</b> (trabalho ligado à rotina do negócio), <b>onerosidade</b> (recebe por isso) e <b>subordinação</b> (cumpre ordens). Exemplo: imagine que um advogado processe uma pizzaria pedindo o registro de um motoboy que trabalha todas as noites, com escala e uniforme: há os cinco requisitos."])
 H1("Contratos por prazo determinado", "c2-prazo", kicker="Capítulo II · Modalidades")
 H2("Quando cabem e quanto duram", "c2-prazo-a", "alta")
 P("A regra é o contrato <b>por prazo indeterminado</b>: ninguém é contratado já sabendo a data de saída. O contrato com prazo é "
@@ -63,6 +64,7 @@ callout("caso", [
     "O total respeita os 90 dias, mas houve <b>duas prorrogações</b>. Na segunda, o contrato passou a ser <b>por prazo indeterminado</b>. "
     "Se Ana for dispensada no fim, tem direito às verbas da dispensa sem justa causa, com aviso prévio e multa de 40% do FGTS."])
 
+callout("pal", ["<b>Contrato por prazo determinado</b> já nasce com data para acabar. Dura no máximo <b>2 anos</b>; o <b>de experiência</b>, no máximo <b>90 dias</b>. Cada um pode ser prorrogado <b>uma vez</b>, dentro do limite. Exemplo: experiência de 45 dias prorrogada por mais 45 é válida; uma segunda prorrogação transforma o contrato em prazo indeterminado."])
 H2("O fim antes do prazo", "c2-prazo-b", "alta")
 B("Se o <b>empregador</b> rompe antes do termo, sem justa causa, paga ao empregado, como indenização, <b>metade</b> da remuneração "
   "a que ele teria direito até o fim do contrato (art. 479).")
@@ -95,6 +97,7 @@ callout("stf", [
     "valor social do trabalho. O relator, ministro Fachin, chegou a votar pela inconstitucionalidade.",
     "A maioria do STF, porém, <b>validou</b> o modelo: a lei garante salário-hora mínimo, férias, 13º, FGTS e previdência, e o "
     "intermitente é uma forma de formalizar quem antes vivia de bicos sem carteira."])
+callout("pal", ["<b>Intermitente</b> é o empregado chamado <b>só quando há serviço</b>. A empresa convoca com <b>3 dias corridos</b> de antecedência; ele tem <b>1 dia útil</b> para responder, e o silêncio vale como recusa, sem punição. Exemplo: o garçom de bufê é chamado para os casamentos de sábado e recebe só pelos eventos trabalhados, com férias, 13º e FGTS proporcionais."])
 H2("O tempo parcial", "c2-inter-b", "media")
 P("Já visto no Capítulo I: até 30 horas semanais sem hora extra, ou até 26 com até 6 extras (art. 58-A). O salário é "
   "proporcional ao dos empregados de tempo integral na mesma função. As férias seguem a regra geral, e o empregado pode "
@@ -121,6 +124,7 @@ B("O temporário tem remuneração equivalente à dos empregados da mesma catego
 callout("corr", ["<b>Temporário não é \"contrato por prazo determinado\" da CLT.</b> O prazo de 2 anos do art. 445 e o de 90 dias "
                  "da experiência não se aplicam aqui. Os números do temporário são <b>180 + 90</b>."])
 
+callout("pal", ["<b>Trabalho temporário</b> é o de quem é contratado por uma <b>empresa de trabalho temporário</b> para cobrir uma <b>substituição</b> (a funcionária de licença) ou um <b>pico de demanda</b> (o Natal). Dura até <b>180 dias</b>, prorrogáveis por mais <b>90</b>. Exemplo: a loja contrata, pela agência, vendedores extras de novembro a janeiro."])
 H2("A terceirização", "c2-temp-b", "alta")
 P("Na <b>terceirização</b>, uma empresa (a <b>contratante</b>) transfere uma atividade sua a outra empresa (a <b>prestadora</b>), "
   "que executa o serviço com os seus próprios empregados. Desde 2017, a terceirização pode envolver <b>qualquer atividade</b>, "
@@ -141,6 +145,7 @@ B("Na <b>Administração Pública</b>, a terceirização irregular <b>não gera 
   "(art. 37, II, da CF; Súmula 331, II). A responsabilidade dela é tratada no Capítulo VII.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Terceirizar</b> é a empresa (<b>tomadora</b>) contratar outra empresa (<b>prestadora</b>) para fazer um serviço, inclusive na sua <b>atividade principal</b> (STF, 2018). O empregado é da prestadora; a tomadora responde <b>se a prestadora não pagar</b> (subsidiariamente). Exemplo: o vigilante é empregado da empresa de segurança, e o banco paga as verbas se ela sumir."])
 H1("Empregado doméstico", "c2-dom", kicker="Capítulo II · LC 150/2015")
 H2("Quem é e quais direitos tem", "c2-dom-a", "alta")
 P("Doméstico é quem presta serviços de forma contínua, subordinada, onerosa e pessoal, <b>sem finalidade lucrativa</b>, a uma "
@@ -170,6 +175,7 @@ B("Justa causa do doméstico inclui <b>maus-tratos</b> a idoso, enfermo, pessoa 
 callout("fgv", ["Pegadinha frequente: \"diarista que trabalha 2 dias por semana tem vínculo?\" <b>Não</b>: a lei exige <b>mais de 2</b> dias. Com 3, tem."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Doméstico</b> é quem trabalha para uma <b>pessoa ou família</b>, na casa dela, <b>sem fins lucrativos</b>, por <b>mais de 2 dias</b> por semana. Exemplo: a cuidadora que vai 3 vezes por semana à casa da idosa é doméstica; a diarista que vai 1 vez não é."])
 H1("Teletrabalho", "c2-tele", kicker="Capítulo II · Arts. 75-A a 75-F")
 H2("As regras do trabalho remoto", "c2-tele-a", "alta")
 P("<b>Teletrabalho</b> é a prestação de serviços fora das dependências do empregador, de forma <b>preponderante ou não</b>, com uso "
@@ -190,6 +196,7 @@ callout("caso", [
     "Carla trabalha <b>por jornada</b>, tem direito a horas extras se ultrapassar o limite."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Teletrabalho</b> é o trabalho feito <b>fora da empresa</b>, com uso de tecnologia, de forma preponderante ou não. Quem é contratado <b>por produção ou tarefa</b> fica fora do controle de jornada e não recebe hora extra; quem é contratado <b>por jornada</b>, recebe. Exemplo: a tradutora que ganha por página traduzida não tem hora extra."])
 H1("Aprendiz e estagiário", "c2-apr", kicker="Capítulo II · Formação profissional")
 H2("O aprendiz (arts. 428 a 433)", "c2-apr-a", "media")
 P("O aprendiz é <b>empregado</b>, com carteira assinada, num contrato especial em que o empregador se obriga a dar formação "
@@ -221,6 +228,7 @@ table([["Ponto", "Regra"],
 callout("mem", ["Aprendiz é <b>empregado</b> (FGTS 2%, 14 a 24 anos). Estagiário <b>não é</b> (bolsa, recesso, sem FGTS). Os dois: <b>2 anos</b>, salvo PcD."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Aprendiz</b> é empregado, de <b>14 a 24 anos</b>, com contrato de até <b>2 anos</b> e curso de formação; tem carteira assinada e FGTS de <b>2%</b>. <b>Estagiário</b> <b>não é empregado</b>: tem termo de compromisso com a escola e bolsa. Exemplo: se o estagiário de Direito só tira cópias e serve café, o estágio é fraude e ele vira empregado."])
 H1("Hipersuficiente e alteração do contrato", "c2-alt", kicker="Capítulo II · Tema que faltou no seu mapa")
 H2("O empregado hipersuficiente", "c2-alt-a", "media")
 P("O empregado com <b>diploma de nível superior</b> e salário mensal <b>igual ou maior que 2 vezes o teto</b> dos benefícios do "
@@ -230,6 +238,7 @@ B("<b>Cláusula de arbitragem</b> nos contratos individuais: só para salário m
   "empregado ou com a sua concordância expressa (art. 507-A). Aqui <b>não</b> se exige diploma.")
 callout("corr", ["Os dois institutos se confundem. <b>Hipersuficiente</b> (art. 444) = diploma <b>e</b> salário ≥ 2x o teto. "
                  "<b>Arbitragem</b> (art. 507-A) = só salário <b>superior</b> a 2x o teto."])
+callout("pal", ["<b>Hipersuficiente</b> é o empregado com <b>diploma de curso superior</b> e salário igual ou maior que <b>2 vezes o teto do INSS</b>. Ele pode negociar diretamente com a empresa os temas do art. 611-A, com a mesma força de uma norma coletiva. Exemplo: o diretor financeiro combina sozinho com a empresa um banco de horas diferente."])
 H2("Alteração do contrato e transferência", "c2-alt-b", "media")
 B("Alteração do contrato só por <b>mútuo consentimento</b> e desde que <b>não cause prejuízo</b> ao empregado, sob pena de nulidade (art. 468).")
 B("<b>Reversão</b>: o empregado de confiança pode voltar ao cargo efetivo. A gratificação <b>não se incorpora</b>, qualquer que "

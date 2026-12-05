@@ -22,6 +22,7 @@ B("<b>Extrajudiciais</b>: os <b>termos de ajuste de conduta</b> (TAC) firmados c
   "<b>nota promissória</b> emitidos em reconhecimento de dívida trabalhista (IN 39/2016, art. 13).")
 B("A Justiça do Trabalho executa <b>de ofício</b> as <b>contribuições previdenciárias</b> das sentenças condenatórias e dos acordos que "
   "homologar (art. 876, parágrafo único).")
+callout("pal", ["<b>Título executivo</b> é o documento que permite cobrar à força: a <b>sentença</b> transitada em julgado, o <b>acordo</b> não cumprido, o termo de ajuste de conduta do MPT e o termo da Comissão de Conciliação Prévia. Exemplo: a loja fez acordo de R$ 10.000 em 5 parcelas e não pagou a terceira; Ana executa o acordo."])
 H2("Quem inicia a execução", "c5-tit-b", "altissima")
 P("Antes da Reforma de 2017, o juiz podia iniciar a execução de ofício em qualquer caso. Hoje, a execução é promovida <b>pelas "
   "partes</b>, e o juiz só pode iniciá-la de ofício quando as partes <b>não estiverem representadas por advogado</b>, isto é, no "
@@ -31,6 +32,7 @@ callout("fgv", ["Pegadinha: \"o juiz do trabalho deve promover a execução de o
                 "executadas de ofício (art. 876, parágrafo único)."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["Desde 2017, o juiz só inicia a execução <b>de ofício</b> (sem pedido) quando a parte <b>não tem advogado</b>. Com advogado, é preciso pedir. Exemplo: o advogado de Ana pede a execução; sem o pedido, o processo fica parado."])
 H1("Liquidação e cálculos", "c5-liq", kicker="Capítulo V · Art. 879 da CLT")
 H2("As três formas de liquidar", "c5-liq-a", "alta")
 P("Quando a sentença não diz o valor exato, ele é apurado na <b>liquidação</b>, que pode ser feita (art. 879, caput):")
@@ -41,6 +43,7 @@ table([["Forma", "Quando se usa", "Exemplo"],
       [0.26, 0.38, 0.36])
 B("Na liquidação, <b>não se pode modificar nem inovar</b> a sentença, nem discutir matéria da causa principal (art. 879, § 1º).")
 B("O juiz pode nomear <b>perito</b> para os cálculos complexos e fixar os seus honorários (art. 879, § 6º).")
+callout("pal", ["<b>Liquidar</b> é transformar a condenação em <b>valor</b>. Por <b>cálculos</b> (contas a partir dos documentos), por <b>arbitramento</b> (um perito estima) ou pelo <b>procedimento comum</b> (precisa provar fato novo). Exemplo: a sentença manda pagar horas extras; o contador faz a conta de quantas horas e quanto valem."])
 H2("O prazo de 8 dias e a preclusão", "c5-liq-b", "altissima")
 P("É o ponto mais cobrado da liquidação. Elaborada a conta, o juiz <b>deve</b> abrir às partes <b>prazo comum de 8 dias</b> para "
   "<b>impugnação fundamentada</b>, com a <b>indicação dos itens e valores</b> de que discordam, <b>sob pena de preclusão</b> (art. 879, § 2º).")
@@ -57,6 +60,7 @@ callout("caso", [
     "Garantida a execução, ela opõe embargos dizendo que o cálculo das horas extras está errado.",
     "Os embargos <b>não podem</b> discutir os cálculos: a empresa deixou passar o prazo de 8 dias, e a matéria está <b>preclusa</b> "
     "(art. 879, § 2º). Se ela tivesse impugnado no prazo, apontando itens e valores, poderia renovar a discussão nos embargos."])
+callout("pal", ["Feita a conta, o juiz abre <b>8 dias</b>, comuns às duas partes, para <b>impugnar</b> os cálculos de forma fundamentada, apontando itens e valores. Quem não impugna perde a chance (<b>preclusão</b>). Exemplo: a loja não contestou os cálculos no prazo; não pode discuti-los depois nos embargos."])
 H2("Correção monetária e juros", "c5-liq-c", "media")
 callout("stf", [
     "<b>ADC 58 (2020): o índice de correção dos créditos trabalhistas.</b> A CLT mandava corrigir os créditos pela TR, índice que "
@@ -81,6 +85,7 @@ B("Para garantir, ele pode <b>depositar</b> o valor atualizado, apresentar <b>se
 B("Se não pagar nem garantir, são <b>penhorados</b> bens suficientes para o pagamento (art. 883).")
 B("A decisão judicial transitada em julgado pode ser <b>protestada</b>, e o nome do executado pode ser incluído em órgãos de proteção ao "
   "crédito e no <b>BNDT</b>, depois de <b>45 dias</b> da citação sem garantia (art. 883-A).")
+callout("pal", ["Citado, o executado tem <b>48 horas</b> para <b>pagar</b> ou <b>garantir</b> a execução (depósito, bens ou seguro-garantia). Se não fizer nada, vem a <b>penhora</b>. Depois de <b>45 dias</b> sem garantia, o nome pode ir a protesto e cadastros de inadimplentes. Exemplo: a loja ignora a citação; o juiz bloqueia o dinheiro da conta pelo sistema do Banco Central."])
 H2("Penhora: o que pode e o que não pode", "c5-gar-b", "media")
 B("A penhora em <b>dinheiro</b> é prioritária, inclusive em execução provisória, e não fere direito líquido e certo do executado (Súmula 417).")
 B("O <b>salário</b> do devedor pode ser penhorado em parte para pagar crédito trabalhista, que tem natureza alimentar (art. 833, § 2º, "
@@ -90,6 +95,7 @@ callout("mem", ["<b>8 – 48 – 5 – 8</b>: <b>8</b> dias para impugnar os cá
                 "embargar, <b>8</b> dias para o agravo de petição. Protesto e BNDT: <b>45</b> dias."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Impenhorável</b> é o bem que não pode ser tomado para pagar dívida: o <b>bem de família</b> (a casa onde mora), os instrumentos de trabalho, a poupança até 40 salários mínimos. Salários podem ser penhorados para pagar dívida trabalhista, por ser de natureza alimentar. Exemplo: penhora parcial do salário do sócio para pagar a empregada."])
 H1("Embargos à execução e impugnação", "c5-emb", kicker="Capítulo V · Art. 884 da CLT")
 H2("Prazo, garantia e matéria", "c5-emb-a", "altissima")
 B("<b>Garantida a execução</b> ou penhorados os bens, o executado tem <b>5 dias</b> para opor <b>embargos à execução</b>, e o exequente "
@@ -106,12 +112,14 @@ callout("cor", [
     "conhecer de ofício e que não exigem prova: pagamento comprovado, ilegitimidade evidente, nulidade da citação.",
     "- A CLT não a prevê, mas a jurisprudência a admite. A decisão que a <b>rejeita</b> é interlocutória e não admite recurso imediato; "
     "a que a <b>acolhe</b> e extingue a execução cabe agravo de petição."])
+callout("pal", ["<b>Embargos à execução</b> são a defesa do executado: <b>5 dias</b> depois de <b>garantir o juízo</b>, para alegar pagamento, quitação ou prescrição da dívida. As entidades filantrópicas não precisam garantir. Exemplo: a loja deposita o valor e, em 5 dias, alega que já pagou parte da dívida."])
 H2("Embargos de terceiro", "c5-emb-b", "media")
 P("Quem <b>não é parte</b> no processo e tem um bem seu penhorado (o comprador de um carro do executado, por exemplo) se defende "
   "por <b>embargos de terceiro</b> (arts. 674 a 681 do CPC). Na execução, podem ser opostos até <b>5 dias</b> depois da adjudicação, "
   "da alienação ou da arrematação, mas sempre antes da assinatura da carta (art. 675 do CPC). Da sentença cabe <b>agravo de petição</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Embargos de terceiro</b> são a defesa de quem <b>não é parte</b>, mas teve um bem penhorado. Exemplo: o carro penhorado na execução contra a loja é, na verdade, da irmã do sócio, que comprou antes; ela apresenta embargos de terceiro."])
 H1("Execução contra a Fazenda Pública", "c5-faz", kicker="Capítulo V · Art. 100 da CF e art. 535 do CPC")
 H2("Sem penhora: precatório e RPV", "c5-faz-a", "alta")
 P("Os bens públicos são <b>impenhoráveis</b>. Por isso, a execução contra a Fazenda Pública segue um caminho próprio:")
@@ -127,6 +135,7 @@ callout("fgv", ["Pegadinha: \"a Fazenda Pública deve garantir o juízo para opo
                 "<b>Errado duas vezes</b>: a Fazenda <b>não garante</b> o juízo, e o prazo é de <b>30 dias</b>."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["O <b>poder público</b> não sofre penhora. Paga por <b>precatório</b> (entra na fila do orçamento do ano seguinte) ou, se o valor for pequeno, por <b>RPV</b> (requisição de pequeno valor, paga em até 60 dias). Pequeno valor: <b>60 salários mínimos</b> para a União, <b>40</b> para os Estados e <b>30</b> para os Municípios, salvo lei local. Exemplo: a Prefeitura condenada em 10 salários mínimos paga por RPV."])
 H1("Desconsideração, prescrição intercorrente e outros incidentes", "c5-inc", kicker="Capítulo V · Arts. 11-A e 855-A da CLT")
 H2("Incidente de desconsideração da personalidade jurídica", "c5-inc-a", "alta")
 P("Para alcançar os bens dos <b>sócios</b> quando a empresa não paga, o juiz instaura o incidente de desconsideração do CPC "
@@ -136,6 +145,7 @@ B("Da decisão que resolve o incidente (art. 855-A, § 1º):")
 B("na fase de <b>conhecimento</b>, <b>não cabe recurso</b> de imediato (Súmula 214);", 2)
 B("na fase de <b>execução</b>, cabe <b>agravo de petição</b>, <b>independentemente de garantia</b> do juízo;", 2)
 B("se proferida pelo <b>relator</b>, em incidente instaurado no tribunal, cabe <b>agravo interno</b>.", 2)
+callout("pal", ["<b>Desconsiderar a personalidade jurídica</b> é ir atrás dos <b>bens dos sócios</b> quando a empresa não paga. Usa-se o <b>incidente</b> do CPC: os sócios são citados para se defender antes. Exemplo: a loja fechou sem bens; Ana pede a desconsideração e o juiz cita os dois sócios."])
 H2("Prescrição intercorrente", "c5-inc-b", "alta")
 B("Ocorre no curso da execução, no prazo de <b>2 anos</b> (art. 11-A).")
 B("O prazo começa quando o <b>exequente deixa de cumprir uma determinação judicial</b> no curso da execução (§ 1º). Ex.: o juiz manda "
@@ -145,6 +155,7 @@ B("Só se aplica às determinações judiciais feitas a partir de <b>11/11/2017<
 callout("corr", ["A antiga Súmula 114 do TST dizia que a prescrição intercorrente era inaplicável na Justiça do Trabalho. Ela ficou "
                  "superada pelo art. 11-A, incluído pela Reforma de 2017. Na prova, a prescrição intercorrente <b>existe</b>: 2 anos, "
                  "declarável de ofício."])
+callout("pal", ["<b>Prescrição intercorrente</b> é a que corre <b>durante a execução</b>: se o credor deixa de cumprir uma ordem do juiz por <b>2 anos</b>, a dívida prescreve, e o juiz pode declarar de ofício. Exemplo: o juiz manda Ana indicar bens dos sócios; ela fica 2 anos sem responder."])
 H2("Execução provisória e expropriação", "c5-inc-c", "baixa")
 callout("low", ["A <b>execução provisória</b> vai até a <b>penhora</b> (art. 899, caput), embora o TST admita a aplicação do CPC em "
                 "alguns pontos. Na <b>arrematação</b>, o arrematante paga sinal de <b>20%</b> e completa o valor em <b>24 horas</b>, sob "

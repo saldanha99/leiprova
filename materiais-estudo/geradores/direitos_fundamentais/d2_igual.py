@@ -20,6 +20,7 @@ callout("ana", [
     "- <b>\"Dar o mesmo tênis a todos\"</b> é a igualdade <b>formal</b>: ninguém tem privilégio, mas quem largou atrás continua atrás.",
     "- <b>\"Corrigir a linha de largada\"</b> é a igualdade <b>material</b>: trata-se de forma diferente quem estava em desvantagem, "
     "para que a corrida seja justa. É isso que fazem as cotas e as ações afirmativas."])
+callout("pal", ["<b>Igualdade formal</b> é tratar <b>todos do mesmo jeito</b> perante a lei. <b>Igualdade material</b> é tratar <b>desigualmente os desiguais</b>, na medida da desigualdade, para que a igualdade seja real. Exemplo: a fila preferencial para idosos e gestantes realiza a igualdade material."])
 H2("Quando a diferença é legítima", "c2-form-b", "alta")
 P("A Constituição não proíbe toda diferenciação; proíbe a diferenciação <b>arbitrária</b>. Um tratamento diferente é legítimo quando:")
 N(["há um <b>critério</b> que distingue as pessoas (idade, sexo, deficiência, renda);",
@@ -39,6 +40,7 @@ conceito("Igualdade é tratar igualmente os iguais e <b>desigualmente os desigua
          "proíbe a diferença <b>arbitrária</b>, não a diferença justificada que busca corrigir desvantagens.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Uma diferença de tratamento é legítima quando tem <b>motivo razoável</b> ligado à situação. Exemplo: exigir altura mínima para o cargo de policial militar, previsto em lei, é legítimo; exigir altura mínima para escrivão de cartório, não."])
 H1("Ações afirmativas e cotas", "c2-cotas", kicker="Capítulo II · ADPF 186 e ADC 41")
 H2("O que são", "c2-cotas-a", "alta")
 P("<b>Ações afirmativas</b> são políticas temporárias que dão tratamento favorecido a grupos historicamente discriminados, para "
@@ -58,6 +60,7 @@ conceito("Ações afirmativas são medidas <b>temporárias</b> que favorecem gru
          "material. O STF considera constitucionais as cotas raciais na universidade (ADPF 186) e nos concursos (ADC 41).")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Ação afirmativa</b> é uma medida <b>temporária</b> para corrigir desigualdades históricas. O STF validou as cotas raciais nas universidades (ADPF 186) e a reserva de <b>20%</b> das vagas em concursos federais para pessoas negras (ADC 41), com <b>comissão de heteroidentificação</b> para conferir a autodeclaração. Exemplo: o candidato que se declara pardo passa por entrevista da comissão."])
 H1("Igualdade nos concursos públicos", "c2-conc", kicker="Capítulo II · Súmulas e teses do STF")
 H2("O que o edital pode e não pode exigir", "c2-conc-a", "altissima")
 P("É o ponto mais cobrado do tema. O raciocínio é sempre o mesmo: a exigência precisa estar prevista em <b>lei</b> e ser justificada "
@@ -83,6 +86,11 @@ conceito("No concurso público, a regra é o amplo acesso. Restrições como ida
          "<b>lei</b> e justificadas pela <b>natureza do cargo</b>.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["- <b>Idade</b>: o limite só vale se justificado pela natureza do cargo (Súmula 683).",
+    "- <b>Exame psicotécnico</b>: só se houver <b>lei</b> e critérios objetivos (Súmula Vinculante 44).",
+    "- <b>Tatuagem</b>: não pode impedir a posse, salvo se o desenho ofender valores constitucionais (STF, Tema 838).",
+    "- <b>Gestante</b>: pode remarcar o teste físico (STF, Tema 973).",
+    "Exemplo: imagine que um advogado impetre mandado de segurança porque o edital de guarda municipal excluiu um candidato só por ter uma tatuagem no braço."])
 H1("Gênero, orientação sexual e identidade", "c2-gen", kicker="Capítulo II · A igualdade construída pelo STF")
 H2("As decisões que a FGV cobra", "c2-gen-a", "media")
 table([["Tema", "O que o STF decidiu", "Julgado"],
@@ -102,6 +110,7 @@ callout("stf", [
 conceito("A igualdade protege também contra a discriminação por orientação sexual e identidade de gênero: a união homoafetiva é "
          "família, a homotransfobia é punida como <b>racismo</b> até lei própria e a pessoa trans pode retificar o registro no cartório.")
 
+callout("pal", ["<b>Identidade de gênero</b> é como a pessoa se reconhece (homem, mulher); <b>orientação sexual</b> é por quem ela sente atração. O STF garantiu a mudança de <b>nome e gênero no registro</b> sem cirurgia e sem processo judicial (ADI 4.275) e enquadrou a <b>homotransfobia</b> como crime de racismo (ADO 26). Exemplo: uma mulher trans altera o nome no cartório apenas com a sua declaração."])
 flashcards("fc2", [
     ("O que é igualdade material?",
      "Tratar <b>desigualmente os desiguais, na medida da sua desigualdade</b>, para dar oportunidades reais."),

@@ -38,6 +38,7 @@ callout("stf", [
     "Estado engessava o processo democrático e criava um obstáculo que o modelo federal não prevê. A Constituição Estadual <b>não pode criar novas "
     "hipóteses de lei complementar</b>. O material lembra que havia julgado antigo em sentido contrário (Informativo 790), mas a ADI 5.003 é a posição atual."])
 
+callout("pal", ["<b>Matéria reservada à lei complementar</b> é o assunto que a Constituição manda tratar <b>só</b> por lei complementar, escrevendo expressamente \"lei complementar\". Exemplo: normas gerais de direito tributário (art. 146). Se a Constituição diz só \"lei\", basta lei ordinária."])
 H1("Emenda à Constituição", "c4-pec", kicker="Capítulo IV · Material, item 8.1 · art. 60")
 H2("Quem propõe e como se aprova", "c4-pec-a", "altissima")
 P("A Constituição precisa ser estável, mas não imutável: a sociedade muda, e ela precisa acompanhar. A <b>emenda constitucional</b> é o "
@@ -65,6 +66,7 @@ callout("caso", [
     "48. A PEC está <b>rejeitada</b>: em cada turno são necessários 49 votos (3/5 de 81). E, rejeitada em março, ela só poderá ser reapresentada "
     "no ano legislativo seguinte, mesmo que uma maioria absoluta peça antes."])
 callout("fgv", ["Diferença que cai: na <b>lei</b>, o projeto rejeitado pode voltar no mesmo ano com a maioria absoluta (irrepetibilidade relativa). Na <b>PEC</b>, não existe essa saída."])
+callout("pal", ["A PEC exige <b>3/5</b> dos votos, em <b>dois turnos</b>, em cada Casa: na Câmara, 308 dos 513 deputados, duas vezes; no Senado, 49 dos 81, duas vezes. Não há sanção nem veto: quem promulga é a <b>Mesa</b> da Câmara e do Senado. Exemplo: a Reforma da Previdência de 2019 foi promulgada pelas Mesas, sem passar pelo Presidente."])
 H2("Decisões do STF sobre PEC", "c4-pec-b", "media")
 B("A Constituição Estadual não pode exigir quórum diferente de 3/5 para as emendas a ela. A de Rondônia exigia 2/3 e caiu (ADI 6.453).")
 callout("stf", [
@@ -96,6 +98,7 @@ P("A MP substituiu o antigo <b>decreto-lei</b> da ditadura e se inspira no model
   "reeditavam a mesma MP dezenas de vezes, governando por elas. A <b>EC 32/2001</b> criou os limites atuais e acabou com as reedições sem fim.")
 callout("low", ["A crítica de Nelson Nery Jr. (a MP seria típica do parlamentarismo, onde seu mau uso derruba o Primeiro-Ministro) é só contexto histórico."])
 
+callout("pal", ["<b>Medida provisória</b> é uma \"lei de emergência\" do Presidente: vale desde a publicação, mas morre se o Congresso não a aprovar em até <b>120 dias</b> (60 + 60). <b>Relevância e urgência</b> são os dois requisitos. Exemplo: numa enchente, o Presidente edita MP liberando crédito extraordinário para socorrer as cidades atingidas."])
 H2("O que a MP não pode tratar", "c4-mp-b", "altissima")
 P("Há assuntos tão sensíveis que a Constituição não aceita que sejam decididos por uma só pessoa, nem por pouco tempo. São temas que mexem "
   "com a liberdade, com o voto, com a Justiça e com o dinheiro das pessoas. Use o macete <b>NA·DI·PE·PRO·JU·OR·PO·CO·PE</b> (art. 62, § 1º):")
@@ -177,6 +180,7 @@ callout("caso", [
     "a Câmara vota normalmente uma PEC e um projeto de lei complementar. A MP é prorrogada automaticamente no 60º dia. Sem conversão até o "
     "120º dia, ela perde a eficácia, e os pagamentos feitos durante a vigência dependem do decreto legislativo (próximo item)."])
 
+callout("pal", ["<b>Trancar a pauta</b> (sobrestar) é paralisar as outras votações da Casa até a MP ser votada. Isso acontece a partir do <b>45º dia</b>. O prazo da MP <b>não corre</b> no recesso. Exemplo: a MP chegou ao 46º dia sem votação; a Câmara não pode votar outros projetos de lei ordinária até decidir a MP (o STF admite votar matérias que a MP não poderia tratar)."])
 H2("Se a MP cair: o decreto legislativo", "c4-mp-e", "alta")
 P("Quando uma MP é rejeitada ou perde o prazo, ela some do mundo jurídico <b>desde o início</b>. Mas, enquanto valeu, pessoas e empresas agiram "
   "com base nela. O que acontece com essas situações? A Constituição dá ao Congresso <b>60 dias</b> para editar um <b>decreto legislativo</b> "
@@ -188,6 +192,7 @@ callout("stf", [
     "O STF disse que <b>não</b>. Protocolar um pedido não é \"relação jurídica constituída\": é só uma expectativa. A MP rejeitada continua "
     "regendo apenas as situações que se completaram durante a vigência, como as licenças <b>já concedidas</b>."])
 
+callout("pal", ["<b>Decreto legislativo</b> é o ato do Congresso, sem sanção do Presidente, usado para regular o que aconteceu enquanto a MP vigorou. Se ele não sair em 60 dias, as relações daquele período continuam regidas pela MP. Exemplo: a MP deu um benefício e caiu; quem recebeu no período fica com ele se o Congresso não editar o decreto legislativo."])
 H2("Reedição", "c4-mp-f", "alta")
 B("É proibido reeditar, <b>na mesma sessão legislativa</b>, MP <b>rejeitada</b> ou que <b>perdeu a eficácia</b> pelo prazo (§ 10).")
 B("Vale também para o <b>conteúdo</b>: nova MP com o mesmo conteúdo é reedição disfarçada (ADI 5.717).")
@@ -275,6 +280,7 @@ B("O Presidente <b>pode desistir</b> e não editar a lei delegada.")
 B("O Congresso <b>pode legislar sobre o tema</b> mesmo durante o prazo, ou <b>revogar a delegação</b>.")
 B("Se o Presidente exceder os limites, o Congresso <b>susta</b> o ato por decreto legislativo (art. 49, V). O ato de sustação pode ser controlado pelo STF.")
 
+callout("pal", ["<b>Lei delegada</b> é a lei feita pelo <b>próprio Presidente</b>, com autorização do Congresso dada por <b>resolução</b>. Exemplo: o Presidente pede ao Congresso para fazer, ele mesmo, uma lei sobre a organização de um Ministério; o Congresso autoriza com limites e prazo. Não pode tratar de lei complementar, de nacionalidade, de direitos individuais nem de orçamento."])
 H1("Decreto legislativo, resolução e decreto autônomo", "c4-dl", kicker="Capítulo IV · Material, itens 8.4 a 8.6")
 H2("Decreto legislativo", "c4-dl-a", "media")
 P("O Congresso também tem assuntos que são só dele, nos quais o Presidente não participa: a <b>competência exclusiva</b> do art. 49. Para "
@@ -300,6 +306,7 @@ table([["Matéria", "Quem decide"],
        ["Tomar as contas do Presidente não prestadas em 60 dias", "Câmara"]],
       [0.74, 0.26])
 B("Promulgação: pelo Presidente da Casa. Resolução do Congresso: pelo <b>Presidente do Senado</b>.")
+callout("pal", ["<b>Decreto legislativo</b> trata de assuntos <b>exclusivos do Congresso</b> (art. 49), como aprovar tratados. <b>Resolução</b> trata de assuntos <b>de cada Casa</b> (arts. 51 e 52) e da delegação ao Presidente. Nenhum dos dois passa por sanção. Exemplo: o Senado fixa por resolução as alíquotas do ICMS nas operações interestaduais."])
 H2("Decreto autônomo (art. 84, VI)", "c4-dl-c", "alta")
 P("Em regra, o decreto do Presidente só <b>regulamenta</b> uma lei. Mas há dois casos em que ele age <b>sem lei</b>, direto com base na "
   "Constituição. É o <b>decreto autônomo</b>, criado pela EC 32/2001 para dar ao Presidente agilidade na gestão da própria máquina:")

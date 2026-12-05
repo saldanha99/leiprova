@@ -34,6 +34,7 @@ B("<b>Horas <i>in itinere</i>:</b> o tempo de deslocamento de casa até o posto 
 callout("fgv", ["A FGV gosta de montar o caso do empregado que chega 20 minutos antes \"para tomar café e conversar\". A resposta é: "
                 "não é hora extra, porque ficou por escolha própria (art. 4º, § 2º). Mas se ele chega antes <b>por ordem</b> do chefe, é."])
 
+callout("pal", ["<b>Jornada normal</b> é de até <b>8 horas por dia</b> e <b>44 por semana</b>. O que passa disso é <b>hora extra</b>, paga com pelo menos <b>50% a mais</b>, e o limite é de <b>2 extras por dia</b>. Exemplo: Ana ganha R$ 20 por hora e fica 1 hora a mais; recebe ao menos R$ 30 por essa hora."])
 H2("Quem fica fora do controle de jornada (art. 62)", "c1-lim-b", "alta")
 P("Alguns empregados não têm jornada controlada e, por isso, <b>não recebem hora extra</b>. Não é um castigo: é que, nesses casos, "
   "o controle do horário é impossível ou incompatível com a função.")
@@ -58,6 +59,7 @@ B("O <b>menor de 18 anos</b> não pode trabalhar à noite (art. 7º, XXXIII, da 
 B("O adicional noturno pago com habitualidade <b>integra o salário</b> para todos os efeitos (Súmula 60, I).")
 callout("mem", ["Urbano: <b>22 às 5, 52 e meio, 20%</b>. Rural: <b>lavoura 21 às 5, pecuária 20 às 4, hora cheia, 25%</b>."])
 
+callout("pal", ["<b>Trabalho noturno</b> urbano é o feito entre <b>22h e 5h</b>. A hora noturna é \"mais curta\" (<b>52 minutos e 30 segundos</b>) e vale <b>20% a mais</b>. Exemplo: o vigia que trabalha das 22h às 5h cumpre 7 horas no relógio, mas recebe por 8 horas noturnas, com adicional."])
 H2("Jornadas especiais", "c1-lim-d", "alta")
 B("<b>Turnos ininterruptos de revezamento</b>: jornada de <b>6 horas</b> (art. 7º, XIV, da CF). Por negociação coletiva, pode "
   "chegar a <b>8 horas</b>, e as 7ª e 8ª horas não são pagas como extras (Súmula 423).")
@@ -107,6 +109,7 @@ callout("caso", [
     "E, em qualquer caso, as 40 horas não compensadas até a rescisão são pagas como <b>horas extras</b>."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Compensar</b> é trocar a hora a mais por uma folga. Se a troca é <b>no mesmo mês</b>, basta um acordo, até verbal. O <b>banco de horas</b> por acordo <b>individual escrito</b> compensa em até <b>6 meses</b>; por <b>norma coletiva</b>, em até <b>1 ano</b>. Exemplo: Ana trabalhou 10 horas extras em março e tirou um dia e um quarto de folga em julho."])
 H1("Intervalos", "c1-int", kicker="Capítulo I · Descanso")
 H2("Intrajornada: a pausa dentro do dia", "c1-int-a", "altissima")
 P("O intervalo <b>intrajornada</b> é a pausa no meio do expediente, para comer e descansar. Ele <b>não conta</b> na jornada: "
@@ -129,6 +132,7 @@ callout("caso", [
     "Ela recebe <b>20 minutos</b> por dia (o que faltou para 1 hora), com adicional de 50%, como <b>indenização</b>. Não recebe 1 hora "
     "inteira, e o valor não entra no cálculo das férias nem do 13º."])
 
+callout("pal", ["<b>Intrajornada</b> é a pausa no meio do dia: acima de <b>6 horas</b> de trabalho, de <b>1 a 2 horas</b>; de <b>4 a 6 horas</b>, <b>15 minutos</b>. Se o patrão cortar a pausa, paga <b>só o tempo cortado</b>, com 50%, como indenização. Exemplo: o almoço de 1 hora virou 40 minutos; a empresa paga 20 minutos com 50% a mais."])
 H2("Interjornada e intervalos especiais", "c1-int-b", "alta")
 B("<b>Interjornada</b>: entre o fim de uma jornada e o início da seguinte, no mínimo <b>11 horas</b> consecutivas (art. 66). "
   "Somado ao repouso semanal de 24 horas, o empregado tem <b>35 horas</b> seguidas de descanso na semana (Súmula 110).")
@@ -141,6 +145,7 @@ callout("corr", ["O antigo intervalo de 15 minutos da mulher antes da hora extra
                  "Se a alternativa disser que ele existe, está errada."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Interjornada</b> é o descanso <b>entre dois dias</b> de trabalho: no mínimo <b>11 horas seguidas</b>. Exemplo: o empregado saiu à meia-noite; não pode voltar antes das 11h do dia seguinte. Se voltar às 8h, as 3 horas que faltaram são pagas como extras."])
 H1("Repouso semanal e feriados", "c1-dsr", kicker="Capítulo I · Descanso")
 H2("O descanso semanal remunerado (DSR)", "c1-dsr-a", "media")
 P("Toda semana o empregado tem direito a <b>24 horas consecutivas</b> de descanso, <b>preferencialmente aos domingos</b>, e esse "
@@ -178,6 +183,7 @@ B("<b>Perde</b> o direito às férias quem, no período aquisitivo: deixa o empr
   "<b>licença remunerada por mais de 30 dias</b>; deixa de trabalhar, com salário, por mais de 30 dias por paralisação da empresa; "
   "ou recebe benefício previdenciário de acidente ou doença por <b>mais de 6 meses</b>, ainda que descontínuos (art. 133).")
 
+callout("pal", ["<b>Período aquisitivo</b> são os 12 meses trabalhados que dão direito às férias. <b>Período concessivo</b> são os 12 meses seguintes, em que o patrão precisa dá-las. Fora desse prazo, as férias são pagas <b>em dobro</b>. Exemplo: admitido em março de 2025, Ana ganha o direito em março de 2026 e precisa sair de férias até março de 2027."])
 H2("Fracionamento, aviso, pagamento e abono", "c1-fer-b", "altissima")
 B("<b>Fracionamento</b>: com a <b>concordância do empregado</b>, até <b>3 períodos</b>; um deles com no mínimo <b>14 dias</b> e os "
   "outros com no mínimo <b>5 dias</b> cada (art. 134, § 1º).")
@@ -202,6 +208,10 @@ callout("caso", [
     "As férias foram concedidas <b>depois do período concessivo</b> (que acabou em março de 2025): Marcos recebe <b>em dobro</b> "
     "(art. 137). O atraso no pagamento, sozinho, não geraria a dobra (ADPF 501), mas aqui o problema é a concessão fora do prazo."])
 
+callout("pal", ["- <b>Fracionar</b>: dividir as férias em até <b>3 períodos</b>, um com pelo menos <b>14 dias</b> e os outros com pelo menos <b>5</b>, se o empregado concordar.",
+    "- <b>Abono pecuniário</b>: \"vender\" <b>1/3</b> das férias (10 de 30 dias), pedido pelo empregado.",
+    "- <b>Terço constitucional</b>: as férias são pagas com <b>1/3 a mais</b> do salário.",
+    "Exemplo: Ana tira 20 dias, vende 10 e recebe o salário das férias, mais 1/3, mais os 10 dias trabalhados."])
 H2("Férias na rescisão", "c1-fer-c", "alta")
 B("<b>Férias vencidas</b> (período aquisitivo completo e não gozado) são sempre devidas, <b>mesmo na justa causa</b>, com 1/3.")
 B("<b>Férias proporcionais</b> são devidas em <b>todas</b> as formas de rescisão, <b>menos na dispensa por justa causa</b>, inclusive "

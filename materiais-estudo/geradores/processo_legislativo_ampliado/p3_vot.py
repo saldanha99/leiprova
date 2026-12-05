@@ -20,6 +20,7 @@ P("No Brasil, o silêncio do Congresso <b>não aprova</b> nada. Um projeto pode 
 P("O único silêncio que produz efeito é o do <b>Presidente</b>: se ele recebe o projeto aprovado e fica 15 dias úteis sem se manifestar, "
   "ocorre a <b>sanção tácita</b>. A diferença tem lógica: o Congresso é quem faz a lei, e não pode fazê-la por omissão; o Presidente só "
   "concorda ou discorda, e o silêncio dele é lido como concordância.")
+callout("pal", ["<b>Decurso de prazo</b> seria o projeto virar lei só porque o tempo passou sem votação. A Constituição atual <b>não admite</b> isso: lei só nasce com voto. Exemplo: um projeto parado há 3 anos na Câmara não se torna lei; ele continua parado."])
 H2("As comissões", "c3-vot-b", "media")
 P("Antes de chegar ao Plenário, o projeto passa por <b>comissões</b>: grupos menores de parlamentares especializados em um tema. É ali que "
   "o texto é estudado com calma, recebe pareceres e sugestões. São dois tipos principais:")
@@ -81,6 +82,7 @@ callout("key", ["<b>Princípio da irrepetibilidade (art. 67).</b> Projeto rejeit
                 "se houver proposta da <b>maioria absoluta</b> de qualquer das Casas. Por isso se chama irrepetibilidade <b>relativa</b>. "
                 "A ideia é impedir que a mesma proposta seja reapresentada toda semana até \"vencer pelo cansaço\"."])
 B("<b>Autógrafo</b> é o documento com o texto final aprovado, assinado pelos presidentes das Casas, que segue para o Presidente da República.")
+callout("pal", ["<b>Irrepetibilidade</b>: o projeto <b>rejeitado</b> não pode ser apresentado de novo na mesma <b>sessão legislativa</b> (o ano de trabalho do Congresso), salvo se a maioria absoluta de uma das Casas pedir. Exemplo: o projeto foi rejeitado em maio de 2026; um deputado só pode reapresentá-lo em 2027, a não ser que 257 deputados assinem o pedido."])
 H2("Deliberação conclusiva nas comissões (art. 58, § 2º, I)", "c3-vot-e", "baixa")
 P("Para agilizar os trabalhos, o regimento pode permitir que a comissão aprove o projeto <b>sem passar pelo Plenário</b> da Casa. "
   "Se 1/10 dos membros da Casa recorrer, o projeto vai ao Plenário.")
@@ -99,6 +101,7 @@ callout("ana", [
     "- <b>\"A recusa por escrito\"</b> é o <b>veto</b>, sempre expresso e motivado.",
     "- <b>\"A insistência com mais votos\"</b> é a <b>derrubada do veto</b>, pela maioria absoluta.",
     "E se o síndico simplesmente não responder no prazo? A obra está aprovada: é a <b>sanção tácita</b>."])
+callout("pal", ["<b>Sanção</b> é o \"sim\" do Presidente ao projeto aprovado; <b>veto</b> é o \"não\". Exemplo: o Congresso aprova a lei do Dia do Ciclista e manda ao Presidente. Se ele assina, sancionou; se recusa o texto todo ou um artigo, vetou, e precisa explicar o motivo."])
 H2("O relógio do veto", "c3-veto-a", "altissima")
 ill("Do recebimento à derrubada do veto (art. 66)", 120, veto_fn,
     caption="Depois da sanção tácita ou da derrubada: 48 h para o Presidente promulgar; senão, 48 h para o Presidente do Senado; depois, o Vice do Senado.")
@@ -139,6 +142,10 @@ B("O <b>veto jurídico</b> (por inconstitucionalidade) é uma forma de controle 
 B("O Presidente <b>pode vetar até o texto que ele mesmo enviou</b>, mesmo sem mudanças no Congresso: pode ter mudado de opinião ou de cenário.")
 B("O veto é um <b>ato composto</b>: a discordância do Presidente mais a comunicação fundamentada ao Presidente do Senado.")
 B("O veto parcial não pode desfigurar o projeto nem tornar ilógico o que sobra.")
+callout("pal", ["- <b>Veto total</b>: recusa o projeto inteiro. <b>Veto parcial</b>: recusa só artigo, parágrafo, inciso ou alínea inteiros, nunca uma palavra solta.",
+    "- <b>Veto jurídico</b>: o Presidente acha o projeto <b>inconstitucional</b>. <b>Veto político</b>: acha o projeto <b>contrário ao interesse público</b>.",
+    "- <b>Sanção tácita</b>: o Presidente fica calado por 15 dias úteis; o silêncio vale como \"sim\". Não existe veto tácito.",
+    "Exemplo: o Presidente veta só a palavra \"não\" de um artigo, invertendo o sentido. Não pode: o veto parcial alcança o dispositivo inteiro."])
 H2("Controle judicial do veto", "c3-veto-d", "media")
 P("O Judiciário pode rever o veto? Em parte. Os <b>motivos</b> do veto, jurídicos ou políticos, não são controlados, porque é ato político "
   "e quem o controla é o próprio Congresso, ao decidir se derruba ou mantém. Mas as <b>regras formais</b>, como o prazo, podem ser controladas.")
@@ -178,6 +185,7 @@ B("Em regra, quem promulga é o <b>Presidente</b>. Na sanção expressa, sançã
 B("Na sanção tácita e no veto derrubado, se o Presidente não promulgar em 48 h, promulga o Presidente do Senado; se este também não o fizer em 48 h, o Vice do Senado, obrigatoriamente.")
 B("É do próprio Legislativo, originariamente: <b>emenda constitucional</b> (Mesas da Câmara <b>e</b> do Senado), <b>decreto legislativo</b> (Presidente do Senado) e <b>resolução</b> (Presidente da Casa).")
 callout("mem", ["O Legislativo promulga em alguns casos, mas <b>nunca sanciona</b>."])
+callout("pal", ["<b>Promulgar</b> é declarar oficialmente que a lei existe e está pronta. Quem promulga, em regra, é o Presidente; se ele não o faz em 48 horas, faz o Presidente do Senado e, depois, o Vice-Presidente do Senado. Exemplo: o veto foi derrubado e o Presidente se recusa a promulgar; o Presidente do Senado promulga no lugar dele."])
 H2("Publicação: o aviso a todos", "c3-prom-b", "media")
 B("É a <b>condição para a lei produzir efeitos</b>: ninguém pode ser obrigado a cumprir o que não foi tornado público. Hoje é feita no Diário Oficial.")
 B("A Constituição <b>não fixa prazo</b> para publicar.")
@@ -194,6 +202,7 @@ callout("cor", [
     "- <b>Corrente majoritária (José Afonso da Silva, Michel Temer):</b> a lei nasce com a <b>sanção</b> ou com a derrubada do veto; a promulgação apenas atesta algo que já existe.",
     "- <b>Corrente minoritária (Pontes de Miranda, entre outros):</b> a lei só passa a existir com a <b>promulgação</b>, que seria o ato que lhe dá vida jurídica. Na prova, prefira a primeira."])
 
+callout("pal", ["<b>Vigência</b> é a lei estar valendo; <b>vacatio legis</b> é o tempo de espera entre a publicação e a vigência. Sem prazo na própria lei, ela entra em vigor em <b>45 dias</b> no Brasil. Exemplo: o Código de Processo Civil foi publicado em 2015 e só passou a valer 1 ano depois, para todos se prepararem."])
 H1("Regime de urgência do Presidente", "c3-urg", kicker="Capítulo III · Material, item 5 · art. 64")
 H2("O processo sumário", "c3-urg-a", "alta")
 P("O processo legislativo comum não tem prazos: um projeto pode ficar anos no Congresso. Quando o Presidente precisa de uma resposta rápida, "

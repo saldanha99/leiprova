@@ -11,12 +11,12 @@ Esta pasta **não entra no build nem na imagem Docker** da aplicação (veja `.d
 | Nº | Guia | PDF | Gerador |
 |----|------|-----|---------|
 | 01 | Poderes Administrativos | `guias/01 - Poderes Administrativos.pdf` | (não versionado; primeira versão, layout simples) |
-| 02 | Processo Legislativo, edição ampliada (80 p.) | `guias/02 - ...` | `geradores/processo_legislativo_ampliado/` |
-| 03 | Poder Legislativo, edição ampliada (79 p.) | `guias/03 - ...` | `geradores/poder_legislativo_ampliado/` (rodar `apply.py`, que gera `build.py`) |
-| 04 | Direito do Trabalho (89 p.) | `guias/04 - ...` | `geradores/direito_do_trabalho/` |
-| 05 | Processo do Trabalho (69 p.) | `guias/05 - ...` | `geradores/processo_do_trabalho/` |
-| 06 | Direitos Fundamentais (81 p.) | `guias/06 - ...` | `geradores/direitos_fundamentais/` |
-| 07 | Ética Profissional (101 p.) | `guias/07 - ...` | `geradores/etica_profissional/` |
+| 02 | Processo Legislativo, edição ampliada (89 p.) | `guias/02 - ...` | `geradores/processo_legislativo_ampliado/` |
+| 03 | Poder Legislativo, edição ampliada (85 p.) | `guias/03 - ...` | `geradores/poder_legislativo_ampliado/` (rodar `apply.py`, que gera `build.py`) |
+| 04 | Direito do Trabalho (97 p.) | `guias/04 - ...` | `geradores/direito_do_trabalho/` |
+| 05 | Processo do Trabalho (78 p.) | `guias/05 - ...` | `geradores/processo_do_trabalho/` |
+| 06 | Direitos Fundamentais (89 p.) | `guias/06 - ...` | `geradores/direitos_fundamentais/` |
+| 07 | Ética Profissional (113 p.) | `guias/07 - ...` | `geradores/etica_profissional/` |
 | 08 | Recursos no Processo Penal (79 p.) | `guias/08 - ...` | `geradores/recursos_processo_penal/` |
 | 09 | Juizados Especiais Criminais (63 p.) | `guias/09 - ...` | `geradores/juizados_especiais_criminais/` |
 | 10 | Direito do Consumidor (70 p.) | `guias/10 - ...` | `geradores/direito_consumidor/` |

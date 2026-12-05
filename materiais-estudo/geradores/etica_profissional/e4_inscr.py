@@ -25,6 +25,7 @@ callout("stf", [
     "<b>RE 603.583 (2011): o Exame de Ordem é constitucional.</b> Um bacharel alegava que o exame violava a liberdade de profissão.",
     "O STF decidiu que o Exame é <b>constitucional</b>: a advocacia envolve risco a terceiros, e a lei pode exigir qualificação "
     "(CF, art. 5º, XIII)."])
+callout("pal", ["Para se inscrever na OAB: <b>capacidade civil</b>; <b>diploma</b> de Direito; título de eleitor e quitação militar; aprovação no <b>Exame de Ordem</b>; <b>não exercer atividade incompatível</b>; <b>idoneidade moral</b>; e prestar <b>compromisso</b>. Exemplo: o bacharel aprovado no Exame que é delegado de polícia não consegue a inscrição, porque a atividade é incompatível."])
 H2("A idoneidade moral", "c4-req-b", "alta")
 B("A <b>inidoneidade moral</b> pode ser suscitada por <b>qualquer pessoa</b> e deve ser declarada por decisão de, no mínimo, <b>2/3 dos "
   "votos de todos os membros</b> do conselho competente, em procedimento que observe o processo disciplinar (art. 8º, § 3º).")
@@ -39,6 +40,7 @@ conceito("Inscreve-se quem tem <b>capacidade civil</b>, diploma, título de elei
          "atividade incompatível, tem <b>idoneidade moral</b> e presta compromisso. A inidoneidade exige <b>2/3 de todos os membros</b> do conselho.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Idoneidade moral</b> é ter conduta compatível com a advocacia. A declaração de <b>inidoneidade</b> exige o voto de pelo menos <b>2/3</b> do Conselho Seccional, em processo com defesa. Quem foi condenado por <b>crime infamante</b> é inidôneo, salvo reabilitação judicial. Exemplo: o candidato condenado por estelionato contra idosos, não reabilitado, pode ter a inscrição negada."])
 H1("Inscrição principal, suplementar e transferência", "c4-sup", kicker="Capítulo IV · EAOAB, art. 10")
 H2("Onde o advogado se inscreve", "c4-sup-a", "altissima")
 table([["Tipo", "Onde", "Quando"],
@@ -59,6 +61,7 @@ conceito("A inscrição <b>principal</b> é no domicílio profissional; a <b>sup
          "ano</b>; e a <b>transferência</b>, quando ele se mudar de vez.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Inscrição principal</b>: na Seccional do <b>domicílio profissional</b>. <b>Suplementar</b>: em outra Seccional, quando o advogado atua ali com <b>habitualidade</b> (mais de <b>5 causas por ano</b>). <b>Transferência</b>: quando muda de vez o domicílio profissional. Exemplo: o advogado de São Paulo que tem 8 processos novos por ano no Paraná precisa de inscrição suplementar na OAB-PR."])
 H1("Cancelamento e licenciamento", "c4-canc", kicker="Capítulo IV · EAOAB, arts. 11 e 12")
 H2("A diferença que a FGV cobra", "c4-canc-a", "altissima")
 callout("ana", [
@@ -86,11 +89,13 @@ conceito("<b>Cancelamento</b> é definitivo e apaga o número; <b>licenciamento<
          "<b>definitivo</b> cancela; <b>temporário</b> licencia. Quem volta após o cancelamento não refaz o Exame de Ordem.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Cancelar</b> é <b>encerrar</b> a inscrição: a pedido, por exclusão, por morte, por passar a exercer <b>de forma definitiva</b> atividade incompatível ou perder um requisito. <b>Licenciar</b> é <b>pausar</b>: a pedido justificado, por atividade incompatível <b>temporária</b> ou por doença mental curável. Exemplo: o advogado que assume como juiz tem a inscrição cancelada; o que vira secretário municipal por 2 anos fica licenciado."])
 H1("Incompatibilidade × impedimento", "c4-inc", kicker="Capítulo IV · EAOAB, arts. 27 a 30")
 H2("Proibição total e proibição parcial", "c4-inc-a", "altissima")
 callout("key", ["A <b>incompatibilidade</b> determina a <b>proibição total</b>, e o <b>impedimento</b>, a <b>proibição parcial</b> do exercício "
                 "da advocacia (art. 27). O incompatível não advoga <b>nem em causa própria</b>; o impedido advoga, mas não contra (ou a "
                 "favor de) certas pessoas."])
+callout("pal", ["<b>Incompatibilidade</b> é a proibição <b>total</b> de advogar, mesmo em causa própria. <b>Impedimento</b> é a proibição <b>parcial</b>: o advogado só não pode atuar <b>contra ou a favor</b> de certas pessoas. Exemplo: o juiz não pode advogar em nada; o servidor municipal só não pode advogar contra o Município que o paga."])
 H2("Quem é incompatível (art. 28)", "c4-inc-b", "altissima")
 table([["Inciso", "Cargo ou função"],
        ["I", "<b>Chefe do Poder Executivo</b> e <b>membros da Mesa do Poder Legislativo</b>, e seus substitutos legais"],
@@ -112,6 +117,7 @@ callout("upd", ["<b>Policiais e militares em causa própria.</b> A Lei 14.365/20
                 "<b>inscrição especial</b> na OAB, vedada a participação em sociedade de advogados. O dispositivo é questionado no STF (ADI 7227)."])
 callout("mem", ["Macete para o art. 28: \"<b>quem manda, julga, prende, cobra imposto ou cuida do dinheiro alheio</b>\" não advoga. Mesa do "
                 "Legislativo, sim (incompatível); vereador ou deputado comum, não (apenas impedido)."])
+callout("pal", ["São <b>incompatíveis</b>, entre outros: chefes do Executivo e membros das Mesas do Legislativo; juízes, membros do MP e dos Tribunais de Contas; ocupantes de <b>cargos de direção</b> na Administração; <b>policiais</b> de qualquer natureza; <b>militares</b> da ativa; servidores do <b>fisco</b>. Exemplo: o fiscal de tributos estadual não pode advogar."])
 H2("Quem é impedido (art. 30)", "c4-inc-c", "altissima")
 table([["Quem", "Não pode advogar", "Pode advogar"],
        ["<b>Servidor público</b> da Administração direta, indireta e fundacional (I)", "<b>Contra a Fazenda Pública que o remunera</b> ou à qual se vincula a entidade empregadora",
@@ -137,6 +143,7 @@ callout("caso", ["<b>Caso fictício.</b> Xavier é servidor do INSS (autarquia f
 conceito("<b>Incompatível</b> não advoga de jeito nenhum, nem em causa própria; <b>impedido</b> só não advoga contra quem o paga (servidor) ou "
          "contra e a favor do poder público (parlamentar). Professor de Direito escapa do impedimento.")
 
+callout("pal", ["São <b>impedidos</b>: os <b>servidores públicos</b>, contra a Fazenda que os remunera; e os <b>parlamentares</b>, contra ou a favor de entes públicos e suas empresas. Os <b>professores</b> de Direito, mesmo de universidade pública, não sofrem impedimento. Exemplo: o vereador advogado não pode defender a Prefeitura nem processá-la."])
 flashcards("fc4", [
     ("Qual o quórum para declarar a inidoneidade moral?",
      "<b>2/3 de todos os membros</b> do conselho competente (art. 8º, § 3º)."),

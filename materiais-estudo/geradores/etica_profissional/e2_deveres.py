@@ -33,6 +33,7 @@ conceito("O advogado deve ser <b>independente</b>, leal e de boa-fé, estimular 
          "com a parte contrária sem o advogado dela e não vende a profissão como mercadoria.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["O advogado deve agir com <b>independência</b>, <b>lealdade</b> e <b>boa-fé</b>, e <b>aconselhar o cliente a não entrar em aventura judicial</b>. Exemplo: o cliente quer processar o vizinho por um motivo sem fundamento; o advogado deve explicar os riscos e desaconselhar."])
 H1("Publicidade: o que pode e o que não pode", "c2-pub", kicker="Capítulo II · CED, arts. 39 a 47")
 H2("A regra: informar, com discrição", "c2-pub-a", "altissima")
 callout("key", ["A publicidade do advogado tem <b>caráter meramente informativo</b> e deve primar pela <b>discrição e sobriedade</b>, "
@@ -41,6 +42,7 @@ callout("ana", [
     "Pense na diferença entre uma <b>placa de consultório médico</b> e um <b>anúncio de loja em liquidação</b>.",
     "- <b>\"A placa\"</b> informa quem é o profissional, a especialidade e onde fica: é a publicidade permitida.",
     "- <b>\"O anúncio de liquidação\"</b> grita preço, desconto e promessa: é a mercantilização, proibida ao advogado."])
+callout("pal", ["A publicidade do advogado é <b>informativa</b>: diz quem ele é e o que faz, com <b>discrição e sobriedade</b>, sem <b>mercantilizar</b> a profissão (tratar a advocacia como comércio). Exemplo: \"Paulo Souza, advogado, Direito de Família\" pode; \"Divórcio rápido e barato, ligue já!\" não pode."])
 H2("Os meios proibidos (art. 40)", "c2-pub-b", "altissima")
 N(["Veiculação por <b>rádio, cinema e televisão</b>.",
    "Uso de <b>outdoors, painéis luminosos</b> ou formas assemelhadas.",
@@ -52,6 +54,7 @@ N(["Veiculação por <b>rádio, cinema e televisão</b>.",
 callout("mem", ["Exceção importante: <b>para identificar o escritório</b>, são permitidas placas, painéis luminosos e inscrições "
                 "<b>na fachada</b>, respeitada a sobriedade (art. 40, parágrafo único). O painel luminoso é proibido como anúncio, "
                 "mas permitido como identificação na fachada."])
+callout("pal", ["São proibidos, entre outros: anúncio em <b>rádio, TV e cinema</b>; <b>outdoor</b> e painel luminoso; inscrições em <b>muros, veículos e elevadores</b>; <b>mala direta</b> e distribuição de <b>panfletos</b>. Exemplo: o escritório que adesiva o próprio carro com o nome e o telefone viola o Código de Ética."])
 H2("A publicidade conjunta", "c2-pub-c", "alta")
 P("A advocacia não pode ser anunciada <b>junto com outra atividade</b> (EAOAB, art. 1º, § 3º; CED, art. 40, IV). Também não se pode "
   "indicar <b>vínculo</b> entre o escritório e outro negócio.")
@@ -80,6 +83,7 @@ conceito("A publicidade do advogado <b>informa, não vende</b>: é discreta e s�
          "direta e o anúncio junto com outra atividade; o cartão traz nome e OAB, sem foto pessoal e sem cargo, salvo o de professor.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Em <b>colunas, artigos e entrevistas</b>, o advogado pode falar de temas jurídicos, mas <b>não pode</b> divulgar telefone e endereço para atrair clientes, nem comentar caso concreto de forma sensacionalista ou que exponha o cliente. Exemplo: o advogado dá entrevista sobre a nova lei do inquilinato sem dizer \"me procurem\"."])
 H1("Publicidade nas redes sociais", "c2-redes", kicker="Capítulo II · Provimento 205/2021")
 H2("Ativa × passiva", "c2-redes-a", "alta")
 table([["Tipo", "O que é", "Exemplo"],
@@ -88,6 +92,7 @@ table([["Tipo", "O que é", "Exemplo"],
        ["<b>Publicidade passiva</b>", "A que atinge somente quem <b>buscou</b> informações sobre o advogado ou o tema, ou concordou em receber",
         "Site do escritório, perfil que a pessoa foi procurar, newsletter assinada"]],
       [0.22, 0.46, 0.32])
+callout("pal", ["<b>Publicidade passiva</b>: alcança só quem <b>procura</b> o advogado (o perfil, o site). <b>Ativa</b>: chega a quem <b>não procurou</b> (o post impulsionado). As duas são permitidas nas redes (Provimento 205/2021), sempre informativas. Exemplo: impulsionar um vídeo explicando a nova lei é permitido; impulsionar \"ganhe sua causa\" não é."])
 H2("O que o Provimento permite e proíbe", "c2-redes-b", "altissima")
 ill("Pode ou não pode nas redes?", 220, grid_fn(
     ["PODE?", "OBSERVAÇÃO"],
@@ -109,6 +114,7 @@ conceito("Nas redes, vale a mesma regra: <b>informar sem mercantilizar</b>. Pode
          "haver ostentação, promessa de resultado, caso concreto como oferta, preço ou desconto.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Nas redes é <b>proibido</b>: <b>ostentar</b> bens, informar <b>valores</b> de honorários, <b>prometer resultado</b> e usar a publicidade para <b>captar</b> clientes. Exemplo: o advogado que posta fotos ao lado de carros de luxo, com a legenda \"resultado do meu último processo\", infringe o Provimento."])
 H1("Captação de clientela", "c2-capt", kicker="Capítulo II · EAOAB, art. 34, III e IV")
 H2("Agenciador e captação", "c2-capt-a", "alta")
 B("<b>Valer-se de agenciador de causas</b>, mediante participação nos honorários, é infração (art. 34, III).")
@@ -123,6 +129,7 @@ conceito("Captar clientela, por si ou por agenciador remunerado, é infração p
          "e dividir honorários é permitido.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Agenciador de causas</b> é o intermediário que \"arruma\" clientes em troca de parte dos honorários. Usar agenciador e <b>captar causas</b>, com ou sem terceiros, é infração punida com <b>censura</b>. Exemplo: o advogado que paga ao guincheiro uma comissão por cada vítima de acidente indicada."])
 H1("Sigilo profissional", "c2-sig", kicker="Capítulo II · CED, arts. 35 a 38; EAOAB, art. 7º, XIX")
 H2("Um dever de ordem pública", "c2-sig-a", "altissima")
 B("O advogado deve guardar sigilo dos fatos de que tome conhecimento <b>no exercício da profissão</b> (CED, art. 35). O dever abrange "
@@ -138,6 +145,7 @@ callout("ana", [
     "- <b>\"O cofre\"</b> guarda o que o cliente contou. Nem o próprio cliente obriga o advogado a abri-lo no tribunal.",
     "- <b>\"A abertura de emergência\"</b> só acontece com <b>justa causa</b>: vida em risco, honra gravemente ameaçada, ou para o "
     "advogado se defender."])
+callout("pal", ["<b>Sigilo profissional</b> é guardar segredo do que se soube pelo trabalho. É de <b>ordem pública</b>: nem o cliente pode autorizar o advogado a depor contra ele. O advogado tem o direito de <b>se recusar a depor</b> como testemunha sobre esses fatos. Exemplo: intimado a depor sobre o que o cliente contou, o advogado comparece e se recusa a responder."])
 H2("Quando o sigilo cede", "c2-sig-b", "altissima")
 P("O sigilo cede diante de circunstâncias excepcionais que configurem <b>justa causa</b>, como nos casos de <b>grave ameaça ao direito à "
   "vida e à honra</b> ou que envolvam <b>defesa própria</b> (CED, art. 37).")
@@ -150,6 +158,7 @@ conceito("O sigilo é de <b>ordem pública</b>: não depende de pedido e nem o c
          "<b>justa causa</b>: ameaça grave à vida ou à honra, ou defesa própria.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["O sigilo só cede em situações <b>extremas</b>: <b>grave ameaça à vida ou à honra</b>, ou quando o advogado é <b>atacado pelo próprio cliente</b> e precisa se defender, sempre nos limites dessa necessidade. Exemplo: o cliente conta que vai matar a ex-mulher naquela noite; o advogado pode avisar a polícia."])
 H1("Advocacia pro bono", "c2-pro", kicker="Capítulo II · CED, art. 30; Provimento 166/2015")
 H2("De graça, mas com regras", "c2-pro-a", "alta")
 P("Advocacia pro bono é a prestação <b>gratuita, eventual e voluntária</b> de serviços jurídicos (CED, art. 30, § 1º):")
@@ -167,6 +176,7 @@ conceito("Pro bono é ajuda <b>gratuita, eventual e voluntária</b> a entidades 
          "zelo de sempre. Nunca para fazer campanha nem para captar clientes.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Pro bono</b> é a advocacia <b>gratuita e eventual</b> para instituições sociais sem fins econômicos e pessoas sem recursos. É <b>proibida</b> para fins político-partidários, eleitorais ou como forma de <b>publicidade e captação</b>. Exemplo: o advogado candidato a vereador que oferece consultas grátis no comitê de campanha infringe a regra."])
 H1("Responsabilidade profissional", "c2-resp", kicker="Capítulo II · EAOAB, art. 32")
 H2("Dolo ou culpa", "c2-resp-a", "media")
 B("O advogado é responsável pelos atos que, no exercício profissional, praticar com <b>dolo ou culpa</b> (art. 32). A responsabilidade "
@@ -183,6 +193,7 @@ callout("stf", [
 conceito("O advogado responde por <b>dolo ou culpa</b>, numa obrigação de meio. Na lide temerária, responde junto com o cliente se "
          "estiver coligado com ele, e isso se apura em <b>ação própria</b>.")
 
+callout("pal", ["O advogado responde pelos danos ao cliente quando agir com <b>dolo</b> (intenção) ou <b>culpa</b> (descuido). Na <b>lide temerária</b> (ação sabidamente sem fundamento), responde <b>junto com o cliente</b> se os dois combinaram prejudicar a outra parte, o que se apura em <b>ação própria</b>. Exemplo: o advogado perde o prazo do recurso por esquecimento e o cliente perde a causa: há culpa."])
 flashcards("fc2", [
     ("Qual é a característica da publicidade do advogado?",
      "Caráter <b>meramente informativo</b>, com <b>discrição e sobriedade</b>, sem captação nem mercantilização (CED, art. 39)."),

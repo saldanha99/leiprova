@@ -34,6 +34,7 @@ callout("ana", [
     "- <b>\"Comprador e vendedor\"</b> já combinaram tudo (o acordo entre empregado e empregador).",
     "- <b>\"O tabelião\"</b> (o juiz) confere se está tudo certo e dá fé pública ao negócio. Ele <b>não é obrigado</b> a registrar um "
     "contrato que pareça fraudulento ou abusivo."])
+callout("pal", ["<b>Acordo extrajudicial</b> é empregado e empresa fazerem um acordo <b>fora do processo</b> e pedirem ao juiz que o <b>homologue</b> (aprove). A petição é conjunta e cada parte tem <b>advogado diferente</b>. O juiz analisa em <b>15 dias</b>. Exemplo: Ana e a loja acertam R$ 8.000 e pedem a homologação, cada uma com seu advogado."])
 H2("O juiz é obrigado a homologar?", "c6-acordo-b", "alta")
 callout("stf", [
     "<b>Súmula 418: a homologação é uma faculdade.</b> Empresas e empregados impetravam mandado de segurança quando o juiz se "
@@ -46,6 +47,7 @@ callout("fgv", ["Pegadinhas do acordo extrajudicial: (1) \"as partes podem ser r
                 "multa por atraso nas verbas rescisórias\": <b>errado</b>; (4) \"o juiz tem 30 dias para decidir\": <b>errado</b>, são <b>15</b>."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Homologar</b> é o juiz aprovar o acordo, que passa a valer como sentença. Ele <b>não é obrigado</b> a homologar (Súmula 418): pode recusar se achar o acordo prejudicial ao empregado. Exemplo: o acordo dá quitação geral por R$ 500 a quem tem 10 anos de casa; o juiz recusa."])
 H1("Acordo judicial e Comissão de Conciliação Prévia", "c6-jud", kicker="Capítulo VI · Arts. 831 e 625-A a 625-H da CLT")
 H2("O termo de conciliação judicial", "c6-jud-a", "alta")
 B("O termo de conciliação homologado em juízo vale como <b>decisão irrecorrível</b> para as partes (art. 831, parágrafo único).")
@@ -54,6 +56,7 @@ B("A única exceção é a <b>Previdência Social</b> (a União), que pode recor
 B("Para as partes, o termo só pode ser desconstituído por <b>ação rescisória</b> (Súmula 259).")
 B("No acordo, se não houver discriminação das parcelas, as contribuições previdenciárias incidem sobre o <b>valor total</b> "
   "(art. 43 da Lei 8.212/1991). Por isso, as partes devem indicar a natureza de cada parcela (art. 832, § 3º).")
+callout("pal", ["O acordo feito na audiência vale como <b>decisão irrecorrível</b> para as partes; só pode ser desfeito por <b>ação rescisória</b> (Súmula 259). A Previdência pode recorrer quanto às contribuições. Exemplo: arrependida do acordo, Ana não pode recorrer ao TRT."])
 H2("Comissão de Conciliação Prévia", "c6-jud-b", "baixa")
 callout("low", ["As empresas e os sindicatos podem criar Comissões de Conciliação Prévia para tentar o acordo antes da ação (art. 625-A). "
                 "Passar pela comissão é <b>facultativo</b>: o STF decidiu que o empregado pode ir direto à Justiça (ADIs 2.139 e 2.160). "
@@ -61,6 +64,7 @@ callout("low", ["As empresas e os sindicatos podem criar Comissões de Concilia�
                 "tem eficácia liberatória, salvo quanto às parcelas expressamente ressalvadas (art. 625-E)."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Comissão de Conciliação Prévia</b> é um grupo, na empresa ou no sindicato, que tenta o acordo antes do processo. Passar por ela <b>não é obrigatório</b> (STF). Exemplo: Ana pode processar a loja diretamente, sem passar pela comissão."])
 H1("Mandado de segurança", "c6-ms", kicker="Capítulo VI · Art. 114, IV, da CF e Lei 12.016/2009")
 H2("Quando cabe e quem julga", "c6-ms-a", "alta")
 P("O mandado de segurança protege <b>direito líquido e certo</b>, provado por documentos, contra ato ilegal ou abusivo de "
@@ -74,6 +78,7 @@ B("O prazo para impetrar é <b>decadencial</b> de <b>120 dias</b>, contados da c
 B("Da decisão do TRT em mandado de segurança de sua competência originária cabe <b>recurso ordinário</b> ao TST (art. 895, II; Súmula 201).")
 B("O <b>jus postulandi não alcança</b> o mandado de segurança: é preciso advogado (Súmula 425).")
 B("Não há honorários de sucumbência no mandado de segurança (art. 25 da Lei 12.016/2009).")
+callout("pal", ["<b>Mandado de segurança</b> é a ação contra o ato de uma autoridade que viola <b>direito líquido e certo</b> (provado por documento). Contra ato do juiz do Trabalho, vai ao <b>TRT</b>. Exemplo: o juiz bloqueia a conta de quem não é parte do processo; ela impetra MS no TRT."])
 H2("Quando não cabe", "c6-ms-b", "alta")
 table([["Situação", "Cabe MS?", "Base"],
        ["Tutela provisória concedida ou negada <b>antes da sentença</b>", "<b>Sim</b>, por não haver recurso próprio", "Súmula 414, II"],
@@ -88,6 +93,7 @@ callout("fgv", ["O raciocínio que resolve a maioria das questões: <b>há recur
                 "<b>ilegal</b> que causa dano imediato, como a tutela antecipada concedida antes da sentença."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["O MS <b>não cabe</b> quando há <b>recurso próprio</b> contra a decisão. Exemplo da Súmula 414: a tutela concedida <b>antes</b> da sentença é atacada por MS; a concedida <b>na sentença</b>, por recurso ordinário."])
 H1("Ação de cumprimento", "c6-cump", kicker="Capítulo VI · Art. 872, parágrafo único, da CLT")
 H2("Cobrar a norma coletiva", "c6-cump-a", "alta")
 P("Quando o empregador não paga o que foi fixado numa <b>sentença normativa</b> (decisão do tribunal em dissídio coletivo), os "
@@ -107,6 +113,7 @@ callout("caso", [
     "rescisória (Súmula 397)."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Ação de cumprimento</b> é a ação para cobrar o que uma <b>sentença normativa</b> ou norma coletiva garantiu e a empresa não pagou. O <b>sindicato</b> pode propor em nome dos trabalhadores, sem autorização de cada um, e não precisa esperar o trânsito em julgado da sentença normativa (Súmula 246). Exemplo: o reajuste de 5% da convenção não foi pago e o sindicato processa a empresa."])
 H1("Inquérito para apuração de falta grave", "c6-inq", kicker="Capítulo VI · Arts. 853 a 855 da CLT")
 H2("Para dispensar o estável que exige inquérito", "c6-inq-a", "alta")
 P("Alguns empregados estáveis só podem ser dispensados por justa causa depois de um processo judicial que comprove a <b>falta "
@@ -121,6 +128,7 @@ B("Se a falta grave não for reconhecida, o empregador deve <b>readmitir</b> o e
 callout("mem", ["Inquérito: <b>30 dias</b> (decadência) e <b>6 testemunhas</b>. Obrigatório para <b>dirigente sindical</b>."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Inquérito para apuração de falta grave</b> é a ação que a empresa precisa propor para dispensar quem tem estabilidade especial (como o dirigente sindical). A empresa pode suspender o empregado e tem <b>30 dias</b> para entrar com a ação, sob pena de <b>decadência</b>. Exemplo: o dirigente sindical agrediu um colega; a empresa o suspende e ajuíza o inquérito em 30 dias."])
 H1("Ação rescisória e dissídio coletivo", "c6-ar", kicker="Capítulo VI · Art. 836 da CLT e art. 114, § 2º, da CF")
 H2("Ação rescisória", "c6-ar-a", "media")
 B("Serve para desconstituir decisão de mérito <b>transitada em julgado</b>, nas hipóteses do art. 966 do CPC, em até <b>2 anos</b> do "
@@ -133,6 +141,7 @@ callout("low", ["O dissídio coletivo <b>de natureza econômica</b> exige <b>com
                 "possibilidade de lesão ao interesse público, o <b>Ministério Público do Trabalho</b> pode ajuizá-lo (§ 3º). É julgado "
                 "originariamente pelo <b>TRT</b> ou, se exceder a área de um TRT, pelo <b>TST</b>."])
 
+callout("pal", ["<b>Ação rescisória</b> desfaz uma decisão já <b>transitada em julgado</b>, em hipóteses graves (juiz corrupto, prova falsa). Exige <b>depósito prévio de 20%</b> do valor da causa, salvo miserabilidade. <b>Dissídio coletivo</b> é o processo em que o tribunal cria normas para uma categoria; o de natureza econômica exige <b>comum acordo</b> entre as partes. Exemplo: a sentença se baseou num documento falsificado; cabe rescisória."])
 flashcards("fc6", [
     ("O acordo extrajudicial pode ter um advogado comum às partes?",
      "<b>Não.</b> Cada parte tem o seu advogado (art. 855-B, § 1º)."),

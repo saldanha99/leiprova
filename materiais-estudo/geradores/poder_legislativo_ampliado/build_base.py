@@ -261,7 +261,7 @@ opener("§", "Introdução", "Antes de abrir<br/>o dossiê",
        ["O guia anterior seguiu a lei pela fábrica. Este mostra a própria fábrica: quem trabalha no Congresso, como ele se "
         "organiza, que poderes tem para investigar e julgar e que proteções os parlamentares carregam.",
         "Fecha com o Tribunal de Contas, o órgão que confere as contas de quem gasta dinheiro público."],
-       [("Como usar este guia", "como-usar"), ("O mapa: o Congresso em três chapéus", "mapa"),
+       [("Como usar este guia", "como-usar"), ("Pequeno dicionário do Legislativo", "dic"), ("O mapa: o Congresso em três chapéus", "mapa"),
         ("O que mudou e o que corrigir no material", "mudou")],
        "doc", "Introdução", "intro")
 
@@ -285,14 +285,15 @@ callout("fgv", [
     "Os números vêm da leitura das 60 questões de Constitucional do 38º ao 47º Exame no acervo público das provas. A classificação "
     "por tema é deste guia, e não da FGV."])
 H3("As caixas de leitura")
-desc = {"key": "o conceito que você precisa entender primeiro.",
+desc = {"pal": "os termos jurídicos traduzidos para o português do dia a dia, com exemplo.",
+        "key": "o conceito que você precisa entender primeiro.",
         "ex": "uma situação concreta que mostra a regra funcionando.",
         "fgv": "como o tema aparece na prova e a pegadinha mais comum.",
         "corr": "um ponto do material original que está errado ou impreciso.",
         "upd": "decisão do STF ou fato posterior ao material.",
         "mem": "macetes, siglas e números para decorar.",
         "low": "conteúdo que a OAB quase não cobra, explicado de forma curta."}
-for k in ["key", "ex", "fgv", "corr", "upd", "mem", "low"]:
+for k in ["pal", "key", "ex", "fgv", "corr", "upd", "mem", "low"]:
     edge, bg, label = KIND[k]
     if k == "upd":
         label = UPD
@@ -304,6 +305,28 @@ B("Cada capítulo termina com <b>flashcards</b> em forma de carta de baralho. To
 callout("key", ["Aviso honesto: leis e julgados mudam. Antes da prova, confira a lei seca no site do Planalto. "
                 "Este guia é material de estudo e não substitui a leitura da Constituição."])
 
+# ---------------------------------------------------------------------
+H1("Pequeno dicionário do Legislativo", "dic", kicker="Introdução · Para quem está vendo o Poder Legislativo pela primeira vez")
+P("O Poder Legislativo tem vocabulário próprio, e muita questão derruba o candidato só porque ele não entendeu uma palavra. Leia esta "
+  "página antes de começar e volte a ela sempre que um termo travar a leitura.", "lead")
+table([["Termo", "O que quer dizer", "Exemplo"],
+       ["<b>Congresso Nacional</b>", "A soma das duas Casas: <b>Câmara dos Deputados</b> (representa o povo) e <b>Senado</b> (representa os Estados)", "513 deputados e 81 senadores"],
+       ["<b>Bicameralismo</b>", "Sistema com <b>duas Casas</b> que se conferem", "O projeto aprovado na Câmara vai ao Senado"],
+       ["<b>Legislatura</b> / <b>sessão legislativa</b>", "Legislatura: período de <b>4 anos</b>. Sessão legislativa: o <b>ano de trabalho</b> (2/2 a 17/7 e 1º/8 a 22/12)", "A 57ª legislatura vai de 2023 a 2027"],
+       ["<b>Mesa</b>", "A <b>diretoria</b> de cada Casa: presidente, vices e secretários", "O Presidente da Câmara comanda a Mesa da Câmara"],
+       ["<b>Quórum</b>", "O <b>número mínimo</b> de presentes ou de votos", "Sem metade dos deputados presentes, não há votação"],
+       ["<b>CPI</b>", "<b>Comissão Parlamentar de Inquérito</b>: grupo de parlamentares que <b>investiga</b> um fato", "CPI da Pandemia, de 2021"],
+       ["<b>Reserva de jurisdição</b>", "O que <b>só um juiz</b> pode determinar, nem a CPI pode", "Grampo telefônico e prisão preventiva"],
+       ["<b>Imunidade material</b>", "O parlamentar <b>não responde</b> por opiniões, palavras e votos ligados ao mandato", "Deputado critica um ministro na tribuna"],
+       ["<b>Imunidade formal</b>", "Proteções quanto à <b>prisão</b> e ao <b>andamento do processo</b>", "Só prisão em flagrante de crime inafiançável"],
+       ["<b>Foro por prerrogativa de função</b>", "O direito de ser julgado <b>direto por um tribunal</b> por causa do cargo", "Deputado federal é julgado pelo STF"],
+       ["<b>Crime de responsabilidade</b>", "Infração <b>política</b> de autoridade, que leva ao <b>impeachment</b>", "Atentar contra a lei orçamentária"],
+       ["<b>Sabatina</b>", "A <b>entrevista</b> do Senado antes de aprovar um nome indicado", "Indicado ao STF é sabatinado na CCJ"],
+       ["<b>Tribunal de Contas</b>", "Órgão técnico que <b>fiscaliza o dinheiro público</b> e ajuda o Legislativo", "TCU analisa as contas do Presidente"],
+       ["<b>Parecer prévio</b>", "Opinião técnica do Tribunal de Contas, que <b>outro órgão</b> usa para julgar", "O Congresso julga as contas do Presidente"]],
+      [0.24, 0.46, 0.30])
+callout("pal", ["Ao longo do guia, a caixa <b>EM PALAVRAS SIMPLES</b> repete essa tradução no ponto em que o termo aparece, sempre com um "
+                "exemplo. Se a regra técnica parecer difícil, leia primeiro essa caixa e só depois volte à regra."])
 H1("O mapa: o Congresso em três chapéus", "mapa", kicker="Introdução")
 P("Imagine o Congresso Nacional como uma pessoa que usa três chapéus. Quase toda questão deste tema pergunta qual chapéu "
   "ele está usando e se o chapéu cabe na situação.", "lead")

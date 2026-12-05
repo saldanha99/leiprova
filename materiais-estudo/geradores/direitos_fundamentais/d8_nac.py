@@ -32,6 +32,7 @@ callout("ana", [
     "- <b>\"Nasceu fora, mas os pais estavam jogando pelo time\"</b> (a serviço do Brasil): é torcedor.",
     "- <b>\"Nasceu fora, e os pais estavam lá por conta própria\"</b>: é torcedor se for <b>registrado no consulado</b> ou se vier morar "
     "aqui e <b>escolher</b> o time depois de adulto."])
+callout("pal", ["<b>Jus soli</b> (critério do solo): é brasileiro nato quem <b>nasce no Brasil</b>, salvo se os pais estrangeiros estiverem a serviço do <b>país deles</b>. <b>Jus sanguinis</b> (critério do sangue): quem nasce no exterior, filho de pai ou mãe brasileiros, se um deles estiver <b>a serviço do Brasil</b>, se for <b>registrado</b> em repartição brasileira ou se vier morar no Brasil e <b>optar</b>, depois dos 18 anos. Exemplo: filha de casal francês de turistas, nascida em Salvador, é brasileira nata."])
 H2("Os detalhes que caem", "c8-nato-b", "alta")
 B("\"A serviço\" inclui a administração direta e indireta de qualquer ente: União, Estados, Municípios, autarquias e empresas estatais.")
 B("O filho de diplomatas estrangeiros nascido no Brasil <b>não</b> é brasileiro nato. Mas o filho de estrangeiros que estão aqui a "
@@ -63,6 +64,7 @@ callout("fgv", ["Pegadinhas: (1) \"o estrangeiro com 15 anos de residência adqu
                 "precisa <b>requerer</b>; (2) \"a naturalização de quem vem de país de língua portuguesa exige 4 anos\": <b>errado</b>, "
                 "exige <b>1 ano</b> e idoneidade moral; (3) a naturalização extraordinária é <b>vinculada</b>, a ordinária é "
                 "<b>discricionária</b>."])
+callout("pal", ["<b>Naturalização ordinária</b>: para os originários de <b>países de língua portuguesa</b>, basta <b>1 ano</b> de residência ininterrupta e idoneidade moral; para os demais, a lei fixa os requisitos. <b>Extraordinária</b>: <b>15 anos</b> de residência, sem condenação penal, mediante requerimento. Exemplo: o angolano que mora há 1 ano no Brasil pode pedir a naturalização."])
 H2("Os portugueses: a quase-nacionalidade", "c8-nat-b", "alta")
 P("Aos <b>portugueses</b> com <b>residência permanente</b> no Brasil, se houver <b>reciprocidade</b> em favor dos brasileiros, serão "
   "atribuídos os <b>direitos inerentes ao brasileiro</b>, salvo os casos previstos na Constituição (art. 12, § 1º).")
@@ -74,6 +76,7 @@ conceito("A naturalização <b>ordinária</b> depende da lei e da vontade do gov
          "reciprocidade, tem os direitos de brasileiro sem deixar de ser português.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Quase-nacionalidade</b>: o <b>português</b> com residência permanente no Brasil, havendo <b>reciprocidade</b>, recebe os direitos de brasileiro <b>sem se naturalizar</b>, exceto os exclusivos do nato. Exemplo: o português pode votar e ser vereador, mas não pode ser Presidente."])
 H1("Diferenças entre nato e naturalizado", "c8-dif", kicker="Capítulo VIII · Art. 12, §§ 2º e 3º")
 H2("Só a Constituição pode distinguir", "c8-dif-a", "altissima")
 P("A <b>lei não poderá estabelecer distinção</b> entre brasileiros natos e naturalizados, salvo nos casos previstos na Constituição "
@@ -86,6 +89,7 @@ ill("Nato e naturalizado: as únicas diferenças", 168, grid_fn(
      ("Ser dono de empresa jornalística e de rádio e TV", [True, "após 10 anos"]),
      ("Perder a nacionalidade por cancelamento", [False, True])], head_h=24),
     caption="Art. 12, § 3º; art. 5º, LI; art. 89, VII; art. 222; art. 12, § 4º, I.")
+callout("pal", ["Só a <b>Constituição</b> pode tratar nato e naturalizado de forma diferente; a lei não pode. As diferenças estão nos <b>cargos</b> privativos, na <b>extradição</b>, no <b>Conselho da República</b> e na <b>propriedade de empresa jornalística</b> (naturalizado há menos de 10 anos não pode)."])
 H2("Os cargos privativos de brasileiro nato", "c8-dif-b", "altissima")
 table([["Cargo (art. 12, § 3º)", "Por quê"],
        ["<b>Presidente</b> e <b>Vice-Presidente</b> da República", "Chefia do Estado"],
@@ -105,6 +109,7 @@ conceito("Só a <b>Constituição</b> distingue nato e naturalizado: os cargos d
          "propriedade de empresa jornalística e a perda por cancelamento da naturalização.")
 
 # ---------------------------------------------------------------------
+callout("pal", ["Os cargos privativos de nato, pelo macete <b>MP3.COM</b>: <b>M</b>inistro do STF, <b>P</b>residente e vice da República, <b>P</b>residente da Câmara, <b>P</b>residente do Senado, <b>C</b>arreira diplomática, <b>O</b>ficial das Forças Armadas e <b>M</b>inistro de Estado da Defesa. Exemplo: um naturalizado pode ser senador e ministro da Fazenda, mas não Presidente do Senado."])
 H1("Perda e reaquisição da nacionalidade", "c8-perda", kicker="Capítulo VIII · Art. 12, §§ 4º e 5º, com a EC 131/2023")
 H2("As duas hipóteses de perda", "c8-perda-a", "altissima")
 P("Desde a <b>EC 131/2023</b>, será declarada a perda da nacionalidade do brasileiro que (art. 12, § 4º):")
@@ -133,6 +138,7 @@ callout("fgv", ["Pegadinha atualizada: \"o brasileiro nato que se naturaliza vol
 conceito("Desde a EC 131/2023, só se perde a nacionalidade brasileira por <b>cancelamento judicial da naturalização</b> (fraude ou atentado "
          "à democracia) ou por <b>pedido expresso</b>, sem gerar apatridia. Adquirir outra nacionalidade não basta, e quem renunciou pode readquirir a originária.")
 
+callout("pal", ["Depois da EC 131/2023, a nacionalidade se perde em dois casos: <b>cancelamento da naturalização</b> por sentença judicial, por <b>fraude</b> no processo ou atentado contra a ordem constitucional e o Estado Democrático; e <b>pedido expresso</b> da própria pessoa, salvo se isso a deixar sem nenhuma nacionalidade (apátrida). Exemplo: o brasileiro que adota a cidadania americana <b>não perde mais</b> a brasileira por isso."])
 flashcards("fc8", [
     ("Filho de diplomatas franceses nascido em Brasília é brasileiro nato?",
      "<b>Não</b>: os pais estão a serviço do seu país (art. 12, I, \"a\")."),

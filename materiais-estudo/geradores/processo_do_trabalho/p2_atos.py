@@ -22,6 +22,7 @@ B("Os prazos ficam <b>suspensos de 20 de dezembro a 20 de janeiro</b>, inclusive
 B("Intimação feita no <b>sábado</b>: considera-se feita no primeiro dia útil seguinte, e o prazo começa no dia útil subsequente (Súmula 262, I).")
 B("Os atos processuais são <b>públicos</b> e realizados em dias úteis, das <b>6 às 20 horas</b> (art. 770). A penhora pode ser feita "
   "em domingo ou feriado, com autorização expressa do juiz (parágrafo único).")
+callout("pal", ["Os prazos são contados em <b>dias úteis</b>, excluindo o dia do começo e incluindo o do fim. Entre <b>20 de dezembro e 20 de janeiro</b>, os prazos ficam <b>suspensos</b>. Exemplo: intimada numa sexta-feira, a empresa começa a contar o prazo na segunda-feira."])
 H2("A notificação do reclamado", "c2-prazo-b", "alta")
 P("No processo do trabalho, a citação se chama <b>notificação</b> e é feita, em regra, pelo <b>correio</b>, sem necessidade de ser "
   "pessoal (art. 841, § 1º). O servidor a envia em <b>48 horas</b> depois de recebida a petição inicial, e a audiência deve ocorrer "
@@ -36,6 +37,7 @@ callout("mem", ["Notificação: <b>48 horas</b> para enviar, <b>48 horas</b> par
                 "(Fazenda: <b>20 dias</b>). Prazos em <b>dias úteis</b>, suspensos de <b>20/12 a 20/01</b>."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Notificação</b> é o aviso ao reclamado de que foi processado. Vai pelo <b>correio</b> e se presume recebida <b>48 horas</b> depois de postada (Súmula 16 do TST). Entre o recebimento e a audiência, precisa haver pelo menos <b>5 dias</b>. Exemplo: notificada 3 dias antes da audiência, a empresa pode pedir o adiamento."])
 H1("Jus postulandi e representação", "c2-jus", kicker="Capítulo II · Art. 791 da CLT e Súmula 425 do TST")
 H2("A parte pode litigar sem advogado", "c2-jus-a", "alta")
 P("Na Justiça do Trabalho, empregados e empregadores podem reclamar <b>pessoalmente</b> e acompanhar as suas reclamações até o "
@@ -48,6 +50,7 @@ table([["Onde o jus postulandi vale", "Onde não vale (precisa de advogado)"],
       [0.5, 0.5])
 callout("fgv", ["A FGV pergunta: \"o empregado pode, sem advogado, interpor recurso de revista?\". <b>Não</b>: o jus postulandi não "
                 "alcança os recursos de competência do TST (Súmula 425). E no acordo extrajudicial cada parte precisa do <b>seu</b> advogado."])
+callout("pal", ["<b>Jus postulandi</b> é poder atuar <b>sem advogado</b>, mas só na <b>Vara e no TRT</b>. Não vale no <b>TST</b>, na ação rescisória, na ação cautelar e no mandado de segurança (Súmula 425). Exemplo: Ana fez a reclamação sozinha e venceu no TRT; para responder a um recurso de revista no TST, precisa de advogado."])
 H2("Mandato tácito e preposto", "c2-jus-b", "media")
 B("A procuração pode ser outorgada <b>na própria audiência</b>, registrada em ata, a pedido verbal da parte (mandato <i>apud acta</i>, "
   "art. 791, § 3º). O advogado que comparece com a parte e atua sem procuração tem <b>mandato tácito</b>, mas não pode "
@@ -56,6 +59,7 @@ B("O empregador pode ser representado na audiência por <b>preposto</b> que tenh
   "preposto <b>não precisa ser empregado</b> da empresa (art. 843, §§ 1º e 3º).")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Preposto</b> é quem representa a empresa na audiência e precisa <b>conhecer os fatos</b>; desde 2017, <b>não precisa ser empregado</b>. <b>Mandato tácito</b> é quando o advogado atua sem procuração escrita, mas consta na ata da audiência como advogado da parte. Exemplo: o contador da empresa pode ser preposto."])
 H1("Custas processuais", "c2-custas", kicker="Capítulo II · Arts. 789 a 790-A da CLT")
 H2("Quanto e quem paga", "c2-custas-a", "alta")
 P("As custas são a taxa paga ao Estado pelo serviço da Justiça. No processo de conhecimento, elas são de <b>2%</b>, com mínimo de "
@@ -79,6 +83,7 @@ callout("caso", [
     "não divide as custas: quem perde em parte paga as custas sobre o valor da condenação. Já os honorários, como se verá, são recíprocos."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Custas</b> são a taxa paga ao Estado pelo processo: <b>2%</b> do valor da condenação ou do acordo, pagas por <b>quem perde</b> e, em regra, no fim. Para <b>recorrer</b>, porém, quem recorre paga e comprova as custas no prazo do recurso. Exemplo: condenada em R$ 50.000, a loja paga R$ 1.000 de custas para apresentar o recurso."])
 H1("Justiça gratuita", "c2-grat", kicker="Capítulo II · Art. 790, §§ 3º e 4º, e ADI 5.766")
 H2("Quem tem direito", "c2-grat-a", "alta")
 P("O juiz pode conceder a justiça gratuita, a requerimento ou <b>de ofício</b>, em qualquer instância (art. 790, §§ 3º e 4º):")
@@ -93,6 +98,7 @@ callout("stf", [
     "do teto, o juiz deve conceder o benefício mesmo sem pedido."], title="O TST JÁ DECIDIU")
 B("<b>Pessoa jurídica</b> também pode receber a gratuidade, mas precisa demonstrar de forma <b>cabal</b> que não pode pagar as despesas; "
   "a mera declaração não basta (Súmula 463, II).")
+callout("pal", ["<b>Justiça gratuita</b> é a dispensa das despesas do processo. Tem direito quem ganha até <b>40% do teto do INSS</b> ou quem <b>prova</b> que não pode pagar. Exemplo: Ana ganhava 1 salário mínimo; o juiz concede a gratuidade, inclusive de ofício."])
 H2("O que o beneficiário paga, depois da ADI 5.766", "c2-grat-b", "altissima")
 callout("stf", [
     "<b>ADI 5.766 (2021): o acesso à Justiça do trabalhador pobre.</b> A Reforma de 2017 mandou que o trabalhador beneficiário da "
@@ -115,6 +121,7 @@ callout("upd", ["Tese vinculante recente do TST: a condenação por <b>litigânc
                 "A gratuidade, porém, não afasta o dever de pagar a <b>multa</b> imposta (art. 98, § 4º, do CPC)."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["Depois do STF (ADI 5.766), o beneficiário da justiça gratuita que perde um pedido <b>não paga honorários periciais</b> (paga a União) e os <b>honorários do advogado</b> da outra parte ficam <b>suspensos</b>: só podem ser cobrados em <b>2 anos</b> se a situação dele melhorar; depois, se extinguem. Exemplo: Ana perde o pedido de dano moral; os honorários do advogado da loja ficam em suspenso."])
 H1("Honorários advocatícios e periciais", "c2-hon", kicker="Capítulo II · Arts. 790-B e 791-A da CLT")
 H2("Honorários de sucumbência", "c2-hon-a", "altissima")
 P("Desde a Reforma de 2017, o processo do trabalho tem honorários de sucumbência, como o processo civil. Antes, eles só eram "
@@ -133,6 +140,7 @@ callout("caso", [
     "A empresa paga ao advogado de Diego 10% sobre R$ 60.000,00 (R$ 6.000,00). Diego paga ao advogado da empresa 10% sobre os "
     "R$ 40.000,00 do pedido rejeitado (R$ 4.000,00), <b>sem compensação</b>. Se Diego for beneficiário da justiça gratuita, a dívida "
     "dele fica suspensa por 2 anos e não pode ser descontada dos R$ 60.000,00 que ganhou."])
+callout("pal", ["<b>Honorários de sucumbência</b> são pagos por <b>quem perde</b> ao <b>advogado</b> de quem ganha: de <b>5% a 15%</b> do valor. Se cada lado perde uma parte (sucumbência recíproca), cada um paga ao advogado do outro, <b>sem compensar</b>. Exemplo: Ana ganha as horas extras e perde o dano moral; a loja paga honorários sobre as horas extras e Ana, sobre o dano moral."])
 H2("Honorários periciais", "c2-hon-b", "alta")
 B("São pagos pela parte <b>sucumbente na pretensão objeto da perícia</b> (art. 790-B, caput). Se a perícia concluiu que não havia "
   "insalubridade, paga quem pediu o adicional.")
@@ -141,6 +149,7 @@ B("Se o sucumbente for <b>beneficiário da justiça gratuita</b>, a <b>União</b
 B("Os honorários do <b>assistente técnico</b> são sempre da parte que o indicou, ainda que vença na perícia (Súmula 341).")
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Perito</b> é o especialista que o juiz nomeia para examinar algo técnico, como o ambiente insalubre. Os <b>honorários periciais</b> são pagos por quem <b>perdeu no assunto da perícia</b>. Exemplo: a perícia diz que não havia insalubridade; quem paga o perito é o empregado, salvo se tiver justiça gratuita."])
 H1("Litigância de má-fé", "c2-mf", kicker="Capítulo II · Arts. 793-A a 793-D da CLT")
 H2("Quem responde e quanto", "c2-mf-a", "media")
 P("Responde por perdas e danos quem litigar de má-fé como <b>reclamante</b>, <b>reclamado</b> ou <b>interveniente</b> (art. 793-A). "
@@ -154,6 +163,7 @@ B("A <b>testemunha</b> que altera a verdade dos fatos ou omite fatos essenciais 
 callout("mem", ["Má-fé: multa <b>entre 1% e 10%</b> do valor da causa (exclusivos). Honorários: <b>5% a 15%</b>. Custas: <b>2%</b>."])
 
 # ---------------------------------------------------------------------
+callout("pal", ["<b>Litigância de má-fé</b> é usar o processo de forma desonesta: mentir sobre fatos, recorrer só para atrasar, pedir o que sabe que não tem. A multa vai de <b>mais de 1% a menos de 10%</b> do valor da causa, e também pode atingir a <b>testemunha</b> que mente. Exemplo: o empregado inventa horas extras e a prova mostra o contrário."])
 H1("Compensação, dedução e retenção", "c2-comp", kicker="Capítulo II · Art. 767 da CLT e Súmulas 18 e 48")
 H2("A diferença entre compensar e deduzir", "c2-comp-a", "alta")
 table([["", "Compensação", "Dedução"],
@@ -169,6 +179,7 @@ callout("fgv", ["Pegadinha: \"a empresa pode alegar a compensação em razões f
                 "precisa ser alegada na <b>contestação</b>, sob pena de preclusão (Súmula 48). E só de dívida trabalhista (Súmula 18): "
                 "uma dívida de aluguel do empregado com a empresa não pode ser compensada."])
 
+callout("pal", ["<b>Compensar</b> é abater uma dívida <b>diferente</b> que o empregado tem com a empresa; só vale para dívida <b>trabalhista</b> e precisa ser pedido na <b>contestação</b> (Súmulas 18 e 48). <b>Deduzir</b> é abater o que já foi pago <b>pelo mesmo título</b>; o juiz faz até de ofício. Exemplo: a empresa pagou R$ 500 de horas extras; o juiz deduz esse valor da condenação em horas extras."])
 flashcards("fc2", [
     ("Como se contam os prazos no processo do trabalho?",
      "Em <b>dias úteis</b>, excluído o dia do começo e incluído o do vencimento (art. 775). Suspensos de <b>20/12 a 20/01</b>."),
